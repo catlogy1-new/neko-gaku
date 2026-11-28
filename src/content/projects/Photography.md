@@ -2,7 +2,9 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
+updatedDate: 2026-11-28T21:31:44.557Z
 draft: false
+heroImage: /Portfolio/GR7.jpg
 galleryImages:
   - src: /images/portfolio/raia.jpg
     title: My Baby
