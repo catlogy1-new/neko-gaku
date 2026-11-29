@@ -53,7 +53,7 @@ japaneseBody: |
   ＿＿＿＿＿＿＿＿
 blogmuraBanner: drug
 blogmuraBanner2: mental
-blogmuraBanner3: none
+blogmuraBanner3: psychiatry
 ---
 
 ## Right? This is just a bunch of nonsense.
