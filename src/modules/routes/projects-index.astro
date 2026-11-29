@@ -706,6 +706,81 @@ const photographyData = photographyProject?.data as
 
 
 
+<!-- REMAINS PAGINATION V1: 16 images, preserve existing mosaic -->
+<script is:inline data-astro-rerun>
+  (() => {
+    if (window.__remainsPagerCleanup) window.__remainsPagerCleanup();
+    const PAGE_SIZE = 16;
+    const instances = new WeakMap();
+    const pad = (n) => String(n).padStart(2, '0');
+    const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function update(root, state) {
+      const prev = root.querySelector('[data-remains-prev]');
+      const next = root.querySelector('[data-remains-next]');
+      const count = root.querySelector('[data-remains-count]');
+      prev.disabled = state.page === 0;
+      next.disabled = state.page === state.pages - 1;
+      const first = state.page * PAGE_SIZE + 1;
+      const last = Math.min(state.cards.length, (state.page + 1) * PAGE_SIZE);
+      count.textContent = `${pad(state.page + 1)} / ${pad(state.pages)} · ${String(first).padStart(3, '0')}–${String(last).padStart(3, '0')}`;
+    }
+
+    function initialize() {
+      document.querySelectorAll('[data-remains-gallery]').forEach((root) => {
+        const grid = root.querySelector('.portfolio-grid');
+        const nav = root.querySelector('[data-remains-pager]');
+        if (!grid || !nav) return;
+        const cards = Array.from(grid.querySelectorAll(':scope > [data-remains-photo]'));
+        const current = instances.get(root);
+        if (current && current.cards.length === cards.length && current.cards.every((item, i) => item === cards[i])) return;
+        const pages = Math.ceil(cards.length / PAGE_SIZE);
+        nav.hidden = pages < 2;
+        const state = { grid, cards, pages, page: 0, busy: false };
+        instances.set(root, state);
+        cards.forEach((card, index) => { card.hidden = index >= PAGE_SIZE; });
+        if (pages > 1) update(root, state);
+      });
+    }
+
+    function onClick(event) {
+      if (!(event.target instanceof Element)) return;
+      const button = event.target.closest('[data-remains-prev], [data-remains-next]');
+      if (!button || button.disabled) return;
+      const root = button.closest('[data-remains-gallery]');
+      const state = root && instances.get(root);
+      if (!state || state.busy) return;
+      const target = state.page + (button.matches('[data-remains-next]') ? 1 : -1);
+      if (target < 0 || target >= state.pages) return;
+      event.preventDefault();
+      state.busy = true;
+      state.grid.classList.add('remains-page-exit');
+      window.setTimeout(() => {
+        if (!root.isConnected || instances.get(root) !== state) return;
+        state.cards.forEach((card, index) => {
+          card.hidden = index < target * PAGE_SIZE || index >= (target + 1) * PAGE_SIZE;
+        });
+        state.page = target;
+        update(root, state);
+        state.grid.classList.remove('remains-page-exit');
+        state.busy = false;
+        state.grid.scrollIntoView({ behavior: reduceMotion() ? 'instant' : 'smooth', block: 'start' });
+      }, reduceMotion() ? 0 : 230);
+    }
+
+    const observer = new MutationObserver(initialize);
+    observer.observe(document.body, { childList: true, subtree: true });
+    document.addEventListener('click', onClick);
+    document.addEventListener('astro:page-load', initialize);
+    window.__remainsPagerCleanup = () => {
+      observer.disconnect();
+      document.removeEventListener('click', onClick);
+      document.removeEventListener('astro:page-load', initialize);
+    };
+    initialize();
+  })();
+</script>
+
 <!-- PORTFOLIO TOP BLOG UI ISOLATION START -->
 
 <style is:global>
@@ -2864,6 +2939,52 @@ body.blog-detail-page:has(.portfolio-section)
 }
 
 /* REMAINS LIGHTBOX ZOOM END */
+
+
+/* REMAINS PAGINATION V1: existing mosaic geometry remains untouched */
+body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hidden],
+.portfolio-section .remains-pager[hidden] { display: none !important; }
+.portfolio-section .portfolio-grid {
+  transition: opacity 230ms ease, transform 280ms ease;
+  scroll-margin-top: 85px;
+}
+.portfolio-section .portfolio-grid.remains-page-exit {
+  opacity: 0;
+  transform: translateY(7px);
+  pointer-events: none;
+}
+.portfolio-section .remains-pager {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; margin-top: 24px; padding-top: 19px;
+  border-top: 1px solid rgba(183,255,0,.14);
+  font-family: 'Maple Mono', monospace;
+}
+.portfolio-section .remains-pager-button {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 10px; min-height: 40px; min-width: 98px; padding: 8px 14px;
+  border: 1px solid rgba(183,255,0,.35); border-radius: 3px;
+  color: #e2e8d8; background: linear-gradient(125deg,#101410,#202720);
+  font-family: inherit; font-size: .64rem; font-weight: 700;
+  letter-spacing: .16em; cursor: pointer;
+  transition: border-color 180ms, background 180ms, color 180ms, transform 180ms, box-shadow 180ms;
+}
+.portfolio-section .remains-pager-button span { font-size: 1rem; line-height: 1; color: #b7ff00; }
+.portfolio-section .remains-pager-button:not(:disabled):hover {
+  border-color: #b44718; background: #232016; color: #fff;
+  box-shadow: 0 0 0 1px rgba(180,71,24,.2), 0 5px 22px rgba(0,0,0,.24);
+  transform: translateY(-2px);
+}
+.portfolio-section .remains-pager-button:focus-visible { outline: 2px solid #b7ff00; outline-offset: 4px; }
+.portfolio-section .remains-pager-button:disabled { opacity: .32; cursor: default; }
+.portfolio-section .remains-pager-indicator { color: #b7ff00; font-size: .62rem; letter-spacing: .13em; text-align: center; white-space: nowrap; }
+@media (max-width: 520px) {
+  .portfolio-section .remains-pager-button { min-width: 80px; padding: 8px 10px; gap: 6px; font-size: .57rem; }
+  .portfolio-section .remains-pager-indicator { font-size: .5rem; letter-spacing: .03em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-section .portfolio-grid, .portfolio-section .remains-pager-button { transition: none !important; }
+  .portfolio-section .portfolio-grid.remains-page-exit { transform: none; }
+}
 
 </style>
 

@@ -251,7 +251,7 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
     {portfolioBlocks.map((block, blockIndex) =>
       block.kind === 'gallery' ? (
         <div
-          class="portfolio-gallery-block"
+          class="portfolio-gallery-block" data-remains-gallery
           aria-label={block.label ?? `Photo group ${blockIndex + 1}`}
         >
           {block.label && (
@@ -259,7 +259,7 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
           )}
           <div class="portfolio-grid">
             {getPortfolioBlockVisuals(block).map((visual, index) => (
-              <article class:list={['visual-card', visual.className]}>
+              <article class:list={['visual-card', visual.className]} data-remains-photo>
                 <a
                   class="visual-link visual-lightbox-trigger"
                   data-astro-reload
@@ -290,6 +290,15 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
               </article>
             ))}
           </div>
+          <nav class="remains-pager" data-remains-pager hidden aria-label="Photography page navigation">
+            <button type="button" class="remains-pager-button" data-remains-prev aria-label="Previous 16 photographs">
+              <span aria-hidden="true">←</span> PREV
+            </button>
+            <span class="remains-pager-indicator" data-remains-count aria-live="polite"></span>
+            <button type="button" class="remains-pager-button" data-remains-next aria-label="Next 16 photographs">
+              NEXT <span aria-hidden="true">→</span>
+            </button>
+          </nav>
         </div>
       ) : (
         <article class="text-remain portfolio-text-block">
