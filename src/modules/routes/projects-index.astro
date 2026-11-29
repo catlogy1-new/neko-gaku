@@ -713,7 +713,6 @@ const photographyData = photographyProject?.data as
     const PAGE_SIZE = 16;
     const instances = new WeakMap();
     const pad = (n) => String(n).padStart(2, '0');
-    const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     function update(root, state) {
       const prev = root.querySelector('[data-remains-prev]');
@@ -736,7 +735,7 @@ const photographyData = photographyProject?.data as
         if (current && current.cards.length === cards.length && current.cards.every((item, i) => item === cards[i])) return;
         const pages = Math.ceil(cards.length / PAGE_SIZE);
         nav.hidden = pages < 2;
-        const state = { grid, cards, pages, page: 0, busy: false };
+        const state = { grid, cards, pages, page: 0 };
         instances.set(root, state);
         cards.forEach((card, index) => { card.hidden = index >= PAGE_SIZE; });
         if (pages > 1) update(root, state);
@@ -749,23 +748,17 @@ const photographyData = photographyProject?.data as
       if (!button || button.disabled) return;
       const root = button.closest('[data-remains-gallery]');
       const state = root && instances.get(root);
-      if (!state || state.busy) return;
+      if (!state) return;
       const target = state.page + (button.matches('[data-remains-next]') ? 1 : -1);
       if (target < 0 || target >= state.pages) return;
       event.preventDefault();
-      state.busy = true;
-      state.grid.classList.add('remains-page-exit');
-      window.setTimeout(() => {
-        if (!root.isConnected || instances.get(root) !== state) return;
-        state.cards.forEach((card, index) => {
-          card.hidden = index < target * PAGE_SIZE || index >= (target + 1) * PAGE_SIZE;
-        });
-        state.page = target;
-        update(root, state);
-        state.grid.classList.remove('remains-page-exit');
-        state.busy = false;
-        state.grid.scrollIntoView({ behavior: reduceMotion() ? 'instant' : 'smooth', block: 'start' });
-      }, reduceMotion() ? 0 : 230);
+      if (!root.isConnected || instances.get(root) !== state) return;
+      state.cards.forEach((card, index) => {
+        card.hidden = index < target * PAGE_SIZE || index >= (target + 1) * PAGE_SIZE;
+      });
+      state.page = target;
+      update(root, state);
+      state.grid.scrollIntoView({ behavior: 'instant', block: 'start' });
     }
 
     const observer = new MutationObserver(initialize);
@@ -2945,13 +2938,7 @@ body.blog-detail-page:has(.portfolio-section)
 body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hidden],
 .portfolio-section .remains-pager[hidden] { display: none !important; }
 .portfolio-section .portfolio-grid {
-  transition: opacity 230ms ease, transform 280ms ease;
   scroll-margin-top: 85px;
-}
-.portfolio-section .portfolio-grid.remains-page-exit {
-  opacity: 0;
-  transform: translateY(7px);
-  pointer-events: none;
 }
 .portfolio-section .remains-pager {
   display: flex; align-items: center; justify-content: space-between;
@@ -2983,8 +2970,7 @@ body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hid
   .portfolio-section .remains-pager-indicator { font-size: .43rem; letter-spacing: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .portfolio-section .portfolio-grid, .portfolio-section .remains-pager-button { transition: none !important; }
-  .portfolio-section .portfolio-grid.remains-page-exit { transform: none; }
+  .portfolio-section .remains-pager-button { transition: none !important; }
 }
 
 
@@ -3020,7 +3006,7 @@ body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hid
 }
 
 .portfolio-section .remains-pager[data-remains-pager] .remains-pager-indicator {
-  font-size: 11px !important;
+  font-size: 16px !important;
   line-height: 1.3 !important;
   letter-spacing: 0 !important;
   white-space: nowrap;
