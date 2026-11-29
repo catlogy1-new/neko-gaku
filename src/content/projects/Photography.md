@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T03:29:30.157Z
+updatedDate: 2026-11-29T03:51:34.040Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
@@ -82,9 +82,18 @@ photographyNote:
   index: ''
   year: '2026'
   kicker: ''
-  title: TEST
+  title: Definitions of Photography and Photographing
   paragraphs:
-    - ''
+    - |
+      ▼ Photograph
+
+      A phenomenon in which pixels shift freely like a kaleidoscope, never perceived in the same form twice, whispering of the indeterminacy of existence.
+
+
+
+      ▼ Shooting (or Photographing)
+
+      A hyperventilation syndrome brought on by the play of preordained harmony and the craving for approval, with the conventions of fashion and entertainment put up as collateral.
   status: ''
 ---
 
