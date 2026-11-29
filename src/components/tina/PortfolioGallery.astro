@@ -310,7 +310,18 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
                   'paragraphs',
                   photographyParagraphIndexes[paragraphIndex],
                 )}
-              >{paragraph.replace(/\r\n?/g, '\n').replace(/\n(?:[ \t]*\n){2,}/g, '\n\n')}</p>
+              >{paragraph
+                .replace(/\r\n?/g, '\n')
+                .trim()
+                .split(/\n(?:[ \t]*\n)+/)
+                .filter((part) => part.trim())
+                .map((part, index) => (
+                  <span
+                    style={index === 0
+                      ? 'display:block'
+                      : 'display:block;margin-top:0.7em'}
+                  >{part}</span>
+                ))}</p>
             ))}
             {block.status && (
               <span class="text-remain-status" data-tina-field={photographyNoteField('status')}>{block.status}</span>
