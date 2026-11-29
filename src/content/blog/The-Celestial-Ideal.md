@@ -66,7 +66,7 @@ japaneseBody: |-
   脆弱なメルヘンでロジックの粉砕を試みる様は初々しくも懐かしい。
   「18歳で書いたとは思えない」とよく言われるが、18歳にしか書けない文章だ。
   少なくとも今の僕には書けない。
-blogmuraBanner: drug
+blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 ---
 
