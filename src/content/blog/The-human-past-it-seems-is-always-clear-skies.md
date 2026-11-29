@@ -55,8 +55,8 @@ japaneseBody: |
   それが現実であろうがなかろうが、確かだ。
 
   『人間の過去はいつでも晴天らしいや。』
-blogmuraBanner: mental
-blogmuraBanner2: psychiatry
+blogmuraBanner: psychiatry
+blogmuraBanner2: mental
 ---
 
 ## The human past, it seems, is always clear skies
