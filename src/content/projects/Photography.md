@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T08:28:40.029Z
+updatedDate: 2026-11-29T08:29:40.599Z
 draft: false
 heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
@@ -89,6 +89,12 @@ galleryImages:
     alt: ''
   - src: /Portfolio/image12.jpeg
     title: Untitled
+    alt: ''
+  - src: /Portfolio/touka.png
+    title: Untitled
+    alt: ''
+  - src: ''
+    title: ''
     alt: ''
 photographyNote:
   index: ''
