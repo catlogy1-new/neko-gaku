@@ -2987,6 +2987,74 @@ body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hid
   .portfolio-section .portfolio-grid.remains-page-exit { transform: none; }
 }
 
+
+/* REMAINS PAGER COMPACT V2 */
+.portfolio-section .remains-pager[data-remains-pager] {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  grid-template-columns: 72px minmax(0, 1fr) 72px;
+  gap: 6px;
+}
+
+.portfolio-section .remains-pager[data-remains-pager]:not([hidden]) {
+  display: grid !important;
+}
+
+.portfolio-section .remains-pager[data-remains-pager] .remains-pager-button {
+  box-sizing: border-box !important;
+  width: 72px !important;
+  min-width: 0 !important;
+  max-width: 72px !important;
+  height: 30px !important;
+  min-height: 30px !important;
+  padding: 0 5px !important;
+  gap: 3px !important;
+  font-family: "Maple Mono", monospace !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: 0 !important;
+  white-space: nowrap;
+}
+
+.portfolio-section .remains-pager[data-remains-pager] .remains-pager-button span {
+  font-size: 11px !important;
+  line-height: 1 !important;
+}
+
+.portfolio-section .remains-pager[data-remains-pager] .remains-pager-indicator {
+  font-family: "Maple Mono", monospace !important;
+  font-size: 9px !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .portfolio-section .remains-pager[data-remains-pager] {
+    grid-template-columns: 58px minmax(0, 1fr) 58px;
+    gap: 3px;
+  }
+
+  .portfolio-section .remains-pager[data-remains-pager] .remains-pager-button {
+    width: 58px !important;
+    max-width: 58px !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    padding: 0 3px !important;
+    font-size: 8px !important;
+  }
+
+  .portfolio-section .remains-pager[data-remains-pager] .remains-pager-button span {
+    font-size: 10px !important;
+  }
+
+  .portfolio-section .remains-pager[data-remains-pager] .remains-pager-indicator {
+    font-size: 8px !important;
+  }
+}
+/* REMAINS PAGER COMPACT V2 END */
+
 </style>
 
 
