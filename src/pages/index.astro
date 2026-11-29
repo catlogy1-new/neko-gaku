@@ -2153,11 +2153,72 @@ const dotLinks = [
 
 <script is:inline>
 (() => {
+  // NEXUS_MATRIX_JST_WEEK_ROLL_20261130
+  // Maintain the 12-week / 84-day window even when the build is old.
+  const rollMatrixWeek = (root) => {
+    const grid = root.querySelector('.dot-grid');
+    const axis = root.querySelector('.matrix-date-axis');
+    if (!grid || !axis) return false;
+    const dots = [...grid.querySelectorAll('.grid-dot')];
+    if (dots.length !== 84) return false;
+
+    // UTC+09:00, independent of the viewer's and deployment server's timezone.
+    const todayJst = new Date(Date.now() + 9 * 60 * 60 * 1000)
+      .toISOString().slice(0, 10);
+    const [year, month, day] = todayJst.split('-').map(Number);
+    const first = new Date(Date.UTC(year, month - 1, day));
+    const offset = (first.getUTCDay() + 6) % 7;
+    first.setUTCDate(first.getUTCDate() - offset - 77);
+    const firstKey = first.toISOString().slice(0, 10);
+    if (dots[0]?.dataset.date === firstKey) return false;
+
+    const byDate = new Map(dots.map(dot => [dot.dataset.date, dot]));
+    const newDots = [];
+    const labels = [];
+    for (let i = 0; i < 84; i++) {
+      const key = new Date(first.getTime() + i * 86400000)
+        .toISOString().slice(0, 10);
+      const old = byDate.get(key);
+      const dot = document.createElement('div');
+      dot.dataset.date = key;
+      for (const category of ['blog', 'portfolio', 'vibe', 'media']) {
+        dot.dataset[category] = old?.dataset[category] ?? '0';
+        dot.dataset[`${category}Href`] = old?.dataset[`${category}Href`] ?? '';
+      }
+      const blog = Number(dot.dataset.blog) > 0;
+      const portfolio = Number(dot.dataset.portfolio) > 0;
+      dot.className = [
+        'grid-dot',
+        blog && 'bright',
+        portfolio && 'orange',
+        blog && portfolio && 'both',
+        Number(dot.dataset.vibe) > 0 && 'vibe',
+        Number(dot.dataset.media) > 0 && 'media',
+      ].filter(Boolean).join(' ');
+      dot.innerHTML = '<span class="grid-dot-copy"><strong></strong><span class="grid-dot-actions"></span></span>';
+      newDots.push(dot);
+
+      if (i % 7 === 0) {
+        const label = document.createElement('span');
+        const dd = key.slice(8, 10);
+        label.textContent = dd === '01' ? `${key.slice(5, 7)}/${dd}` : dd;
+        labels.push(label);
+      }
+    }
+    grid.replaceChildren(...newDots);
+    axis.replaceChildren(...labels);
+    root.querySelector('.matrix-hover-info')?.classList.remove('is-visible');
+    return true;
+  };
+
   const initUnifiedMatrix = () => {
     const root = document.querySelector('.dot-stage');
     if (!root) return;
 
     /* Safe on reload / Astro navigation: rebuild once per current DOM. */
+    if (rollMatrixWeek(root)) {
+      delete root.dataset.unifiedMatrixReady;
+    }
     if (root.dataset.unifiedMatrixReady === '1') return;
     root.dataset.unifiedMatrixReady = '1';
 
@@ -2296,6 +2357,13 @@ const dotLinks = [
   }
 
   document.addEventListener('astro:page-load', initUnifiedMatrix);
+  // Once per minute, and when the tab is brought back to the foreground.
+  if (!window.__nexusMatrixJstWeekTicker) {
+    window.__nexusMatrixJstWeekTicker = window.setInterval(initUnifiedMatrix, 60000);
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') initUnifiedMatrix();
+    });
+  }
 })();
 </script>
 
