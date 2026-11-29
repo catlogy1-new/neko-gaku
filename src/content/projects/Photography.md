@@ -2,9 +2,9 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T08:24:10.783Z
+updatedDate: 2026-11-29T08:27:11.705Z
 draft: false
-heroImage: /Portfolio/GR7.jpg
+heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
   - src: /images/portfolio/raia.jpg
     title: My Baby
@@ -83,6 +83,9 @@ galleryImages:
     alt: ''
   - src: /Portfolio/image11.jpeg
     title: Kabukicho
+    alt: ''
+  - src: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
+    title: Kamagasaki
     alt: ''
 photographyNote:
   index: ''
