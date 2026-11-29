@@ -53,11 +53,7 @@ for (const project of projectPosts) {
   const key = toDateKey(project.data.updatedDate ?? project.data.date);
   projectsByDate.set(key, (projectsByDate.get(key) ?? 0) + 1);
   if (!projectHrefByDate.has(key)) {
-    const href =
-      project.id.toLowerCase() === 'photography'
-        ? '/projects/'
-        : `/projects/${project.id}/`;
-    projectHrefByDate.set(key, href);
+    projectHrefByDate.set(key, '/projects/');
   }
 }
 
