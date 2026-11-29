@@ -10,7 +10,7 @@ tags:
 series:
   - the loss of a child
 comments: true
-heroImage: /イジメ/らいあ.jpeg
+heroImage: /Blog/らいあ.jpg
 japaneseTitle: 世界中の子供たちが笑顔でありますように
 japaneseDescription: 消えそうで消えない記憶の残骸
 japaneseBody: |
