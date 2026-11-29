@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T04:45:23.714Z
+updatedDate: 2026-11-29T05:22:10.673Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
@@ -85,7 +85,7 @@ photographyNote:
   title: Definitions of Photography and Photographing
   paragraphs:
     - |-
-
+      ＿＿＿＿＿＿＿＿＿
 
       ▼ Photograph（写真）
 
@@ -99,6 +99,7 @@ photographyNote:
 
       ファッション性とエンターテイメント性の様式を担保に、予定調和と承認欲求の戯れから発症する過換気症候群。
 
+      ＿＿＿＿＿＿＿＿＿
 
       That's all.
       Nothing more, nothing less.
