@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T03:09:00.585Z
+updatedDate: 2026-11-29T03:10:08.519Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
@@ -74,6 +74,9 @@ galleryImages:
     alt: ''
   - src: /Portfolio/%E8%B6%B3.jpeg
     title: Untitled
+    alt: ''
+  - src: /Portfolio/kamagasaki.jpeg
+    title: Kamagasaki
     alt: ''
 photographyNote:
   index: ''
