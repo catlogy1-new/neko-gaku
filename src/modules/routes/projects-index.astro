@@ -2991,53 +2991,48 @@ body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hid
 
 
 
-/* REMAINS PAGER BALANCED V3 */
-body.blog-detail-page:has(.portfolio-section)
-.portfolio-section .remains-pager[data-remains-pager] {
+
+/* REMAINS PAGER SIZING V4 */
+.portfolio-section .remains-pager[data-remains-pager]:not([hidden]) {
   display: grid !important;
-  grid-template-columns: 82px minmax(0,1fr) 82px !important;
+  grid-template-columns: 68px minmax(0, 1fr) 68px !important;
   align-items: center !important;
   gap: 8px !important;
 }
 
-body.blog-detail-page:has(.portfolio-section)
 .portfolio-section .remains-pager[data-remains-pager] .remains-pager-button {
   box-sizing: border-box !important;
-  width: 82px !important;
-  min-width: 82px !important;
-  max-width: 82px !important;
-  height: 32px !important;
-  min-height: 32px !important;
-  padding: 0 7px !important;
-  gap: 4px !important;
-  font-size: 11px !important;
+  width: 68px !important;
+  min-width: 68px !important;
+  max-width: 68px !important;
+  height: 30px !important;
+  min-height: 30px !important;
+  padding: 0 4px !important;
+  gap: 3px !important;
+  font-size: 10px !important;
   line-height: 1 !important;
-  letter-spacing: .02em !important;
+  letter-spacing: 0 !important;
   white-space: nowrap;
 }
 
-body.blog-detail-page:has(.portfolio-section)
 .portfolio-section .remains-pager[data-remains-pager] .remains-pager-button span {
   font-size: 12px !important;
 }
 
-body.blog-detail-page:has(.portfolio-section)
 .portfolio-section .remains-pager[data-remains-pager] .remains-pager-indicator {
   font-size: 11px !important;
-  letter-spacing: .02em !important;
   line-height: 1.3 !important;
-  font-variant-numeric: tabular-nums;
+  letter-spacing: 0 !important;
   white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 520px) {
-  body.blog-detail-page:has(.portfolio-section)
-  .portfolio-section .remains-pager[data-remains-pager] {
-    grid-template-columns: 80px minmax(0,1fr) 80px !important;
+  .portfolio-section .remains-pager[data-remains-pager]:not([hidden]) {
+    grid-template-columns: 80px minmax(0, 1fr) 80px !important;
     gap: 5px !important;
   }
 
-  body.blog-detail-page:has(.portfolio-section)
   .portfolio-section .remains-pager[data-remains-pager] .remains-pager-button {
     width: 80px !important;
     min-width: 80px !important;
@@ -3045,21 +3040,21 @@ body.blog-detail-page:has(.portfolio-section)
     height: 34px !important;
     min-height: 34px !important;
     padding: 0 6px !important;
+    gap: 4px !important;
     font-size: 11px !important;
   }
 
-  body.blog-detail-page:has(.portfolio-section)
   .portfolio-section .remains-pager[data-remains-pager] .remains-pager-button span {
     font-size: 13px !important;
   }
 
-  body.blog-detail-page:has(.portfolio-section)
   .portfolio-section .remains-pager[data-remains-pager] .remains-pager-indicator {
-    font-size: clamp(9px, 2.8vw, 12px) !important;
+    font-size: clamp(11px, 3.4vw, 14px) !important;
     letter-spacing: 0 !important;
   }
 }
-/* REMAINS PAGER BALANCED V3 END */
+/* REMAINS PAGER SIZING V4 END */
+
 </style>
 
 
