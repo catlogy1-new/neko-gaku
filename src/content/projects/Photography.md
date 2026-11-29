@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T03:07:33.576Z
+updatedDate: 2026-11-29T03:08:24.052Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
@@ -68,6 +68,9 @@ galleryImages:
     alt: ''
   - src: /Portfolio/kabukityou.png
     title: Kabukicho
+    alt: ''
+  - src: /Portfolio/%E6%89%8B.jpeg
+    title: Untitled
     alt: ''
   - src: ''
     title: ''
