@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T04:16:50.686Z
+updatedDate: 2026-11-29T04:30:07.524Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
@@ -85,6 +85,7 @@ photographyNote:
   title: Definitions of Photography and Photographing
   paragraphs:
     - |
+
       ▼ Photograph（写真）
       A phenomenon in which pixels shift freely like a kaleidoscope, never perceived in the same form twice, whispering of the indeterminacy of existence.
 
