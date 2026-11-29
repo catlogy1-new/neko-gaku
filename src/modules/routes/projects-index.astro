@@ -2961,14 +2961,14 @@ body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hid
 }
 .portfolio-section .remains-pager-button {
   display: inline-flex; align-items: center; justify-content: center;
-  gap: 10px; min-height: 40px; min-width: 98px; padding: 8px 14px;
+  gap: 6px; min-height: 33px; min-width: 78px; padding: 6px 10px;
   border: 1px solid rgba(183,255,0,.35); border-radius: 3px;
   color: #e2e8d8; background: linear-gradient(125deg,#101410,#202720);
-  font-family: inherit; font-size: .64rem; font-weight: 700;
+  font-family: inherit; font-size: .58rem; font-weight: 700;
   letter-spacing: .16em; cursor: pointer;
   transition: border-color 180ms, background 180ms, color 180ms, transform 180ms, box-shadow 180ms;
 }
-.portfolio-section .remains-pager-button span { font-size: 1rem; line-height: 1; color: #b7ff00; }
+.portfolio-section .remains-pager-button span { font-size: .85rem; line-height: 1; color: #b7ff00; }
 .portfolio-section .remains-pager-button:not(:disabled):hover {
   border-color: #b44718; background: #232016; color: #fff;
   box-shadow: 0 0 0 1px rgba(180,71,24,.2), 0 5px 22px rgba(0,0,0,.24);
@@ -2976,10 +2976,11 @@ body.blog-detail-page:has(.portfolio-section) .portfolio-grid > .visual-card[hid
 }
 .portfolio-section .remains-pager-button:focus-visible { outline: 2px solid #b7ff00; outline-offset: 4px; }
 .portfolio-section .remains-pager-button:disabled { opacity: .32; cursor: default; }
-.portfolio-section .remains-pager-indicator { color: #b7ff00; font-size: .62rem; letter-spacing: .13em; text-align: center; white-space: nowrap; }
+.portfolio-section .remains-pager-indicator { color: #b7ff00; font-size: .56rem; letter-spacing: .13em; text-align: center; white-space: nowrap; }
 @media (max-width: 520px) {
-  .portfolio-section .remains-pager-button { min-width: 80px; padding: 8px 10px; gap: 6px; font-size: .57rem; }
-  .portfolio-section .remains-pager-indicator { font-size: .5rem; letter-spacing: .03em; }
+  .portfolio-section .remains-pager-button { min-height: 28px; min-width: 60px; padding: 5px 6px; gap: 4px; font-size: .49rem; letter-spacing: .05em; }
+  .portfolio-section .remains-pager-button span { font-size: .72rem; }
+  .portfolio-section .remains-pager-indicator { font-size: .43rem; letter-spacing: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portfolio-section .portfolio-grid, .portfolio-section .remains-pager-button { transition: none !important; }
