@@ -1,8 +1,8 @@
 ---
 title: NEXUS / SITE SYSTEM
 description: 'A personal publishing system connecting writing, photography, short-form signals, media, and research through a single navigational structure.'
-date: 2026-08-29T00:00:00.000Z
-updatedDate: 2026-11-29T00:44:12.137Z
+date: 2026-08-30T00:00:00.000Z
+updatedDate: 2026-11-29T00:47:25.911Z
 draft: false
 tags:
   - Astro
