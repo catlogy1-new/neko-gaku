@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T04:05:07.120Z
+updatedDate: 2026-11-29T04:12:36.832Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
