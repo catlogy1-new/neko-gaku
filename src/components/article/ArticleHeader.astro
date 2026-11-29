@@ -66,6 +66,15 @@ const isArchiveHeader = variant === 'archive';
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 const ui = getUiText(await getSiteConfig());
 const wordCountLabel = ui.article.wordCount(wordCount);
+// NEXUS_SEO_LANG_LINK_V1
+const normalizedLanguagePath = pathname.endsWith('/') ? pathname : `${pathname}/`;
+const languageMatch = /^\/blog\/([^/]+)\/(?:ja\/)?$/.exec(normalizedLanguagePath);
+const isJapaneseArticlePath = Boolean(languageMatch && normalizedLanguagePath.endsWith('/ja/'));
+const languageHref = hasJapaneseTranslation && languageMatch
+  ? isJapaneseArticlePath
+    ? `${basePath}/blog/${languageMatch[1]}/`
+    : `${basePath}/blog/${languageMatch[1]}/ja/`
+  : undefined;
 const blogArticleId = /^\/blog\/([^/]+)\/?$/.exec(pathname)?.[1];
 const tinaEditHref = blogArticleId
   ? `${basePath}/admin/index.html#/collections/edit/blog/${encodeURIComponent(blogArticleId)}`
@@ -193,15 +202,16 @@ const tinaEditHref = blogArticleId
   data-ja-description={japaneseDescription}
   data-editor-href={`${basePath}/admin/#/~${pathname}`}
 >
-  <button
-      class="editorial-language"
-      type="button"
-      data-japanese-original
-      data-current-lang="en"
-      aria-label="日本語訳を表示"
-    >
-      日本語
-    </button>
+  {languageHref ? (
+  <a class="editorial-language" href={languageHref}
+     aria-label={isJapaneseArticlePath ? 'Read English version' : '日本語版を読む'}
+     style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;">
+    {isJapaneseArticlePath ? 'English' : '日本語'}
+  </a>
+) : (
+  <button class="editorial-language" type="button" data-japanese-original
+    data-current-lang="en" aria-label="日本語訳を表示">日本語</button>
+)}
 
   <div class="editorial-menu-wrap">
     <button

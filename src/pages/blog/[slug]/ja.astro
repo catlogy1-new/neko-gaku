@@ -1,0 +1,19 @@
+---
+import { type CollectionEntry, getCollection } from 'astro:content';
+import BlogArticle from '../../../layouts/BlogArticle.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) =>
+    !data.draft && Boolean(
+      data.japaneseTitle?.trim() &&
+      data.japaneseDescription?.trim() &&
+      data.japaneseBody?.trim()
+    )
+  );
+  return posts.map((post) => ({ params: { slug: post.id }, props: post }));
+}
+
+type Props = CollectionEntry<'blog'>;
+const post = Astro.props;
+---
+<BlogArticle post={post} headings={[]} japaneseOnly={true} />

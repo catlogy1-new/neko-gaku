@@ -37,6 +37,7 @@ type SidebarConfig = {
 
 interface Props {
   tinaSlug?: string;
+  japaneseOnly?: boolean;
   post?: {
     id: string;
     collection?: string;
@@ -82,6 +83,7 @@ interface Props {
 }
 
 const props = Astro.props;
+const japaneseOnly = props.japaneseOnly === true;
 const palette = await getThemePalette();
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 const headings = props.headings ?? [];
@@ -109,6 +111,10 @@ const japaneseTitle = (post.data.japaneseTitle ?? '').trim();
 const japaneseDescription = (post.data.japaneseDescription ?? '').trim();
 const japaneseBody = (post.data.japaneseBody ?? '').trim();
 const hasJapaneseTranslation = isBlogPost && Boolean(japaneseTitle && japaneseDescription && japaneseBody);
+const englishArticlePath = `/blog/${post.id}/`;
+const japaneseArticlePath = `/blog/${post.id}/ja/`;
+const englishArticleUrl = new URL(englishArticlePath, Astro.site ?? Astro.url).href;
+const japaneseArticleUrl = new URL(japaneseArticlePath, Astro.site ?? Astro.url).href;
 const japaneseParagraphs = hasJapaneseTranslation
   ? japaneseBody.split(/\n\s*\n/).filter(Boolean)
   : [];
@@ -204,9 +210,15 @@ const hasSidebar = false;
 ---
 
 <!doctype html>
-<html lang={ui.locale} data-palette={palette}>
+<html lang={japaneseOnly ? 'ja' : ui.locale} data-palette={palette}>
   <head>
-    <BaseHead title={title} description={description} />
+    <BaseHead title={japaneseOnly ? japaneseTitle : title} description={japaneseOnly ? japaneseDescription : description} />
+{hasJapaneseTranslation && (
+  <>
+    <link rel="alternate" hreflang="en" href={englishArticleUrl} />
+    <link rel="alternate" hreflang="ja" href={japaneseArticleUrl} />
+  </>
+)}
     {
       comments.provider === 'waline' && comments.enabled && (
         <link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css" />
@@ -220,11 +232,11 @@ const hasSidebar = false;
     <main class:list={['blog-layout', { 'blog-layout-centered': !hasSidebar }]} data-pagefind-body>
       <div class="article-column">
         <article class="article-card">
-          {isBlogPost && props.tinaSlug ? (
+          {isBlogPost && props.tinaSlug && !japaneseOnly ? (
             <TinaIsland name="blog-header" wrapper={{ tag: "div" }} params={{ slug: props.tinaSlug, seriesName: seriesContext?.name ?? "", seriesCurrent: seriesContext?.current ?? 0, seriesTotal: seriesContext?.total ?? 0 }}>
           <ArticleHeader
-            title={title}
-            description={description}
+            title={japaneseOnly ? japaneseTitle : title}
+            description={japaneseOnly ? japaneseDescription : description}
             japaneseTitle={japaneseTitle}
             japaneseDescription={japaneseDescription}
             hasJapaneseTranslation={hasJapaneseTranslation}
@@ -247,8 +259,8 @@ const hasSidebar = false;
             </TinaIsland>
           ) : (
           <ArticleHeader
-            title={title}
-            description={description}
+            title={japaneseOnly ? japaneseTitle : title}
+            description={japaneseOnly ? japaneseDescription : description}
             japaneseTitle={japaneseTitle}
             japaneseDescription={japaneseDescription}
             hasJapaneseTranslation={hasJapaneseTranslation}
@@ -280,18 +292,19 @@ const hasSidebar = false;
 
           <section
             id="article-start"
-            class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
+            hidden={japaneseOnly}
+class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
           >
             <slot />
           </section>
 
-          {hasJapaneseTranslation && (
-            <section
+          {hasJapaneseTranslation && japaneseOnly && (
+<section
               id="article-start-ja"
               class:list={['article-content', 'nexus-japanese-body', { 'article-content-ui': contentFont === 'ui' }]}
               lang="ja"
               aria-label="日本語訳"
-              hidden
+
             >
 
 
