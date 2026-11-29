@@ -1,6 +1,7 @@
 ---
 title: Eugenics
 headerKicker: Humanity's Greatest Mistake
+tocVisibility: 'off'
 description: Are you trying to repeat Aktion T4?
 date: '2026-11-30'
 draft: false
