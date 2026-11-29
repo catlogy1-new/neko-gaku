@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-11-29T08:23:43.265Z
+updatedDate: 2026-11-29T08:24:10.783Z
 draft: false
 heroImage: /Portfolio/GR7.jpg
 galleryImages:
@@ -98,6 +98,7 @@ photographyNote:
       A phenomenon in which pixels shift freely like a kaleidoscope, never perceived in the same form twice, whispering of the indeterminacy of existence.
 
       ピクセルがあたかも万華鏡のように自在に変化し、二度と同じ形では知覚できない、実在の不確定さを囁く現象。
+
 
       ▼ Shooting （撮影）
 
