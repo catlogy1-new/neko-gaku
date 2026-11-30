@@ -3349,12 +3349,23 @@ body.blog-detail-page:not(:has(.portfolio-section))
 
   font-size: 0.95rem !important;
 
-  line-height: 1.75 !important;
+  line-height: 1.6 !important;
 
   overflow-wrap: anywhere !important;
 
   outline: none !important;
 }
+
+/* Keep comment paragraphs compact, separate from article prose. */
+body.blog-detail-page:not(:has(.portfolio-section))
+.nexus-comment-item__body :is(p, div) {
+  margin: 0 !important;
+}
+body.blog-detail-page:not(:has(.portfolio-section))
+.nexus-comment-item__body :is(p, div) + :is(p, div) {
+  margin-top: 0.6em !important;
+}
+
 
 
 body.blog-detail-page:not(:has(.portfolio-section))

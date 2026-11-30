@@ -908,7 +908,9 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
       .replaceAll('>', '&gt;')
       .replaceAll('"', '&quot;')
       .replaceAll("'", '&#39;')
-      .replace(/\r?\n/g, '<br>');
+      .replace(/\r\n?/g, '\n')
+      .replace(/\n(?:[ \t]*\n)+/g, '\n\n')
+      .replace(/\n/g, '<br>');
 
 
 
