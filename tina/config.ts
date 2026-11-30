@@ -9,6 +9,41 @@ const branch =
   "main";
 
 export default defineConfig({
+
+  // Restore the file picker for the TinaCMS Media Manager Upload button.
+  cmsCallback: (cms) => {
+    if (typeof document !== "undefined") {
+      const win = window as Window & {
+        __nekogakuMediaUploadFix?: boolean;
+      };
+
+      if (!win.__nekogakuMediaUploadFix) {
+        win.__nekogakuMediaUploadFix = true;
+
+        document.addEventListener("click", (event) => {
+          if (!(event.target instanceof Element)) return;
+
+          const button = event.target.closest("button");
+          if (!button || button.textContent?.trim() !== "Upload") return;
+
+          const inputs = document.querySelectorAll<HTMLInputElement>(
+            'input[type="file"]'
+          );
+
+          if (inputs.length !== 1) return;
+
+          event.preventDefault();
+          event.stopImmediatePropagation();
+
+          inputs[0].value = "";
+          inputs[0].click();
+        }, true);
+      }
+    }
+
+    return cms;
+  },
+
   branch,
 
   // Get this from tina.io
