@@ -15,6 +15,7 @@ export default defineConfig({
     if (typeof document !== "undefined") {
       const win = window as Window & {
         __nekogakuMediaUploadFix?: boolean;
+        __nekogakuBlogPasteFix?: boolean;
       };
 
       if (!win.__nekogakuMediaUploadFix) {
@@ -37,6 +38,51 @@ export default defineConfig({
 
           inputs[0].value = "";
           inputs[0].click();
+        }, true);
+      }
+
+      // Normalize plain-text paragraph breaks when pasting into Blog.
+      if (!win.__nekogakuBlogPasteFix) {
+        win.__nekogakuBlogPasteFix = true;
+
+        document.addEventListener("paste", (event) => {
+          if (!window.location.hash.includes("/blog/")) return;
+          if (!(event.target instanceof Element)) return;
+
+          const editor = event.target.closest(
+            '[data-slate-editor="true"]'
+          );
+          if (!editor) return;
+
+          const clipboard = event.clipboardData;
+          if (!clipboard) return;
+
+          // Leave formatted HTML and Slate content untouched.
+          if (
+            clipboard.types.includes("text/html") ||
+            clipboard.types.includes("application/x-slate-fragment")
+          ) return;
+
+          const original = clipboard.getData("text/plain");
+          if (!original) return;
+
+          const normalized = original
+            .replace(/\r\n?/g, "\n")
+            .replace(/\n(?:[ \t]*\n)+/g, "\n");
+
+          if (normalized === original) return;
+
+          const replacement = new DataTransfer();
+          replacement.setData("text/plain", normalized);
+
+          try {
+            Object.defineProperty(event, "clipboardData", {
+              configurable: true,
+              value: replacement,
+            });
+          } catch {
+            console.warn("Blog paste normalization skipped");
+          }
         }, true);
       }
     }
