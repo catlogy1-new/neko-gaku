@@ -66,14 +66,25 @@ export default defineConfig({
           const original = clipboard.getData("text/plain");
           if (!original) return;
 
-          const normalized = original
-            .replace(/\r\n?/g, "\n")
-            .replace(/\n(?:[ \t]*\n)+/g, "\n");
+          const text = original.replace(/\r\n?/g, "\n");
+          if (!text.includes("\n")) return;
 
-          if (normalized === original) return;
+          // One newline = soft break; blank line = new paragraph.
+          const escapeHTML = (value: string) => value
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;");
+
+          const html = text
+            .split(/\n[ \t]*\n+/)
+            .map((paragraph) =>
+              `<p>${paragraph.split("\n").map(escapeHTML).join("<br>")}</p>`
+            )
+            .join("");
 
           const replacement = new DataTransfer();
-          replacement.setData("text/plain", normalized);
+          replacement.setData("text/plain", text);
+          replacement.setData("text/html", html);
 
           try {
             Object.defineProperty(event, "clipboardData", {
