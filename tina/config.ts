@@ -950,46 +950,6 @@ export default defineConfig({
           include: "*",
         },
         ui: {
-          router: async ({ document }) => {
-            const relativePath = document._sys.relativePath;
-            const match = /^([a-zA-Z0-9_-]+)\.md$/.exec(relativePath);
-
-            if (!match) {
-              return undefined;
-            }
-
-            const slug = match[1];
-            const route = `/blog/${slug.toLowerCase()}/`;
-
-            try {
-              const response = await fetch(route, {
-                cache: "no-store",
-              });
-
-              if (!response.ok) {
-                return undefined;
-              }
-
-              const html = await response.text();
-              const page = new DOMParser().parseFromString(
-                html,
-                "text/html",
-              );
-
-              const marker = `/tina-island/blog-body?slug=${slug}`;
-
-              const hasBlogIsland = Array.from(
-                page.querySelectorAll("[data-tina-island]"),
-              ).some(
-                (element) =>
-                  element.getAttribute("data-tina-island") === marker,
-              );
-
-              return hasBlogIsland ? route : undefined;
-            } catch {
-              return undefined;
-            }
-          },
           allowedActions: {
             create: true,
             delete: true,
