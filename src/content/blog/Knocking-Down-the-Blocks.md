@@ -64,6 +64,12 @@ japaneseBody: |
 
   僕も、「いろはにほへと」を切り刻んで、自分という存在を消し、この誰も読まないであろう駄文を乱立させつつ、偶然ここに来た他者の液晶画面を汚しながら静かに死を迎え、その死はパンダの赤ちゃんが産まれたニュースより誰にも知れ渡ることのない犬死にだけど、それが僕の一生だ。
 
+  大金持ちだろうが、貧困者だろうが、障害者であろうが健常者であろうが、みんな平等に死ぬんだ。
+  これほど平等なことはない。
+
+  全力で生きよう。
+  そして、出来るなら笑顔のままで死のう。
+
   単純に幼稚園児がパズルゲームに夢中になってるのと同じだろうね。
   僕のようなボキャブラリーが貧困な低脳だからこそ、パズルゲームはピースが増えて楽しくなる。
 
@@ -135,6 +141,12 @@ That was the whole life of Debuko Oyama.
 I, too, want to chop up the "Iroha" and erase myself.\
 I'll keep churning out this junk writing that nobody will probably read, soiling the screens of strangers who happen to land here, and quietly meet my death. It will be a dog's death, known to fewer people than the news of a baby panda being born.\
 But that is my life.
+
+Whether you're filthy rich or poor, disabled or able-bodied, we all die equally. Nothing is more equal than that.
+
+Let's live with everything we've got.
+
+And if we can, let's go out with a smile on our faces.
 
 It's probably no different from a kindergartner absorbed in a puzzle game. Because my vocabulary is poor and my intellect is low, the puzzle only gets more fun as the pieces multiply.
 
