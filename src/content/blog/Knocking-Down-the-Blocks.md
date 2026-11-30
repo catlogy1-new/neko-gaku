@@ -12,7 +12,7 @@ comments: true
 heroImage: /積み木.jpg
 showHeroImage: true
 japaneseTitle: 積木崩し
-japaneseDescription: 自分が泡のように消えていくんだ
+japaneseDescription: 自分が泡のように消えていくんだ　
 japaneseBody: |
   僕は東京のストリートスナップ界隈ではそこそこ名前が売れてた。
   具体的には写真家の星玄人さん、梁丞佑さん、山内道雄さん達に可愛がられていた。
