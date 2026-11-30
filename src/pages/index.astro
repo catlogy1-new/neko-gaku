@@ -2179,7 +2179,10 @@ const dotLinks = [
       const key = new Date(first.getTime() + i * 86400000)
         .toISOString().slice(0, 10);
       const old = byDate.get(key);
-      const dot = document.createElement('div');
+      // Preserve Astro scoped CSS attributes.
+      const dot = (old ?? dots[0]).cloneNode(true);
+      dot.removeAttribute('tabindex');
+      dot.removeAttribute('role');
       dot.dataset.date = key;
       for (const category of ['blog', 'portfolio', 'vibe', 'media']) {
         dot.dataset[category] = old?.dataset[category] ?? '0';
@@ -2195,11 +2198,22 @@ const dotLinks = [
         Number(dot.dataset.vibe) > 0 && 'vibe',
         Number(dot.dataset.media) > 0 && 'media',
       ].filter(Boolean).join(' ');
-      dot.innerHTML = '<span class="grid-dot-copy"><strong></strong><span class="grid-dot-actions"></span></span>';
+      const titleEl = dot.querySelector('.grid-dot-copy strong');
+      const actionsEl = dot.querySelector('.grid-dot-actions');
+      if (!titleEl || !actionsEl) {
+        throw new Error('Matrix dot template is incomplete');
+      }
+      titleEl.textContent = '';
+      actionsEl.replaceChildren();
       newDots.push(dot);
 
       if (i % 7 === 0) {
-        const label = document.createElement('span');
+        const labelTemplate = axis.querySelector('span');
+        if (!labelTemplate) {
+          throw new Error('Matrix axis template is missing');
+        }
+        const label = labelTemplate.cloneNode(false);
+        label.removeAttribute('class');
         const dd = key.slice(8, 10);
         label.textContent = dd === '01' ? `${key.slice(5, 7)}/${dd}` : dd;
         labels.push(label);
