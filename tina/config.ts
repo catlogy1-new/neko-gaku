@@ -58,10 +58,9 @@ export default defineConfig({
           if (!clipboard) return;
 
           // Leave formatted HTML and Slate content untouched.
-          if (
-            clipboard.types.includes("text/html") ||
-            clipboard.types.includes("application/x-slate-fragment")
-          ) return;
+          // Use plain-text line breaks even when Notepad supplies HTML.
+          // Preserve internal Slate fragments.
+          if (clipboard.types.includes("application/x-slate-fragment")) return;
 
           const original = clipboard.getData("text/plain");
           if (!original) return;
