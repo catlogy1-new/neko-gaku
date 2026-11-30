@@ -77,7 +77,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: bun run wrangler deploy --config dist/server/wrangler.json
+        run: bun scripts/prepare-cloudflare-photo.mjs && bun run wrangler deploy --config dist/server/wrangler.json
 
       - name: Verify public site
         run: |
