@@ -144,8 +144,7 @@ But that is my life.
 
 Whether you're filthy rich or poor, disabled or able-bodied, we all die equally. Nothing is more equal than that.
 
-Let's live with everything we've got.
-
+Let's live with everything we've got.\
 And if we can, let's go out with a smile on our faces.
 
 It's probably no different from a kindergartner absorbed in a puzzle game. Because my vocabulary is poor and my intellect is low, the puzzle only gets more fun as the pieces multiply.
