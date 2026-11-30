@@ -18,7 +18,7 @@ sticky: true
 heroImage: /Drag/Drag.jpg
 heroImagePosition: above-kicker
 showHeroImage: true
-japaneseTitle: 親愛なる薬物依存症者たちへ
+japaneseTitle: 親愛なる薬物依存症者たちへ　
 japaneseDescription: ゆっくり行こうよ
 japaneseBody: |
   僕は元薬物依存者です。
