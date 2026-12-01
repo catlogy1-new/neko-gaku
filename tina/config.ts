@@ -1,4 +1,5 @@
 import { defineConfig } from "tinacms";
+import BlogBodyPasteField from "./components/BlogBodyPasteField";
 
 // Your hosting provider likely exposes this as an environment variable
 const branch =
@@ -15,7 +16,6 @@ export default defineConfig({
     if (typeof document !== "undefined") {
       const win = window as Window & {
         __nekogakuMediaUploadFix?: boolean;
-        __nekogakuBlogPasteFix?: boolean;
       };
 
       if (!win.__nekogakuMediaUploadFix) {
@@ -41,60 +41,6 @@ export default defineConfig({
         }, true);
       }
 
-      // Normalize plain-text paragraph breaks when pasting into Blog.
-      if (!win.__nekogakuBlogPasteFix) {
-        win.__nekogakuBlogPasteFix = true;
-
-        document.addEventListener("paste", (event) => {
-          if (!window.location.hash.includes("/blog/")) return;
-          if (!(event.target instanceof Element)) return;
-
-          const editor = event.target.closest(
-            '[data-slate-editor="true"]'
-          );
-          if (!editor) return;
-
-          const clipboard = event.clipboardData;
-          if (!clipboard) return;
-
-          // Leave formatted HTML and Slate content untouched.
-          // Use plain-text line breaks even when Notepad supplies HTML.
-          // Preserve internal Slate fragments.
-          if (clipboard.types.includes("application/x-slate-fragment")) return;
-
-          const original = clipboard.getData("text/plain");
-          if (!original) return;
-
-          const text = original.replace(/\r\n?/g, "\n");
-          if (!text.includes("\n")) return;
-
-          // One newline = soft break; blank line = new paragraph.
-          const escapeHTML = (value: string) => value
-            .replace(/&/g, "&amp;")
-            .replace(/</g, "&lt;")
-            .replace(/>/g, "&gt;");
-
-          const html = text
-            .split(/\n[ \t]*\n+/)
-            .map((paragraph) =>
-              `<p>${paragraph.split("\n").map(escapeHTML).join("<br>")}</p>`
-            )
-            .join("");
-
-          const replacement = new DataTransfer();
-          replacement.setData("text/plain", text);
-          replacement.setData("text/html", html);
-
-          try {
-            Object.defineProperty(event, "clipboardData", {
-              configurable: true,
-              value: replacement,
-            });
-          } catch {
-            console.warn("Blog paste normalization skipped");
-          }
-        }, true);
-      }
     }
 
     return cms;
@@ -1143,6 +1089,9 @@ export default defineConfig({
             isBody: true,
             parser: {
               type: "markdown",
+            },
+            ui: {
+              component: BlogBodyPasteField,
             },
           },
         ],
