@@ -111,3 +111,10 @@ Juvenile classification homes normally only take kids from age 12, but I was com
 But I never felt remorse, and I never would. It was all just fun. Of course it was. I had the time of my life.
 
 Sorry for making you uncomfortable. But I've lived a life several times more uncomfortable than yours, so that's where this story ends.
+
+ddddd\
+ddddd
+
+ddddd
+
+dddddd
