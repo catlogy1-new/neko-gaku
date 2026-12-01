@@ -2,6 +2,7 @@
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BlogArticle from '../../layouts/BlogArticle.astro';
 import ZoomableImage from '@navfolio/mdx-components/ZoomableImage.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -20,7 +21,16 @@ const tinaSlug = tinaMatch?.[1];
 ---
 
 <BlogArticle post={post} headings={headings} tinaSlug={tinaSlug}>
-  <div>
+  {tinaSlug ? (
+    <TinaIsland
+      name="blog-body"
+      wrapper={{ tag: 'div' }}
+      params={{ slug: tinaSlug }}
+      primary
+    >
+      <Content components={{ img: ZoomableImage }} />
+    </TinaIsland>
+  ) : (
     <Content components={{ img: ZoomableImage }} />
-  </div>
+  )}
 </BlogArticle>
