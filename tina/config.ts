@@ -1137,13 +1137,11 @@ export default defineConfig({
             ],
           },
           {
-            type: "rich-text",
+            type: "string",
             name: "body",
             label: "Article Body",
             isBody: true,
-            parser: {
-              type: "markdown",
-            },
+            ui: { component: "textarea" },
           },
         ],
       },
