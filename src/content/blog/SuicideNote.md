@@ -43,7 +43,7 @@ When I decided to die, the language = signs that allowed me to exist within that
 Cleanly, nothing at all.
 
 All that's left is to press the delete key.\
-This 〈self〉, an uncertain and ugly 〈phenomenon〉—yes, vanishing, appearing, vanishing, appearing, vanishing, appearing… nothing but an uncertain 〈phenomenon〉 that blinks on and off from moment to moment.
+The ⟨self⟩: an uncertain, ugly ⟨phenomenon⟩. Yes—vanishing, appearing, vanishing, appearing, vanishing, appearing… nothing but an uncertain ⟨phenomenon⟩ flickering on and off from one instant to the next. Such is the drivel we call the ⟨self⟩.
 
 To wipe that flicker from this world completely, I delete all my social media, destroy every computer and phone, and leave not a single fragment of what the world calls 〈me〉, that 〈ugly phenomenon〉, behind.\
 So that it would be as if I had never been born, as if I had never existed in this world.
