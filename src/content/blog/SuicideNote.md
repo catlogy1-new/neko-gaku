@@ -4,7 +4,7 @@ headerKicker: Suicide Notes
 tocVisibility: 'off'
 description: The flicker of this fucking afterimage of who I am
 date: '2026-12-02'
-draft: true
+draft: false
 tags:
   - Suicide
   - 自殺
