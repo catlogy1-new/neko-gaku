@@ -4459,7 +4459,7 @@ h2.nexus-more-from-title
 .blog-detail-page .article-content pre:not(.expressive-code pre) code { font-family: inherit !important; font-size: inherit; font-weight: 400; color: #dedfdb !important; background: transparent !important; padding: 0; border: 0; border-radius: 0; white-space: inherit; }
 
 
-/* NEXUS_BLOG_LINK_LIME_20261202
+/* NEXUS_BLOG_LINK_DARKER_LIME_20261202
    Blog article text links only.
    Do not affect navigation or image links.
 */
@@ -4468,7 +4468,7 @@ body.blog-detail-page.nexus-blog-post
 a[href]:not(:has(img)) {
   color: #e2e4df !important;
   text-decoration-line: underline;
-  text-decoration-color: #b7ff00 !important;
+  text-decoration-color: #9fcc00 !important;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
@@ -4476,8 +4476,8 @@ a[href]:not(:has(img)) {
 body.blog-detail-page.nexus-blog-post
 :is(#article-start, #article-start-ja)
 a[href]:not(:has(img)):is(:hover, :focus-visible) {
-  color: #b7ff00 !important;
-  text-decoration-color: #b7ff00 !important;
+  color: #9fcc00 !important;
+  text-decoration-color: #9fcc00 !important;
 }
 
 body.blog-detail-page.nexus-blog-post
