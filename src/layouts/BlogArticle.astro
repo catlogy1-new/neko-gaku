@@ -225,7 +225,7 @@ const hasSidebar = false;
       )
     }
   </head>
-  <body class:list={['blog-detail-page', { 'blog-content-ui': contentFont === 'ui' }]}>
+  <body class:list={['blog-detail-page', { 'blog-content-ui': contentFont === 'ui', 'nexus-blog-post': isBlogPost }]}>
     <BlogTopNav showTocIcon={false} tocItems={[]} />
     <div class="blog-background" aria-hidden="true"></div>
 
