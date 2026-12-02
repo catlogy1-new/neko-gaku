@@ -63,7 +63,8 @@ And you're wondering if there's anything good in life afterward, right?
 Honestly, there's nothing at all, so give up on that 😆\
 That's just how it is.
 
-If you go too fast, you lose control in the curve, don't you? If you slow down a bit, you might turn out to be fine.
+If you go too fast, you lose control in the curve, don't you? \
+If you slow down a bit, you might turn out to be fine.
 
 Beyond that… I've got nothing to say.\
 I won't tell you not to die.\
