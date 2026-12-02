@@ -4505,3 +4505,32 @@ body.blog-detail-page.nexus-blog-post
 .article-content .nexus-text-align-marker[data-align="right"] + p {
   text-align: right !important;
 }
+
+
+/* NEXUS_LIVE_CAPTION_STYLE_20261202 */
+body.blog-detail-page.nexus-blog-post
+.article-content figure.nexus-captioned-blog-image {
+  display: block;
+  max-width: 100%;
+  margin: 28px 0 32px;
+  text-align: center;
+}
+
+body.blog-detail-page.nexus-blog-post
+.article-content figure.nexus-captioned-blog-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+body.blog-detail-page.nexus-blog-post
+.article-content .nexus-captioned-blog-image-text {
+  display: block;
+  margin-top: 10px;
+  color: #929790;
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  text-align: center;
+  overflow-wrap: anywhere;
+}

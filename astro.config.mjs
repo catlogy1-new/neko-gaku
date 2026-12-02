@@ -9,6 +9,7 @@ import cloudflare from '@astrojs/cloudflare';
 import tina from '@tinacms/astro/integration';
 import { tinaAdminDevRedirect } from '@tinacms/astro/vite';
 import { defineConfig } from 'astro/config';
+import { rehypeBlogImageCaptions } from './src/lib/rehypeBlogImageCaptions.mjs';
 import { parse } from 'smol-toml';
 
 import tailwindcss from '@tailwindcss/vite';
@@ -78,7 +79,7 @@ export default defineConfig({
   base: resolvedBase,
   markdown: {
     remarkPlugins: astroPluginConfig.remarkPlugins,
-    rehypePlugins: astroPluginConfig.rehypePlugins,
+    rehypePlugins: [...astroPluginConfig.rehypePlugins, rehypeBlogImageCaptions],
   },
   integrations: [...astroPluginConfig.integrations, mdx(), sitemap(), tina()],
 

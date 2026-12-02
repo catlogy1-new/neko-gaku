@@ -27,6 +27,71 @@ function paragraphText(node: any): string {
   return node.children.map(paragraphText).join("");
 }
 
+
+// NEXUS_LIVE_IMAGE_CAPTION_20261202
+function collectBlogImages(
+  nodes: any[],
+  prefix: number[] = []
+): { path: string; node: any }[] {
+  const result: { path: string; node: any }[] = [];
+
+  nodes.forEach((node, index) => {
+    const path = [...prefix, index];
+
+    if (node?.type === "img" && typeof node.url === "string") {
+      result.push({ path: path.join("."), node });
+    }
+
+    if (Array.isArray(node?.children)) {
+      result.push(...collectBlogImages(node.children, path));
+    }
+  });
+
+  return result;
+}
+
+function updateBlogImage(
+  nodes: any[],
+  path: number[],
+  originalUrl: string,
+  field: "alt" | "caption",
+  value: string
+): any[] {
+  const index = path[0];
+
+  if (!Number.isInteger(index) || !nodes[index]) {
+    throw new Error("画像の位置が変更されました");
+  }
+
+  const next = nodes.slice();
+  const node = next[index];
+
+  if (path.length === 1) {
+    if (node.type !== "img" || node.url !== originalUrl) {
+      throw new Error("対象の画像が変更されました");
+    }
+
+    next[index] = { ...node, [field]: value };
+  } else {
+    if (!Array.isArray(node.children)) {
+      throw new Error("画像を特定できません");
+    }
+
+    next[index] = {
+      ...node,
+      children: updateBlogImage(
+        node.children,
+        path.slice(1),
+        originalUrl,
+        field,
+        value
+      ),
+    };
+  }
+
+  return next;
+}
+
 export default function BlogBodyPasteField(props: any) {
   const [draft, setDraft] = React.useState("");
   const [revision, setRevision] = React.useState(0);
@@ -41,6 +106,68 @@ export default function BlogBodyPasteField(props: any) {
   const bodyChildren = Array.isArray(props.input.value?.children)
     ? props.input.value.children
     : [];
+
+
+  const [imagePath, setImagePath] = React.useState("");
+  const [imageUrl, setImageUrl] = React.useState("");
+  const [altDraft, setAltDraft] = React.useState("");
+  const [captionDraft, setCaptionDraft] = React.useState("");
+  const [imageError, setImageError] = React.useState("");
+
+  const images = collectBlogImages(bodyChildren);
+
+  const selectedImage = images.find(
+    (item) =>
+      item.path === imagePath &&
+      item.node.url === imageUrl
+  );
+
+  const selectImage = (item: {
+    path: string;
+    node: any;
+  }) => {
+    setImagePath(item.path);
+    setImageUrl(item.node.url);
+    setAltDraft(item.node.alt ?? "");
+    setCaptionDraft(item.node.caption ?? "");
+    setImageError("");
+  };
+
+  const editImage = (
+    field: "alt" | "caption",
+    value: string
+  ) => {
+    try {
+      if (!selectedImage) {
+        throw new Error("画像を選択してください");
+      }
+
+      const current = props.input.value;
+
+      if (!Array.isArray(current?.children)) {
+        throw new Error("本文を読み込めません");
+      }
+
+      const path = imagePath.split(".").map(Number);
+
+      props.input.onChange({
+        ...current,
+        children: updateBlogImage(
+          current.children,
+          path,
+          imageUrl,
+          field,
+          value
+        ),
+      });
+
+      setImageError("");
+    } catch (err) {
+      setImageError(
+        err instanceof Error ? err.message : String(err)
+      );
+    }
+  };
 
   const paragraphs = bodyChildren
     .map((node: any, index: number) => ({
@@ -336,6 +463,183 @@ export default function BlogBodyPasteField(props: any) {
           </p>
         )}
       </div>
+
+
+      {images.length > 0 && (
+        <section
+          className="nexus-image-caption-live"
+          style={{
+            border: "1px solid #aaa",
+            borderRadius: "8px",
+            padding: "16px",
+            marginBottom: "16px",
+          }}
+        >
+          <div style={{
+            fontWeight: 600,
+            marginBottom: "12px",
+          }}>
+            画像のALT・キャプション
+          </div>
+
+          <div style={{
+            display: "flex",
+            gap: "10px",
+            overflowX: "auto",
+            paddingBottom: "10px",
+          }}>
+            {images.map((item, index) => {
+              const active =
+                selectedImage?.path === item.path;
+
+              return (
+                <button
+                  key={item.path}
+                  type="button"
+                  onClick={() => selectImage(item)}
+                  aria-pressed={active}
+                  style={{
+                    flex: "0 0 118px",
+                    minWidth: "118px",
+                    padding: "6px",
+                    borderRadius: "6px",
+                    border: active
+                      ? "2px solid #88bb00"
+                      : "1px solid #aaa",
+                    background: active
+                      ? "#eef5db"
+                      : "transparent",
+                    cursor: "pointer",
+                  }}
+                >
+                  <img
+                    src={item.node.url}
+                    alt=""
+                    loading="lazy"
+                    style={{
+                      width: "100%",
+                      height: "75px",
+                      objectFit: "contain",
+                    }}
+                  />
+                  <span style={{
+                    display: "block",
+                    marginTop: "5px",
+                    fontSize: "12px",
+                  }}>
+                    画像 {index + 1}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          {selectedImage && (
+            <div style={{ marginTop: "14px" }}>
+              <label
+                htmlFor="nexus-live-image-alt"
+                style={{
+                  display: "block",
+                  marginBottom: "6px",
+                }}
+              >
+                ALT（代替テキスト）
+              </label>
+
+              <input
+                id="nexus-live-image-alt"
+                type="text"
+                value={altDraft}
+                onChange={(event) => {
+                  const value = event.target.value;
+                  setAltDraft(value);
+                  editImage("alt", value);
+                }}
+                onBlur={() => setRevision(v => v + 1)}
+                style={{
+                  width: "100%",
+                  boxSizing: "border-box",
+                  padding: "10px",
+                  marginBottom: "14px",
+                  border: "1px solid #aaa",
+                  borderRadius: "5px",
+                }}
+              />
+
+              <label
+                htmlFor="nexus-live-image-caption"
+                style={{
+                  display: "block",
+                  marginBottom: "6px",
+                }}
+              >
+                キャプション
+              </label>
+
+              <input
+                id="nexus-live-image-caption"
+                type="text"
+                value={captionDraft}
+                onChange={(event) => {
+                  const value = event.target.value;
+                  setCaptionDraft(value);
+                  editImage("caption", value);
+                }}
+                onBlur={() => setRevision(v => v + 1)}
+                placeholder="写真の下に表示する文章"
+                style={{
+                  width: "100%",
+                  boxSizing: "border-box",
+                  padding: "10px",
+                  border: "1px solid #aaa",
+                  borderRadius: "5px",
+                }}
+              />
+
+              <figure style={{
+                margin: "14px 0 0",
+                textAlign: "center",
+              }}>
+                <img
+                  src={imageUrl}
+                  alt={altDraft}
+                  style={{
+                    maxWidth: "100%",
+                    maxHeight: "180px",
+                    objectFit: "contain",
+                    margin: "0 auto",
+                  }}
+                />
+                {captionDraft && (
+                  <figcaption style={{
+                    fontSize: "12px",
+                    color: "#777",
+                    marginTop: "6px",
+                    overflowWrap: "anywhere",
+                  }}>
+                    {captionDraft}
+                  </figcaption>
+                )}
+              </figure>
+            </div>
+          )}
+
+          <p style={{
+            fontSize: "12px",
+            margin: "12px 0 0",
+          }}>
+            入力と同時に本文データへ反映されます。
+            写真ごとの保存は不要です。
+            最後に記事全体をSaveしてください。
+          </p>
+
+          {imageError && (
+            <p role="alert" style={{ color: "#c62828" }}>
+              {imageError}
+            </p>
+          )}
+        </section>
+      )}
 
       <MdxFieldPlugin.Component key={revision} {...props} />
     </div>
