@@ -48,6 +48,17 @@ const paragraphs = (value: string) =>
     <title>{title} | NEXUS</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL('/support/', Astro.site ?? Astro.url)} />
+    <!-- NEXUS_SUPPORT_OGP_20261203 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NEXUS" />
+    <meta property="og:title" content={`${title} | NEXUS`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content="https://nekogaku.com/support/" />
+    <meta property="og:image" content="https://nekogaku.com/images/ogp-cover.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://nekogaku.com/images/ogp-cover.png" />
+    <meta name="note:card" content="summary_large_image" />
   </head>
 
   <body class="support-body">
