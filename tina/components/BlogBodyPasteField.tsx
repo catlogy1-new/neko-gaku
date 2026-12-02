@@ -65,7 +65,33 @@ export default function BlogBodyPasteField(props: any) {
   };
 
   return (
-    <div>
+    <div
+      className="nexus-blog-body-editor"
+      style={{
+        width: "min(960px, calc(100vw - 80px))",
+        maxWidth: "none",
+        boxSizing: "border-box",
+      }}
+    >
+      <style>{`
+        @media (min-width: 768px) {
+          div:has(> .nexus-blog-body-editor) {
+            width: min(960px, calc(100vw - 80px)) !important;
+            max-width: none !important;
+            min-width: 0 !important;
+          }
+        }
+
+        .nexus-blog-body-editor [data-slate-editor="true"] {
+          min-height: 380px !important;
+          box-sizing: border-box;
+        }
+
+        .nexus-blog-body-editor textarea {
+          box-sizing: border-box;
+          max-width: 100%;
+        }
+      `}</style>
       <div style={{
         padding: "16px",
         marginBottom: "16px",
