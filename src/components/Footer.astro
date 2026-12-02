@@ -489,16 +489,9 @@
 
 <script>
   const loadAdminAuth = () => {
-    try {
-      if (localStorage.getItem("tinacms-auth")) {
-        void import("../utils/nexus-admin-auth")
-          .catch(console.error);
-      }
-    } catch {
-      // Storage unavailable: keep admin controls hidden.
-    }
+    void import("../utils/nexus-admin-auth")
+      .catch(console.error);
   };
-
   document.addEventListener("astro:page-load", loadAdminAuth);
   window.addEventListener("focus", loadAdminAuth);
   window.addEventListener("storage", (event) => {

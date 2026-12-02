@@ -186,7 +186,6 @@ import { TinaCloudAuthProvider } from 'tinacms';
     };
     apply();
     try {
-      if (!localStorage.getItem('tinacms-auth')) return;
       const user = await provider.getUser();
       if (current !== revision) return;
       state.__nexusTinaAdmin = await isNexusOwner(user);
