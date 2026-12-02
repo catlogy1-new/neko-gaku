@@ -1,6 +1,7 @@
 import React from "react";
 import { MdxFieldPlugin } from "tinacms";
 import { parseMDX } from "@tinacms/mdx";
+import BlogQuoteSourceEditor from "./BlogQuoteSourceEditor";
 
 export function normalizeProse(raw: string): string {
   const hardBreak = String.fromCharCode(92) + "\n";
@@ -641,6 +642,7 @@ export default function BlogBodyPasteField(props: any) {
         </section>
       )}
 
+      <BlogQuoteSourceEditor {...props} onCommit={() => setRevision(v => v + 1)} />
       <MdxFieldPlugin.Component key={revision} {...props} />
     </div>
   );

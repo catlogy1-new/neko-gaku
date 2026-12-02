@@ -3603,6 +3603,25 @@ body.blog-detail-page:has(.portfolio-section)
   function enhanceArticleQuotes() {
     document.querySelectorAll<HTMLElement>(".blog-detail-page .article-content blockquote").forEach((quote) => {
       if (quote.closest(".nexus-quote")) return;
+      // NEXUS_QUOTE_ADJACENT_SOURCE_20261202
+      // Tina live islands render source paragraphs after the blockquote.
+      const sibling = quote.nextElementSibling;
+      if (sibling?.tagName === "P") {
+        const sourceText = sibling.textContent?.trim() ?? "";
+        const matched = sourceText.match(/^出典[：:]\s*(.+)$/s);
+        if (matched?.[1]?.trim()) {
+          const figure = document.createElement("figure");
+          figure.className = "nexus-quote nexus-quote-enhanced";
+          const caption = document.createElement("figcaption");
+          caption.className = "nexus-quote__source";
+          caption.textContent = matched[1].trim();
+          quote.before(figure);
+          quote.classList.add("nexus-quote__body");
+          sibling.remove();
+          figure.append(quote, caption);
+          return;
+        }
+      }
       const last = quote.lastElementChild;
       if (!last || last.tagName !== "P" || quote.children.length < 2) return;
       const text = last.textContent?.trim() ?? "";
