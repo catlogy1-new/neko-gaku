@@ -4485,3 +4485,23 @@ body.blog-detail-page.nexus-blog-post
 a[href]:not(:has(img)):not(.nexus-blogmura-link) :is(strong, b, span) {
   color: inherit !important;
 }
+
+
+/* NEXUS_BLOG_ALIGNMENT_STYLE_20261202
+   Keep original Markdown paragraphs editable.
+   Alignment markers only control the following paragraph.
+*/
+body.blog-detail-page.nexus-blog-post
+.article-content .nexus-text-align-marker {
+  display: none !important;
+}
+
+body.blog-detail-page.nexus-blog-post
+.article-content .nexus-text-align-marker[data-align="center"] + p {
+  text-align: center !important;
+}
+
+body.blog-detail-page.nexus-blog-post
+.article-content .nexus-text-align-marker[data-align="right"] + p {
+  text-align: right !important;
+}
