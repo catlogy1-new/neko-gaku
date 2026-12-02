@@ -4465,7 +4465,7 @@ h2.nexus-more-from-title
 */
 body.blog-detail-page.nexus-blog-post
 :is(#article-start, #article-start-ja)
-a[href]:not(:has(img)) {
+a[href]:not(:has(img)):not(.nexus-blogmura-link) {
   color: #e2e4df !important;
   text-decoration-line: underline;
   text-decoration-color: #9fcc00 !important;
@@ -4475,13 +4475,13 @@ a[href]:not(:has(img)) {
 
 body.blog-detail-page.nexus-blog-post
 :is(#article-start, #article-start-ja)
-a[href]:not(:has(img)):is(:hover, :focus-visible) {
+a[href]:not(:has(img)):not(.nexus-blogmura-link):is(:hover, :focus-visible) {
   color: #9fcc00 !important;
   text-decoration-color: #9fcc00 !important;
 }
 
 body.blog-detail-page.nexus-blog-post
 :is(#article-start, #article-start-ja)
-a[href]:not(:has(img)) :is(strong, b, span) {
+a[href]:not(:has(img)):not(.nexus-blogmura-link) :is(strong, b, span) {
   color: inherit !important;
 }
