@@ -74,18 +74,14 @@ Come back here again sometime.\
 Though I can't promise I'll still be here then.\
 See you again.
 
-⚫︎ Find a Helpline (crisis lines by country)
-
+⚫︎ Find a Helpline (crisis lines by country)\
 [https://findahelpline.com/](https://findahelpline.com/)
 
-⚫︎ 988 Suicide & Crisis Lifeline (US): call or text 988
-
+⚫︎ 988 Suicide & Crisis Lifeline (US): call or text 988\
 [https://988lifeline.org/](https://988lifeline.org/)
 
-⚫︎ Samaritans (UK & Ireland): call 116 123
+⚫︎ Samaritans (UK & Ireland): call 116 123\
+[https://www.samaritans.org/](https://www.samaritans.org/)
 
-[https://www.samaritans.org/\
-](https://www.samaritans.org/)\
-⚫︎Support & Helplines
-
+⚫︎Support & Helplines\
 [https://nekogaku.com/support/](https://nekogaku.com/support/)
