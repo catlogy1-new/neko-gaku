@@ -1,6 +1,7 @@
 ---
 import portfolioBlocksData from '../../data/portfolio-blocks.json';
 import { tinaField } from '@tinacms/astro/tina-field';
+import { portfolioNoteBlocks, portfolioNoteInline } from '../../lib/portfolio-note-formatting';
 
 interface Props {
   data?: Record<string, unknown>;
@@ -311,26 +312,38 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
               <p class="text-remain-kicker" data-tina-field={photographyNoteField('kicker')}>{block.kicker}</p>
             )}
             <h3 data-tina-field={photographyNoteField('title')}>{block.title}</h3>
+            <!-- NEXUS_PORTFOLIO_RENDER_20261203 -->
             {block.paragraphs.map((paragraph, paragraphIndex) => (
-              <p
+              <div
                 class="text-remain-copy"
-                style="white-space: pre-line;"
                 data-tina-field={photographyNoteField(
                   'paragraphs',
                   photographyParagraphIndexes[paragraphIndex],
                 )}
-              >{paragraph
-                .replace(/\r\n?/g, '\n')
-                .trim()
-                .split(/\n(?:[ \t]*\n)+/)
-                .filter((part) => part.trim())
-                .map((part, index) => (
-                  <span
-                    style={index === 0
-                      ? 'display:block'
-                      : 'display:block;margin-top:0.7em'}
-                  >{part}</span>
-                ))}</p>
+              >
+                {portfolioNoteBlocks(paragraph).map((part, index) => (
+                  part.kind === 'h2' ? (
+                    <h4 class="nexus-portfolio-note-heading nexus-portfolio-note-heading--large">
+                      {portfolioNoteInline(part.text).map((piece) => piece.bold ? <strong>{piece.text}</strong> : piece.text)}
+                    </h4>
+                  ) : part.kind === 'h3' ? (
+                    <h5 class="nexus-portfolio-note-heading nexus-portfolio-note-heading--medium">
+                      {portfolioNoteInline(part.text).map((piece) => piece.bold ? <strong>{piece.text}</strong> : piece.text)}
+                    </h5>
+                  ) : part.kind === 'h4' ? (
+                    <h6 class="nexus-portfolio-note-heading nexus-portfolio-note-heading--small">
+                      {portfolioNoteInline(part.text).map((piece) => piece.bold ? <strong>{piece.text}</strong> : piece.text)}
+                    </h6>
+                  ) : (
+                    <span
+                      class="nexus-portfolio-note-paragraph"
+                      style={index === 0 ? 'display:block;white-space:pre-line' : 'display:block;white-space:pre-line;margin-top:0.7em'}
+                    >
+                      {portfolioNoteInline(part.text).map((piece) => piece.bold ? <strong>{piece.text}</strong> : piece.text)}
+                    </span>
+                  )
+                ))}
+              </div>
             ))}
             {block.status && (
               <span class="text-remain-status" data-tina-field={photographyNoteField('status')}>{block.status}</span>

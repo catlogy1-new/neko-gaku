@@ -1,5 +1,6 @@
 import { defineConfig } from "tinacms";
 import BlogBodyPasteField from "./components/BlogBodyPasteField";
+import PortfolioParagraphsField from "./components/PortfolioParagraphsField";
 
 // Your hosting provider likely exposes this as an environment variable
 const branch =
@@ -730,7 +731,7 @@ export default defineConfig({
                   name: 'paragraphs',
                   label: 'Paragraphs',
                   list: true,
-                  ui: { component: 'textarea' },
+                  ui: { component: PortfolioParagraphsField },
                 },
                 { type: 'string', name: 'status', label: 'Footer Text' },
               ],
