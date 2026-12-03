@@ -32,3 +32,7 @@ comments: false
 > あいうえお
 
 出典：猫学
+
+***
+
+## Japanese
