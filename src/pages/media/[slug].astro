@@ -436,4 +436,121 @@ const htmlLang = getHtmlLang(config);
   .media-review-body img {
     height: auto;
   }
+  /* NEXUS_MEDIA_REVIEW_TYPOGRAPHY_20261203
+     Media review only: visible headings and readable paragraph separation. */
+  .media-review-body :is(h2, h3, h4, h5, h6) {
+    color: #e2e4df !important;
+    font-family: "Host Grotesk Variable", "Inter Variable", Arial, sans-serif !important;
+    font-style: normal !important;
+    text-transform: none !important;
+    opacity: 1 !important;
+    overflow-wrap: anywhere;
+    line-height: 1.42 !important;
+  }
+  .media-review-body :is(h2, h3, h4, h5, h6) :is(span, strong, em, a, u) {
+    color: inherit !important;
+    opacity: 1 !important;
+  }
+
+  /* Blog-style large section heading */
+  .media-review-body h2 {
+    position: relative;
+    margin: 3rem 0 1.3rem !important;
+    padding: 18px 19px 17px !important;
+    border: 1px solid rgba(255,255,255,.085) !important;
+    border-left: 2px solid rgba(183,255,0,.72) !important;
+    border-radius: 7px !important;
+    background: linear-gradient(100deg, rgba(183,255,0,.028), rgba(255,255,255,.008) 48%, transparent), #070807 !important;
+    font-size: 26px !important;
+    font-weight: 700 !important;
+  }
+  .media-review-body h2::before {
+    display: block;
+    margin-bottom: 8px;
+    content: "SECTION /";
+    color: #b7ff00;
+    font-family: "Maple Mono", monospace;
+    font-size: .58rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .15em;
+  }
+
+  /* Smaller headings with a restrained lime signal */
+  .media-review-body h3,
+  .media-review-body h4,
+  .media-review-body h5,
+  .media-review-body h6 {
+    position: relative;
+    border: 0 !important;
+    background: none !important;
+    padding: 0 0 0 14px !important;
+    text-align: left;
+  }
+  .media-review-body :is(h3, h4, h5, h6)::before {
+    position: absolute;
+    top: .22em;
+    bottom: .18em;
+    left: 0;
+    width: 2px;
+    border-radius: 99px;
+    background: rgba(183,255,0,.75);
+    content: "";
+  }
+  .media-review-body h3 {
+    margin: 2.3rem 0 1.2rem !important;
+    font-size: 21px !important;
+    font-weight: 700 !important;
+  }
+  .media-review-body h4 {
+    margin: 2rem 0 1rem !important;
+    font-size: 18px !important;
+    font-weight: 650 !important;
+  }
+  .media-review-body h5 {
+    margin: 1.7rem 0 .9rem !important;
+    font-size: 17px !important;
+    font-weight: 650 !important;
+  }
+  .media-review-body h6 {
+    margin: 1.55rem 0 .8rem !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+  }
+
+  /* Separate review paragraphs without rewriting Markdown content */
+  .media-review-body p {
+    margin: 0 0 1.35rem !important;
+    line-height: 1.95 !important;
+  }
+  .media-review-body p + p {
+    margin-top: 1.05rem !important;
+  }
+  .media-review-body :is(blockquote, li, figure) p {
+    margin: 0 !important;
+  }
+  .media-review-body blockquote p + p {
+    margin-top: 1rem !important;
+  }
+  .media-review-body :is(h2, h3, h4, h5, h6) + p {
+    margin-top: 1.15rem !important;
+  }
+  .media-review-body hr {
+    height: 0;
+    margin: 3rem 0 2rem !important;
+    padding: 0;
+    border: 0 !important;
+    border-top: 1px solid rgba(226,228,223,.30) !important;
+  }
+  .media-review-body hr + :is(h2, h3, h4, h5, h6) {
+    margin-top: 1.5rem !important;
+  }
+  .media-review-body :is(u, ins) {
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: .18em;
+  }
+  @media (max-width: 700px) {
+    .media-review-body h2 { font-size: 24px !important; padding: 15px 16px !important; }
+    .media-review-body h3 { font-size: 20px !important; }
+  }
 </style>
