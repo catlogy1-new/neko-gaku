@@ -27,6 +27,10 @@ export default function PortfolioParagraphsField(props: any) {
 
     if (kind === 'bold') {
       const selected = source.slice(start, end);
+      if (!selected.trim()) {
+        setError('太字にしたい文字を選択してから押してください。');
+        return;
+      }
       const replacement = `**${selected}**`;
       result = source.slice(0, start) + replacement + source.slice(end);
       nextStart = start + 2;
@@ -36,7 +40,14 @@ export default function PortfolioParagraphsField(props: any) {
       const lineEndAt = source.indexOf('\n', start);
       const lineEnd = lineEndAt === -1 ? source.length : lineEndAt;
       const oldLine = source.slice(lineStart, lineEnd);
-      const withoutHeading = oldLine.replace(/^#{2,4}[ \t]+/, '');
+      // NEXUS_PORTFOLIO_PREVENT_EMPTY_HEADINGS_20261203
+      // Do not create a visible standalone ### line on an empty line.
+      // A stray ### already typed can be cleared with the '通常' button.
+      const withoutHeading = oldLine.replace(/^#{2,4}(?:[ \t]+|$)/, '');
+      if (kind !== 'normal' && !withoutHeading.trim()) {
+        setError('見出しにする文字の行にカーソルを置いてください。空行には見出しを設定できません。');
+        return;
+      }
       const prefix = kind === 'normal' ? '' : `${'#'.repeat(Number(kind[1]))} `;
       const nextLine = prefix + withoutHeading;
       result = source.slice(0, lineStart) + nextLine + source.slice(lineEnd);
@@ -106,7 +117,7 @@ export default function PortfolioParagraphsField(props: any) {
       <button type="button" onClick={() => props.input.onChange([...paragraphs, ''])} style={{ padding: '10px 14px', border: '1px solid #888', borderRadius: '5px', background: '#202420', color: '#fff' }}>
         + 段落を追加
       </button>
-      <p style={{ fontSize: '12px', color: '#666', marginTop: '10px' }}>見出しは該当行にカーソルを置いて選択。太字は文字を範囲選択してBを押してください。最後に記事全体をSaveします。</p>
+      <p style={{ fontSize: '12px', color: '#666', marginTop: '10px' }}>見出しにする文字が書かれた行の途中にカーソルを置いて選択してください。空行には見出しを設定できません。太字は文字を選択してBを押します。最後に記事全体をSaveしてください。</p>
       {error && <p role="alert">{error}</p>}
     </section>
   );
