@@ -68,7 +68,9 @@ japaneseBody: |
   これほど平等なことはない。
 
   全力で生きよう。
-  そして、出来るなら笑顔のままで死のう。
+  全力で笑おう。
+  全力で苦しもう。
+  そして、出来るなら全力で穏やかに死のう。
 
   単純に幼稚園児がパズルゲームに夢中になってるのと同じだろうね。
   僕のようなボキャブラリーが貧困な低脳だからこそ、パズルゲームはピースが増えて楽しくなる。
@@ -145,7 +147,9 @@ But that is my life.
 Whether you're filthy rich or poor, disabled or able-bodied, we all die equally. Nothing is more equal than that.
 
 Let's live with everything we've got.\
-And if we can, let's go out with a smile on our faces.
+Let's laugh with everything we've got.\
+Let's struggle with everything we've got.\
+And if we can, let's meet death peacefully, with everything we've got.
 
 It's probably no different from a kindergartner absorbed in a puzzle game. Because my vocabulary is poor and my intellect is low, the puzzle only gets more fun as the pieces multiply.
 
