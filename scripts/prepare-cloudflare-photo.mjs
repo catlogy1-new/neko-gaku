@@ -6,7 +6,15 @@ const limit = 25 * 1024 * 1024;
 const target = 24 * 1024 * 1024;
 const tmp = file + ".optimized.jpg";
 
-const original = (await stat(file)).size;
+// The legacy optional photo may have been deleted through TinaCMS.
+// Skip only its absence; do not conceal errors for explicitly tested assets.
+const original = await stat(file).then((entry) => entry.size).catch((error) => {
+  if (error.code === "ENOENT" && !process.env.TEST_ASSET) {
+    console.log(`SKIP: deleted optional photo ${file}`);
+    process.exit(0);
+  }
+  throw error;
+});
 
 if (original > limit) {
   let success = false;
