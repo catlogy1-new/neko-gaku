@@ -73,8 +73,7 @@ export default function PortfolioParagraphsField(props: any) {
         <div key={index} style={{ marginBottom: '16px', border: '1px solid #d2d2d8', borderRadius: '7px', padding: '10px' }}>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginBottom: '9px' }}>
             {([
-              ['normal', '通常'], ['h2', '見出し・大'],
-              ['h3', '見出し・中'], ['h4', '見出し・小'], ['bold', 'B 太字'],
+              ['normal', '通常'], ['h3', '見出し・中'], ['h4', '見出し・小'], ['bold', 'B 太字'],
             ] as const).map(([kind, label]) => (
               <button
                 key={kind}

@@ -323,7 +323,7 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
               >
                 {portfolioNoteBlocks(paragraph).map((part, index) => (
                   part.kind === 'h2' ? (
-                    <h4 class="nexus-portfolio-note-heading nexus-portfolio-note-heading--large">
+                    <h4 class="nexus-portfolio-note-heading nexus-portfolio-note-heading--medium">
                       {portfolioNoteInline(part.text).map((piece) => piece.bold ? <strong>{piece.text}</strong> : piece.text)}
                     </h4>
                   ) : part.kind === 'h3' ? (
