@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-12-03T12:01:02.708Z
+updatedDate: 2026-12-03T12:45:24.615Z
 draft: false
 heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
@@ -114,14 +114,14 @@ photographyNote:
     - |-
       ＿＿＿＿＿＿＿＿＿
 
-      ### ▼ Photograph（写真）
+      ###  Photograph（写真）
 
       A phenomenon in which pixels shift freely like a kaleidoscope, never perceived in the same form twice, whispering of the indeterminacy of existence.
 
       ピクセルがあたかも万華鏡のように自在に変化し、二度と同じ形では知覚できない、実在の不確定さを囁く現象。
 
 
-      ### ▼ Shooting （撮影）
+      ### Photographing （撮影）
 
       A hyperventilation syndrome brought on by the play of preordained harmony and the craving for approval, with the conventions of fashion and entertainment put up as collateral.
 
