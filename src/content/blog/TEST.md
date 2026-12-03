@@ -3,7 +3,7 @@ title: TEST
 headerKicker: TEST
 description: TEST
 date: '2026-12-02'
-draft: true
+draft: false
 comments: false
 ---
 
