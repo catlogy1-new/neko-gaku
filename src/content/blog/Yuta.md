@@ -56,16 +56,11 @@ The condition of the divorce was that I would never see the child again. For abo
 
 A month later, I lost my mind completely.
 
-"Run."
-
-"This way."
-
-"Turn left there."
-
-"Become homeless."
-
-"Pick up trash in that park."
-
+"Run."\
+"This way."\
+"Turn left there."\
+"Become homeless."\
+"Pick up trash in that park."\
 "If you stay there, you'll get to see your child."
 
 I heard voices like these, and the people passing by on the street told me where to go. In the middle of the night, I ran about 30 km from central Osaka and ended up in a town near the sea, where I lived as a homeless man.
