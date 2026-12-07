@@ -1,5 +1,5 @@
 ---
-title: Bullying
+title: Bullying（いじめ）
 headerKicker: Revenge
 tocVisibility: 'on'
 description: |+
