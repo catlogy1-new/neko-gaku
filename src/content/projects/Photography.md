@@ -2,9 +2,9 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-12-07T05:40:13.360Z
+updatedDate: 2026-12-07T05:41:55.427Z
 draft: false
-heroImage: ''
+heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
   - src: /images/portfolio/raia.jpg
     title: My Baby
@@ -28,7 +28,7 @@ galleryImages:
     title: Untitled
     alt: Temporary portfolio sample
   - src: /%E9%A2%A8%E6%99%AF/%E5%B1%B1%E8%B0%B7/image4.jpeg
-    title: Untitled
+    title: Sanya
     alt: Temporary portfolio sample
   - src: /%E9%A2%A8%E6%99%AF/%E5%B1%B1%E8%B0%B7/image2.jpeg
     title: Untitled
@@ -121,9 +121,6 @@ galleryImages:
     title: Kabukicho
     alt: ''
   - src: /Portfolio/Portfolio３/DSC01335.JPG
-    title: Kabukicho
-    alt: ''
-  - src: /Portfolio/Portfolio%EF%BC%93/image6.jpeg
     title: Kabukicho
     alt: ''
 photographyNote:
