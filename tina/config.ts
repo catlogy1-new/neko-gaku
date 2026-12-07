@@ -1,4 +1,5 @@
 import { defineConfig } from "tinacms";
+import PortfolioGalleryField from "./components/PortfolioGalleryField";
 import BlogBodyPasteField from "./components/BlogBodyPasteField";
 import PortfolioParagraphsField from "./components/PortfolioParagraphsField";
 
@@ -688,6 +689,7 @@ export default defineConfig({
               label: 'Gallery Images',
               list: true,
               ui: {
+                component: PortfolioGalleryField,
                 defaultItem: () => ({
                   src: '',
                   title: '',
