@@ -178,3 +178,17 @@ I wish we lived in a world without violence, don't you?
 Regret?
 
 I don't.
+
+***
+
+◉stopbullying.gov
+
+https\://www\.stopbullying.gov/
+
+◉The National Domestic Violence Hotline
+
+https\://www\.thehotline.org/
+
+◉Support & Helplines
+
+https\://nekogaku.com/support/
