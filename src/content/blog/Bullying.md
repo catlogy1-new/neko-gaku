@@ -64,6 +64,7 @@ japaneseBody: |-
   中学生になった頃、僕のことを「気持ち悪い」と言った、小学校の先生のとこに行き、半殺しにした。
   この文字では伝えられないほどの半殺しだ。
   殺すつもりでバットで頭を殴りまくり、逮捕された。
+  僕は14歳だったので補導ではなく、刑法に基づく正式な逮捕であり、少年院に送致された。
 
   暴力反対？
   だよね。
@@ -129,7 +130,8 @@ Alone again.
 
 In junior high, I went to find the elementary school teacher who had called me creepy, and I beat him half to death.\
 "Half to death" doesn't even begin to describe it in words.\
-I meant to kill him, bashing his head with a bat over and over, and I was arrested.
+I meant to kill him, bashing his head with a bat over and over, and I was arrested.\
+Because I was 14, it wasn't treated as police guidance (hodo) but as a formal arrest under the Penal Code, and I was committed to a juvenile training school.
 
 Against violence?\
 Right.\
