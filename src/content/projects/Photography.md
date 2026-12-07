@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-12-07T10:53:29.616Z
+updatedDate: 2026-12-07T11:49:20.223Z
 draft: false
 heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
@@ -148,6 +148,9 @@ galleryImages:
     title: ''
     alt: ''
   - src: /%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA/image5.jpeg
+    title: ''
+    alt: ''
+  - src: /Portfolio/Portfolio%EF%BC%92/44B313F2-C1C6-4F6A-BE2C-9B5B21C307C52025-12-26_15-11-20_000-1.JPEG
     title: ''
     alt: ''
 photographyNote:
