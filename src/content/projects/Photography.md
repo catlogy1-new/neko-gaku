@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-12-07T01:39:18.835Z
+updatedDate: 2026-12-07T01:40:20.900Z
 draft: false
 heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
@@ -107,6 +107,9 @@ galleryImages:
     alt: ''
   - src: /Portfolio/Portfolio３/image4.jpeg
     title: Fukushima Prefecture
+    alt: ''
+  - src: /Portfolio/Portfolio%EF%BC%93/image0.jpeg
+    title: Kabukicho
     alt: ''
 photographyNote:
   index: ''
