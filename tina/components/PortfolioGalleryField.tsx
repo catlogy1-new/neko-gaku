@@ -2,7 +2,7 @@ import React from 'react';
 import { ImageField } from 'tinacms';
 
 type GalleryImage = { src?: string; title?: string; alt?: string; [key: string]: any };
-const PAGE_SIZE = 10;
+const PAGE_SIZE = 12;
 const b = {
   padding: '7px 11px',
   border: '1px solid #888',
@@ -54,6 +54,42 @@ export default function PortfolioGalleryField(props: any) {
     setPage(Math.floor(nextIndex / PAGE_SIZE));
     setSelected(nextIndex);
   };
+  // NEXUS_GALLERY_PREVIEW_SCROLL_20261207
+  // Restore iframe scroll after Tina replaces the gallery island HTML.
+  const preservePreviewScroll = (): boolean => {
+    for (const frame of document.querySelectorAll('iframe')) {
+      try {
+        const view = frame.contentWindow;
+        const island = frame.contentDocument?.querySelector(
+          '[data-tina-island*="portfolio-gallery"]',
+        );
+        if (!view || !island) continue;
+
+        const x = view.scrollX;
+        const y = view.scrollY;
+        const restore = () => {
+          try {
+            view.scrollTo({ left: x, top: y, behavior: 'instant' });
+          } catch {
+            // The preview iframe may have navigated.
+          }
+        };
+
+        const observer = new MutationObserver(() => {
+          observer.disconnect();
+          restore();
+          view.requestAnimationFrame(restore);
+        });
+        observer.observe(island, { childList: true });
+        window.setTimeout(() => observer.disconnect(), 6000);
+        return true;
+      } catch {
+        // Ignore unrelated cross-origin iframes.
+      }
+    }
+    return false;
+  };
+
   // NEXUS_GALLERY_MOVE_FEEDBACK_20261207
   const move = (index: number, offset: number) => {
     const live = props.form?.getFieldState?.(props.input.name)?.value;
@@ -61,6 +97,7 @@ export default function PortfolioGalleryField(props: any) {
     const nextIndex = index + offset;
     if (nextIndex < 0 || nextIndex >= current.length) return;
 
+    const previewTracked = preservePreviewScroll();
     const next = current.slice();
     [next[index], next[nextIndex]] = [next[nextIndex], next[index]];
 
@@ -73,7 +110,10 @@ export default function PortfolioGalleryField(props: any) {
     setSearch('');
     setPage(Math.floor(nextIndex / PAGE_SIZE));
     setSelected(nextIndex);
-    setMoveNotice(`移動操作：${index + 1}番 → ${nextIndex + 1}番（未保存）`);
+    setMoveNotice(
+      `移動操作：${index + 1}番 → ${nextIndex + 1}番（未保存）` +
+        (previewTracked ? ' / プレビュー位置を追跡中' : ' / プレビュー未検出'),
+    );
   };
 
   const remove = (index: number) => {

@@ -712,6 +712,8 @@ const photographyData = photographyProject?.data as
     if (window.__remainsPagerCleanup) window.__remainsPagerCleanup();
     const PAGE_SIZE = 16;
     const instances = new WeakMap();
+    // NEXUS_PORTFOLIO_PREVIEW_PAGER_STATE_20261207
+    const rememberedPages = (window.__remainsPagerPages ??= new Map());
     const pad = (n) => String(n).padStart(2, '0');
 
     function update(root, state) {
@@ -726,7 +728,7 @@ const photographyData = photographyProject?.data as
     }
 
     function initialize() {
-      document.querySelectorAll('[data-remains-gallery]').forEach((root) => {
+      document.querySelectorAll('[data-remains-gallery]').forEach((root, groupIndex) => {
         const grid = root.querySelector('.portfolio-grid');
         const nav = root.querySelector('[data-remains-pager]');
         if (!grid || !nav) return;
@@ -735,9 +737,14 @@ const photographyData = photographyProject?.data as
         if (current && current.cards.length === cards.length && current.cards.every((item, i) => item === cards[i])) return;
         const pages = Math.ceil(cards.length / PAGE_SIZE);
         nav.hidden = pages < 2;
-        const state = { grid, cards, pages, page: 0 };
+        const remembered = rememberedPages.get(groupIndex) ?? 0;
+        const page = Math.min(remembered, Math.max(0, pages - 1));
+        const state = { grid, cards, pages, page, groupIndex };
         instances.set(root, state);
-        cards.forEach((card, index) => { card.hidden = index >= PAGE_SIZE; });
+        cards.forEach((card, index) => {
+          card.hidden = index < page * PAGE_SIZE ||
+            index >= (page + 1) * PAGE_SIZE;
+        });
         if (pages > 1) update(root, state);
       });
     }
@@ -757,6 +764,7 @@ const photographyData = photographyProject?.data as
         card.hidden = index < target * PAGE_SIZE || index >= (target + 1) * PAGE_SIZE;
       });
       state.page = target;
+      rememberedPages.set(state.groupIndex, target);
       update(root, state);
       state.grid.scrollIntoView({ behavior: 'instant', block: 'start' });
     }
