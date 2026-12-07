@@ -2,7 +2,7 @@
 title: APHEX TWIN / JAPAN ARCHIVE
 description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-07T10:15:08.397Z
+updatedDate: 2026-12-07T10:17:17.754Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 showHeroImage: true
@@ -55,7 +55,7 @@ The misinformation claiming that a Tokyo performance took place on January 2, 19
 
 According to \*Polster\* magazine’s “Route Book,” Aphex Twin was in Australia on January 2, 1997, making a live performance in Tokyo physically impossible.
 
-#### Primary Sources
+### Primary Sources
 
 These are the primary sources I’ve collected, and since I’ve compiled them all on GitHub, I’ll simply include the GitHub URL here to avoid duplicating content.
 
@@ -63,7 +63,7 @@ These are the primary sources I’ve collected, and since I’ve compiled them a
 
 I’ve converted everything—including flyers from that era, the route book from \*Polster\* magazine, and an interview with Aphex Twin from the Japanese subculture magazine \*QuickJapan\*—into PDFs and saved them on the Internet Archive, so they’re available for viewing at any time.
 
-#### Epilogue
+### Epilogue
 
 \
 Starting around March 2026, I began collecting primary sources to verify the date and time of Aphex Twin’s first visit to Japan, but finding information about his visit from 29 years ago proved extremely difficult.\
