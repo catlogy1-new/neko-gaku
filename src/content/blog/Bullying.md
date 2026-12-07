@@ -46,6 +46,7 @@ japaneseBody: |-
   ただ、その時、産まれて初めて人前で泣いた。
   僕のことを気持ち悪いと言われたからではない。
   自分が気持ち悪いことなど重々承知だ。
+
   ただ、女手一つで、二人の子供を育てている母親のことを罵倒されているのに、それに何も言い返すことが出来ない自分の不甲斐なさに泣いた。
   この悔しさを目に焼き付けようとしたけど、涙が止まらなくて、眼の前のクソったれた風景すらよく見えなかった。
 
@@ -122,6 +123,7 @@ No matter how badly I was bullied, I had never cried.\
 But at that moment, I cried in front of people for the first time in my life.\
 It wasn't because he called me creepy.\
 I know full well that I'm creepy.\
+\
 I cried because my mother, a single parent raising two kids on her own, was being insulted, and I was too pathetic to say anything back.\
 I tried to burn that humiliation into my eyes, but the tears wouldn't stop, and I couldn't even see the shitty scenery in front of me.
 
