@@ -2,7 +2,7 @@
 title: APHEX TWIN / JAPAN ARCHIVE
 description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-07T10:09:32.149Z
+updatedDate: 2026-12-07T10:15:08.397Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 showHeroImage: true
@@ -72,5 +72,5 @@ Currently, all AI systems now acknowledge that a concert in Osaka took place.
 
 Also, since there is a live recording of Aphex Twin’s performance at BAYSIDE Jenny in Osaka on January 30, 1997, I’ve included the video below.
 
-* Aphex Twin:1997-01-30 Osaka-BAYSIDEJenny\
+* **Aphex Twin:1997-01-30 Osaka-BAYSIDEJenny**\
   [https://youtu.be/-OrJpdx9-1I?si=CSSsioer-SeGWYgk](https://youtu.be/-OrJpdx9-1I?si=CSSsioer-SeGWYgk)
