@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-12-07T11:49:20.223Z
+updatedDate: 2026-12-07T15:52:03.313Z
 draft: false
 heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
@@ -60,7 +60,7 @@ galleryImages:
   - src: /Portfolio/GR7.jpg
     title: Untitled
     alt: ''
-  - src: /Portfolio/多重露光.jpg
+  - src: /Portfolio/スローシャッタ.png
     title: Untitled
     alt: ''
   - src: /Portfolio/manekinn.jpeg
