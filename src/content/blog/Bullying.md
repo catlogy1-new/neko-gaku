@@ -87,6 +87,20 @@ japaneseBody: |-
   後悔？
 
   してないよ。
+
+  _____________________
+
+  ⚫︎ まもろうよ　こころ｜厚生労働省
+  https://www.mhlw.go.jp/mamorouyokokoro/
+
+  ⚫︎#いのちSOS
+  https://www.lifelink.or.jp/inochisos/
+
+  ⚫︎Support & Helplines
+  https://nekogaku.com/support/
+
+  ⚫︎僕のLINE ID
+  neko_666
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
