@@ -2859,16 +2859,37 @@ const dotLinks = [
    CATCH ME INTERACTION
    ========================================================= */
 
+/* NEXUS_HOME_FOOTER_FLOW_20261208 */
 .catch-me-stage {
-  position: absolute;
-  left: 50%;
-  top: 115%;
+  position: relative;
+  left: auto;
+  top: auto;
   width: min(86vw, 1180px);
-  transform: translate(-50%, -50%);
+  margin: 0 auto;
+  padding: 44px 0 44px;
+  transform: none;
   display: flex;
   justify-content: center;
-  z-index: 5;
+  z-index: 1;
 }
+
+/* NEXUS_HOME_CATCHME_MIDPOINT_20261208 */
+@media (min-width: 821px) {
+  .hero {
+    min-height: 0;
+  }
+
+  .hero-grid {
+    margin-bottom: -105px;
+    padding-bottom: 24px;
+  }
+
+  /* NEXUS_HOME_CATCHME_VISUAL_MIDPOINT_20261208 */
+  .catch-me-stage {
+    transform: translateY(-100px);
+  }
+}
+
 
 .catch-me-text {
   position: relative;
@@ -2939,6 +2960,15 @@ const dotLinks = [
 a.catch-me-text {
   text-decoration: none;
 }
+
+/* NEXUS_CATCHME_DOWN_5MM_FINAL_20261208 */
+@media (min-width: 821px) {
+  .catch-me-stage > a.catch-me-text {
+    position: relative !important;
+    top: 5mm !important;
+  }
+}
+
 </style>
 
 
