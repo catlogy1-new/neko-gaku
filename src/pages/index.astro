@@ -1497,6 +1497,15 @@ const dotLinks = [
    Timeline is controlled by JS.
    ========================================================= */
 
+
+/* NEXUS_JP_GHOST_SCROLL_DISMISS_20261208 */
+.jp-ghost-title {
+  transition: opacity 180ms ease;
+}
+.jp-ghost-title.jp-scroll-dismissed {
+  opacity: 0 !important;
+}
+
 /* 古い疑似要素のライム雲は完全停止 */
 .jp-ghost-title .jp-ghost-text::before,
 .jp-ghost-title.jp-run .jp-ghost-text::before {
@@ -1577,9 +1586,49 @@ const dotLinks = [
 (() => {
   let jpTimelineToken = 0;
 
+  // Dismiss the desktop title when the visitor scrolls.
+  let jpScrollDismissed = false;
+
+  const dismissJapaneseGhostOnScroll = () => {
+    if (jpScrollDismissed || window.scrollY <= 12) return;
+    if (window.matchMedia('(max-width: 820px)').matches) return;
+
+    const title = document.querySelector('.jp-ghost-title');
+    if (!title) return;
+
+    jpScrollDismissed = true;
+    const cancelledToken = ++jpTimelineToken;
+    title.classList.add('jp-scroll-dismissed');
+
+    window.setTimeout(() => {
+      if (cancelledToken !== jpTimelineToken) return;
+      title.querySelectorAll('*').forEach((element) => {
+        element.getAnimations().forEach((animation) => animation.cancel());
+      });
+    }, 220);
+  };
+
+  window.addEventListener('scroll', dismissJapaneseGhostOnScroll, {
+    passive: true
+  });
+
+  document.addEventListener('astro:before-swap', () => {
+    window.removeEventListener('scroll', dismissJapaneseGhostOnScroll);
+  }, { once: true });
+
+
   const runJapaneseFinalTimeline = () => {
     const title = document.querySelector('.jp-ghost-title');
     if (!title) return;
+
+    jpScrollDismissed = false;
+    title.classList.remove('jp-scroll-dismissed');
+
+    if (window.scrollY > 12 &&
+        window.matchMedia('(min-width: 821px)').matches) {
+      dismissJapaneseGhostOnScroll();
+      return;
+    }
 
     const chars = [...title.querySelectorAll('.jp-ghost-text > span')];
     const line = title.querySelector('.jp-ghost-line');
