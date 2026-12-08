@@ -18,7 +18,38 @@ const { Content, headings } = await render(project);
 <BlogArticle
   post={project}
   headings={headings}
-  sidebar={{ enable: false, ...project.data.sidebar }}
+  sidebar={{ enable: false, toc: false, ...project.data.sidebar }}
 >
+  <span class="nexus-project-detail-marker" hidden></span>
   <Content />
 </BlogArticle>
+
+<style is:global>
+/* NEXUS_PROJECT_DETAIL_LINKS_20261208 */
+/* NEXUS_PROJECT_LINK_TONE_REFINED_20261208 */
+body.blog-detail-page:has(.nexus-project-detail-marker)
+.article-content a[href] {
+  color: #e1e3de !important;
+  text-decoration: underline !important;
+  /* NEXUS_PROJECT_LINK_THIN_LIME_20261208 */
+  text-decoration-color: #97c224 !important;
+  text-decoration-thickness: 0.75px !important;
+  text-underline-offset: 0.2em !important;
+  overflow-wrap: anywhere;
+}
+
+body.blog-detail-page:has(.nexus-project-detail-marker)
+.article-content a[href]:hover,
+body.blog-detail-page:has(.nexus-project-detail-marker)
+.article-content a[href]:focus-visible {
+  color: #b7ff00 !important;
+  text-decoration-color: #b7ff00 !important;
+}
+
+body.blog-detail-page:has(.nexus-project-detail-marker)
+.article-content a[href]:focus-visible {
+  outline: 2px solid #b7ff00;
+  outline-offset: 4px;
+}
+
+</style>

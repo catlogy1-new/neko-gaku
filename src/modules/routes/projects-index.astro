@@ -3179,12 +3179,33 @@ body.blog-detail-page .portfolio-section article.text-remain
   color: #f5f6f3 !important;
 }
 
-/* Medium and small headings: match title whiteness */
+/* Photography headings: softer white */
 body.blog-detail-page .portfolio-section article.text-remain
 .text-remain-body .text-remain-copy > :is(h4,h5,h6).nexus-portfolio-note-heading--medium,
 body.blog-detail-page .portfolio-section article.text-remain
 .text-remain-body .text-remain-copy > :is(h4,h5,h6).nexus-portfolio-note-heading--small {
-  color: #f5f6f3 !important;
+  color: #ced0ca !important;
+}
+
+
+/* NEXUS_PROJECT_LINK_VISIBILITY_20261208 */
+/* NEXUS_PROJECT_LINK_TONE_REFINED_20261208 */
+.project-index-section .project-card h3 a[href] {
+  color: #e1e3de !important;
+  text-decoration: none !important;
+  transition: color 180ms ease;
+}
+
+.project-index-section .project-card:hover h3 a[href],
+.project-index-section .project-card:focus-within h3 a[href],
+.project-index-section .project-card h3 a[href]:focus-visible {
+  color: rgba(255, 82, 0, 0.68) !important;
+  text-decoration: none !important;
+}
+
+.project-index-section .project-card h3 a[href]:focus-visible {
+  outline: 2px solid rgba(255, 82, 0, 0.68);
+  outline-offset: 4px;
 }
 
 </style>
