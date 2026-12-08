@@ -115,7 +115,8 @@ function isPageMeta(value: unknown): value is { title: string; subtitle: string;
         align-self: start;
       }
 
-      .media-hero::after {
+      /* NEXUS_MEDIA_STATIC_ORANGE_LINE_20261208 */
+.media-hero::after {
         position: absolute;
         right: calc(-156px - clamp(28px, 5vw, 68px));
         bottom: -19px;
@@ -132,8 +133,6 @@ function isPageMeta(value: unknown): value is { title: string; subtitle: string;
         );
         content: '';
         pointer-events: none;
-        clip-path: inset(0 var(--media-line-cut, 0px) 0 0);
-        will-change: clip-path;
       }
 
       .media-kicker {
@@ -436,18 +435,7 @@ function isPageMeta(value: unknown): value is { title: string; subtitle: string;
 /* MEDIA STRUCTURE FIX END */
       @media (max-width: 760px) { main { padding-top: 98px; } .media-layout { display: block; } .media-nav { display: none; } .media-mobile-nav { display: block; } }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-/* MEDIA ORANGE LINE SNAP START */
-      .media-hero::after {
-        clip-path: inset(0 var(--media-line-cut, 0px) 0 0);
-        filter: drop-shadow(
-          10px 0 5px rgba(255, 82, 0, var(--media-line-trail, 0))
-        );
-        transition:
-          clip-path 110ms cubic-bezier(0.22, 1, 0.36, 1),
-          filter 260ms ease-out;
-        will-change: clip-path, filter;
-      }
-      /* MEDIA ORANGE LINE SNAP END */
+
 
       
   /* =========================================================
@@ -812,6 +800,28 @@ main {
   }
 }
 /* NEXUS_MEDIA_FOOTER_FLOATING_V2 END */
+
+/* NEXUS_MEDIA_BROWSE_ALIGN_20261208 */
+@media (min-width: 761px) {
+  .media-content-browse {
+    grid-row: 2;
+    margin-top: 38px;
+  }
+
+  .media-content-browse .media-browse-home {
+    font-size: 0.88rem;
+  }
+
+  .media-content-browse .media-nav > a:not(.media-browse-home) {
+    font-size: 0.92rem;
+  }
+
+  .media-content-browse .media-nav::after {
+    font-size: 0.63rem;
+    letter-spacing: 0.12em;
+  }
+}
+
 </style>
   </head>
   <body>
@@ -1053,84 +1063,3 @@ main {
 </script>
 </body>
 </html>
-
-<script is:inline>
-  /* MEDIA ORANGE LINE SNAP MOTION */
-  (() => {
-    const mountMediaOrangeSnap = () => {
-      const hero = document.querySelector('.media-hero');
-      const browse = document.querySelector('.media-content-browse');
-
-      if (!hero || !browse) return;
-      if (hero.dataset.mediaOrangeSnapBound === 'true') return;
-
-      hero.dataset.mediaOrangeSnapBound = 'true';
-
-      let trailTimer;
-
-      const setLineState = (cut) => {
-        const browseWidth = browse.getBoundingClientRect().width;
-
-        /*
-         * Browse vertical lime line = 14px from its left edge.
-         * Leave orange line about 8px to the left of it.
-         */
-        const cutWidth = Math.max(0, browseWidth - 6);
-
-        hero.dataset.mediaLineCut = cut ? 'true' : 'false';
-
-        hero.style.setProperty(
-          '--media-line-cut',
-          cut ? `${cutWidth}px` : '0px'
-        );
-
-        hero.style.setProperty('--media-line-trail', '0.46');
-
-        window.clearTimeout(trailTimer);
-
-        trailTimer = window.setTimeout(() => {
-          hero.style.setProperty('--media-line-trail', '0');
-        }, 70);
-      };
-
-      window.addEventListener(
-        'wheel',
-        (event) => {
-          if (Math.abs(event.deltaY) < 1) return;
-
-          if (event.deltaY > 0) {
-            setLineState(true);
-          } else {
-            setLineState(false);
-          }
-        },
-        { passive: true }
-      );
-
-      window.addEventListener('resize', () => {
-        if (hero.dataset.mediaLineCut === 'true') {
-          const browseWidth = browse.getBoundingClientRect().width;
-          hero.style.setProperty(
-            '--media-line-cut',
-            `${Math.max(0, browseWidth - 6)}px`
-          );
-        }
-      });
-    };
-
-    if (document.readyState === 'loading') {
-      document.addEventListener(
-        'DOMContentLoaded',
-        mountMediaOrangeSnap,
-        { once: true }
-      );
-    } else {
-      mountMediaOrangeSnap();
-    }
-
-    document.addEventListener(
-      'astro:page-load',
-      mountMediaOrangeSnap
-    );
-  })();
-</script>
