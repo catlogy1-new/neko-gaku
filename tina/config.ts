@@ -45,6 +45,47 @@ export default defineConfig({
 
     }
 
+
+    // NEKOGAKU_BLOG_LIST_WIDTH_20261208
+    // Restrict layout correction to the Blog collection list.
+    if (typeof document !== "undefined") {
+      const styleId = "nekogaku-blog-list-width";
+      if (!document.getElementById(styleId)) {
+        const style = document.createElement("style");
+        style.id = styleId;
+        style.textContent = `
+          html.nekogaku-blog-list-width table {
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+            table-layout: fixed !important;
+          }
+          html.nekogaku-blog-list-width table th,
+          html.nekogaku-blog-list-width table td {
+            min-width: 0 !important;
+            white-space: normal !important;
+            overflow-wrap: anywhere !important;
+          }
+          html.nekogaku-blog-list-width table td :is(a, div, span, p) {
+            min-width: 0 !important;
+            max-width: 100% !important;
+            white-space: normal !important;
+            overflow-wrap: anywhere !important;
+          }
+        `;
+        document.head.appendChild(style);
+
+        const syncBlogListWidth = () => {
+          document.documentElement.classList.toggle(
+            "nekogaku-blog-list-width",
+            window.location.hash.startsWith("#/collections/blog/")
+          );
+        };
+        window.addEventListener("hashchange", syncBlogListWidth);
+        syncBlogListWidth();
+      }
+    }
+
     return cms;
   },
 
