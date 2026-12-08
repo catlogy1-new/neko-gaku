@@ -2,7 +2,7 @@
 title: APHEX TWIN / JAPAN ARCHIVE
 description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-08T08:46:47.639Z
+updatedDate: 2026-12-08T09:20:12.572Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 photographyNote:
@@ -62,7 +62,9 @@ According to \*Polster\* magazine’s “Route Book,” Aphex Twin was in Austra
 
 ### Primary Sources
 
-These are the primary sources I’ve collected, and since I’ve compiled them all on GitHub, I’ll simply include the GitHub URL here to avoid duplicating content.\
+These are the primary sources I’ve collected, and since I’ve compiled them all on GitHub, I’ll simply include the GitHub URL here to avoid duplicating content.
+
+![1997 Aphex Twin: Original flyer for his first tour in Japan.](/Media/Aphex-Twin-Flyer.jpg "Original flyer from Aphex Twin's first visit to Japan")\
 \
 URL: [https://catlogy1-new.github.io/The-truth-behind-Aphex-Twin-s-first-visit-to-Japan/](https://catlogy1-new.github.io/The-truth-behind-Aphex-Twin-s-first-visit-to-Japan/)
 
