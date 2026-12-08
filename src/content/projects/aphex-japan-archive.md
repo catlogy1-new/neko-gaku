@@ -1,8 +1,8 @@
 ---
-title: APHEX TWIN / JAPAN ARCHIVE
+title: APHEX TWIN / JAPAN ARCHIVE/1997
 description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-08T09:20:12.572Z
+updatedDate: 2026-12-08T10:31:46.981Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 photographyNote:
