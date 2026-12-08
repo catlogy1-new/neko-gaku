@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BlogArticle from '../../layouts/BlogArticle.astro';
+import { getYouTubeVideoId } from '../../lib/youtube';
 
 export async function getStaticPaths() {
   const projects = await getCollection('projects', ({ id, data }) => id !== 'index' && !data.draft);
@@ -13,6 +14,8 @@ export async function getStaticPaths() {
 
 const project = Astro.props;
 const { Content, headings } = await render(project);
+// NEXUS_PORTFOLIO_YOUTUBE_20261208
+const videoId = getYouTubeVideoId(project.data.youtubeUrl ?? '');
 ---
 
 <BlogArticle
@@ -22,6 +25,18 @@ const { Content, headings } = await render(project);
 >
   <span class="nexus-project-detail-marker" hidden></span>
   <Content />
+  {videoId && (
+    <div class="nexus-portfolio-youtube">
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+        title={`YouTube: ${project.data.title}`}
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    </div>
+  )}
 </BlogArticle>
 
 <style is:global>
@@ -50,6 +65,27 @@ body.blog-detail-page:has(.nexus-project-detail-marker)
 .article-content a[href]:focus-visible {
   outline: 2px solid #b7ff00;
   outline-offset: 4px;
+}
+
+
+/* NEXUS_PORTFOLIO_YOUTUBE_20261208 */
+body.blog-detail-page:has(.nexus-project-detail-marker)
+.article-content .nexus-portfolio-youtube {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 2rem 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: #000;
+}
+
+body.blog-detail-page:has(.nexus-project-detail-marker)
+.article-content .nexus-portfolio-youtube iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 </style>

@@ -511,6 +511,8 @@ const projects = defineCollection({
   schema: (context) =>
     articleSchema(context).extend({
       updatedDate: z.coerce.date().optional(),
+      // NEXUS_PORTFOLIO_YOUTUBE_20261208
+      youtubeUrl: z.string().optional(),
       photographyNote: z.object({
         index: z.string().optional(),
         year: z.string().optional(),

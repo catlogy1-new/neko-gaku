@@ -2,7 +2,7 @@
 title: APHEX TWIN / JAPAN ARCHIVE
 description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-08T08:04:53.812Z
+updatedDate: 2026-12-08T08:46:47.639Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 photographyNote:
@@ -22,6 +22,7 @@ links:
   - label: Research
     href: 'https://nekogaku.com/'
     kind: docs
+youtubeUrl: 'https://youtu.be/-OrJpdx9-1I?si=CSSsioer-SeGWYgk'
 ---
 
 ## ARCHIVAL RECONSTRUCTION

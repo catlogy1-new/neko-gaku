@@ -915,6 +915,13 @@ export default defineConfig({
               ],
             },
 
+            // NEXUS_PORTFOLIO_YOUTUBE_20261208
+            {
+              type: 'string',
+              name: 'youtubeUrl',
+              label: 'YouTube URL',
+              description: '任意入力。動画は記事本文の末尾に表示されます。',
+            },
             {
               type: 'rich-text',
               name: 'body',
