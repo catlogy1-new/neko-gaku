@@ -297,7 +297,7 @@ const htmlLang = getHtmlLang(config);
     box-sizing: border-box;
     width: min(calc(100% - 40px), 780px);
     margin: 0 auto;
-    padding: 72px 0 120px;
+    padding: 72px 0 42px;
     color: #c5c9c3;
     font-family: "Inter Variable", "Helvetica Neue",
       Arial, sans-serif;
@@ -553,4 +553,28 @@ const htmlLang = getHtmlLang(config);
     .media-review-body h2 { font-size: 24px !important; padding: 15px 16px !important; }
     .media-review-body h3 { font-size: 20px !important; }
   }
+
+/* NEXUS_MEDIA_REVIEW_QUOTE_FOOTER_20261208 */
+/* Media reviews only: quote text follows body typography. */
+.media-review-body blockquote {
+  font-size: 1.05rem !important;
+  line-height: 1.85 !important;
+  margin-bottom: 2rem !important;
+}
+
+.media-review-body blockquote :is(p, span, strong, em, a) {
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+
+@media (max-width: 700px) {
+  .media-review {
+    padding-bottom: 32px;
+  }
+
+  .media-review-body blockquote {
+    font-size: 1rem !important;
+  }
+}
+
 </style>
