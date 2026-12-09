@@ -19,6 +19,8 @@ japaneseBody: |-
 
   ある種、心理テストの一環として使うことが出来るので一度やってみては？
   自分の考えをまとめることが出来るかもです。
+  なかなか答えれなかったら、普段からあまり物事を考えていないのかも知れません 笑
+  もしやってみたらコメント欄にでも貼り付けてください。
 
   僕は定期的にやるんだけど、今回は10年ぶりくらいにやった。
   さほど変わらないですね。
@@ -175,7 +177,11 @@ blogmuraBanner3: general
 
 The Proust Questionnaire wasn't actually invented by Marcel Proust himself. It originated from a salon and party game called the "Confession Album," which was popular in late 19th-century England. Friends would write their tastes and personality traits into each other's albums, and Proust answered such albums several times.
 
-It can double as a kind of psychological test, so why not give it a try? It might help you put your own thoughts in order.\
+In a way, it can be used as a kind of psychological test, so why not give it a try once? It might help you organize your own thoughts.\
+&#x20;If you find it hard to answer, maybe you don't usually think much about things, lol. \
+If you do try it, feel free to paste your results in the comments.
+
+It might help you put your own thoughts in order.\
 I do it regularly, and this time was the first in about ten years. Not much has changed.
 
 ***
