@@ -55,6 +55,9 @@ japaneseBody: |-
 
   どうせ、アナタ様にはそもそも見えない光なんだから、気にすんな。
   生きてる世界が違うんだよ。
+
+  アナタ様方がどう思うが僕たちは僕たちだけに見える光源に向かい＿灯台の眩しすぎる理想に目を焼かれた迷い鳥のように羽ばたく。
+  その汚い土足で俺達の聖域を踏みにじるな。
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
@@ -98,3 +101,6 @@ Whether you're God, Buddha, or whoever you think you are, don't get the wrong id
 
 That light is invisible to you anyway, so don't worry about it.\
 We live in different worlds.
+
+Think what you like. We fly toward a light that only we can see, like lost birds whose eyes were burned by the blinding ideals of a lighthouse, beating our wings all the same.\
+Don't trample our sanctuary with your filthy boots.
