@@ -14,7 +14,7 @@ series:
 comments: true
 heroImage: /Blog/image3.jpeg
 showHeroImage: true
-japaneseTitle: 魂が穢れたもの/売春
+japaneseTitle: 魂が穢れた者/売春
 japaneseDescription: 魂が穢れていない者の存在？
 japaneseBody: |-
   写真の女の子は、東京の歌舞伎町で売春をやっていた「海」という子だ。
@@ -56,7 +56,7 @@ japaneseBody: |-
   どうせ、アナタ様にはそもそも見えない光なんだから、気にすんな。
   生きてる世界が違うんだよ。
 
-  アナタ様方がどう思うが僕たちは僕たちだけに見える光源に向かい＿灯台の眩しすぎる理想に目を焼かれた迷い鳥のように羽ばたく。
+  アナタ様方がどう思おうが、僕たちは僕たちだけに見える光源に向かい＿灯台の眩しすぎる理想に目を焼かれた迷い鳥のように羽ばたく。
   その汚い土足で俺達の聖域を踏みにじるな。
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
