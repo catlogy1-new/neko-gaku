@@ -1069,7 +1069,7 @@ export default defineConfig({
           {
             type: "string",
             name: "blogmuraBanner",
-            label: "にほんブログ村 バナー1（日本語表示のみ）",
+            label: "にほんブログ村 バナー1（日本語版・英語版共通）",
             description: "記事ごとにバナーを選択します。",
             options: [
               { label: "表示しない", value: "none" },
@@ -1084,7 +1084,7 @@ export default defineConfig({
           {
             type: "string",
             name: "blogmuraBanner2",
-            label: "にほんブログ村 バナー2（日本語表示のみ）",
+            label: "にほんブログ村 バナー2（日本語版・英語版共通）",
             description: "記事ごとにバナーを選択します。",
             options: [
               { label: "表示しない", value: "none" },
@@ -1099,7 +1099,7 @@ export default defineConfig({
           {
             type: "string",
             name: "blogmuraBanner3",
-            label: "にほんブログ村 バナー3（日本語表示のみ）",
+            label: "にほんブログ村 バナー3（日本語版・英語版共通）",
             description: "記事ごとにバナーを選択します。",
             options: [
               { label: "表示しない", value: "none" },
@@ -1111,10 +1111,19 @@ export default defineConfig({
               { label: "精神科・心療内科", value: "psychiatry" },
             ],
           },
+          // NEXUS_BLOGMURA_ENGLISH_20261210
+          {
+            type: "boolean",
+            name: "blogmuraShowEnglish",
+            label: "英語版にもブログ村バナーを表示",
+            description: "ONの場合、選択したバナー1〜3を英語版の記事末尾にも表示します。",
+          },
           {
             type: "object",
             name: "sidebar",
             label: "Sidebar",
+            // NEXUS_BLOG_SIDEBAR_HIDDEN_20261210
+            ui: { component: "hidden" },
             fields: [
               {
                 type: "boolean",

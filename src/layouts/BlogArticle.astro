@@ -63,6 +63,7 @@ interface Props {
       blogmuraBanner?: "none" | "general" | "mental" | "drug" | "photo" | "street" | "psychiatry";
        blogmuraBanner2?: "none" | "general" | "mental" | "drug" | "photo" | "street" | "psychiatry";
        blogmuraBanner3?: "none" | "general" | "mental" | "drug" | "photo" | "street" | "psychiatry";
+       blogmuraShowEnglish?: boolean;
       sidebar?: SidebarConfig;
     };
   };
@@ -296,6 +297,14 @@ const hasSidebar = false;
 class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
           >
             <slot />
+            {/* NEXUS_BLOGMURA_ENGLISH_20261210 */}
+            {isBlogPost && props.post?.data.blogmuraShowEnglish === true && (
+              <BlogmuraBanner
+                category={props.post?.data.blogmuraBanner}
+                category2={props.post?.data.blogmuraBanner2}
+                category3={props.post?.data.blogmuraBanner3}
+              />
+            )}
           </section>
 
           {hasJapaneseTranslation && japaneseOnly && (

@@ -60,6 +60,8 @@ const blogArticleSchema = (context: Parameters<CollectionSchemaFactory>[0]) =>
     blogmuraBanner: z.enum(["none", "general", "mental", "drug", "photo", "street", "psychiatry"]).optional(),
     blogmuraBanner2: z.enum(["none", "general", "mental", "drug", "photo", "street", "psychiatry"]).optional(),
     blogmuraBanner3: z.enum(["none", "general", "mental", "drug", "photo", "street", "psychiatry"]).optional(),
+    // NEXUS_BLOGMURA_ENGLISH_20261210
+    blogmuraShowEnglish: z.boolean().optional(),
     tocVisibility: z.enum(["on", "off"]).optional(),
     sticky: z.union([z.boolean(), z.number().positive()]).optional().default(false),
   });
