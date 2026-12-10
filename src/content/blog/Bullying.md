@@ -104,6 +104,7 @@ japaneseBody: |-
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
 
 I was a severely bullied kid. When I was seven, I stabbed two of my bullies with a knife to get revenge.
@@ -183,12 +184,12 @@ I don't.
 
 ◉stopbullying.gov
 
-https\://www\.stopbullying.gov/
+[https://www.stopbullying.gov/](https://www.stopbullying.gov/)
 
 ◉The National Domestic Violence Hotline
 
-https\://www\.thehotline.org/
+[https://www.thehotline.org/](https://www.thehotline.org/)
 
 ◉Support & Helplines
 
-https\://nekogaku.com/support/
+[https://nekogaku.com/support/](https://nekogaku.com/support/)
