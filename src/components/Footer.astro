@@ -489,8 +489,27 @@
 
 <script>
   const loadAdminAuth = () => {
-    void import("../utils/nexus-admin-auth")
-      .catch(console.error);
+    let hasAuth = false;
+
+    try {
+      hasAuth = Boolean(localStorage.getItem("tinacms-auth"));
+    } catch (error) {
+      console.error(error);
+    }
+
+    const isLocal = ["localhost", "127.0.0.1"].includes(
+      window.location.hostname
+    );
+
+    const ownerLoginRequested =
+      window.location.pathname.startsWith("/blog/") &&
+      new URLSearchParams(window.location.search)
+        .get("owner-login") === "1";
+
+    if (hasAuth || isLocal || ownerLoginRequested) {
+      void import("../utils/nexus-admin-auth")
+        .catch(console.error);
+    }
   };
   document.addEventListener("astro:page-load", loadAdminAuth);
   window.addEventListener("focus", loadAdminAuth);
