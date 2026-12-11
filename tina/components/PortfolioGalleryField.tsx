@@ -21,7 +21,15 @@ export default function PortfolioGalleryField(props: any) {
   const [selected, setSelected] = React.useState<number | null>(null);
   const [moveNotice, setMoveNotice] = React.useState('');
 
-  const valid = raw == null || Array.isArray(raw);
+  // An optional gallery may arrive as an empty string or empty object.
+  // Treat only empty values as unset; preserve warnings for nonempty invalid data.
+  const unset =
+    raw == null ||
+    raw === '' ||
+    (typeof raw === 'object' &&
+      !Array.isArray(raw) &&
+      Object.keys(raw).length === 0);
+  const valid = unset || Array.isArray(raw);
   const images: GalleryImage[] = Array.isArray(raw) ? raw : [];
   if (!valid)
     return <p role="alert">Gallery Images が配列ではありません。保存せず確認してください。</p>;
