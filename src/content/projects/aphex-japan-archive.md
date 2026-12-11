@@ -2,7 +2,7 @@
 title: APHEX TWIN / JAPAN ARCHIVE/1997
 description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-11T09:56:17.046Z
+updatedDate: 2026-12-11T10:26:30.439Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 photographyNote:
@@ -21,7 +21,7 @@ authors:
 links:
   - label: Primary Sources
     href: 'https://catlogy1-new.github.io/The-truth-behind-Aphex-Twin-s-first-visit-to-Japan/'
-    kind: website
+    kind: github
 youtubeUrl: 'https://youtu.be/-OrJpdx9-1I?si=CSSsioer-SeGWYgk'
 ---
 
