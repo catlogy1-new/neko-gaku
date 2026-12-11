@@ -1,8 +1,9 @@
 ---
 title: APHEX TWIN / JAPAN ARCHIVE/1997
-description: 'An ongoing documentary project reconstructing Aphex Twin''s early appearances in Japan through contemporary records, flyers, publications, and archival evidence.'
+description: |
+  A documentary project that reconstructs the schedule for Aphex Twin’s first tour of Japan—which had been incorrectly reported for 29 years—based on flyers, publications, and archival materials from that time.
 date: 2026-11-07T00:00:00.000Z
-updatedDate: 2026-12-11T10:26:30.439Z
+updatedDate: 2026-12-11T11:11:44.162Z
 draft: false
 heroImage: /Portfolio/Aphex-Twin.jpg
 photographyNote:
