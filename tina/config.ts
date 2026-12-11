@@ -896,6 +896,7 @@ export default defineConfig({
               type: 'object',
               name: 'sidebar',
               label: 'Sidebar',
+              ui: { component: 'hidden' },
               fields: [
                 {
                   type: 'boolean',
