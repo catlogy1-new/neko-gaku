@@ -2,6 +2,7 @@ import React from "react";
 import { MdxFieldPlugin } from "tinacms";
 import { parseMDX } from "@tinacms/mdx";
 import BlogQuoteSourceEditor from "./BlogQuoteSourceEditor";
+import { normalizeBlogHashtags } from "./blogHashtagPlain";
 
 export function normalizeProse(raw: string): string {
   const hardBreak = String.fromCharCode(92) + "\n";
@@ -94,6 +95,12 @@ function updateBlogImage(
 }
 
 export default function BlogBodyPasteField(props: any) {
+  const safeInput = {
+    ...props.input,
+    onChange: (value: any) =>
+      props.input.onChange(normalizeBlogHashtags(value)),
+  };
+
   const [draft, setDraft] = React.useState("");
   const [revision, setRevision] = React.useState(0);
   const [error, setError] = React.useState("");
@@ -151,7 +158,7 @@ export default function BlogBodyPasteField(props: any) {
 
       const path = imagePath.split(".").map(Number);
 
-      props.input.onChange({
+      safeInput.onChange({
         ...current,
         children: updateBlogImage(
           current.children,
@@ -244,7 +251,7 @@ export default function BlogBodyPasteField(props: any) {
         index += 1;
       }
 
-      props.input.onChange({
+      safeInput.onChange({
         ...current,
         children: next,
       });
@@ -291,7 +298,7 @@ export default function BlogBodyPasteField(props: any) {
         existing[0]?.children?.length === 1 &&
         existing[0].children[0]?.text === "";
 
-      props.input.onChange({
+      safeInput.onChange({
         type: "root",
         children: [
           ...(empty ? [] : existing),
@@ -642,8 +649,8 @@ export default function BlogBodyPasteField(props: any) {
         </section>
       )}
 
-      <BlogQuoteSourceEditor {...props} onCommit={() => setRevision(v => v + 1)} />
-      <MdxFieldPlugin.Component key={revision} {...props} />
+      <BlogQuoteSourceEditor {...props} input={safeInput} onCommit={() => setRevision(v => v + 1)} />
+      <MdxFieldPlugin.Component key={revision} {...props} input={safeInput} />
     </div>
   );
 }
