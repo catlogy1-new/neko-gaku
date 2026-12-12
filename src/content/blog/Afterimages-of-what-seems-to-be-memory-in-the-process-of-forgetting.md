@@ -92,8 +92,8 @@ A relief that nothing could replace. This was the place I had wanted to come bac
 
 Mission complete.
 
-[#drugaddiction
-\#addictionrecovery
-\#recoveryispossible
-\#addiction
-\#mentalhealthawareness](<#drugaddiction&#xD;&#xA;#addictionrecovery&#xD;&#xA;#recoveryispossible&#xD;&#xA;#addiction&#xD;&#xA;#mentalhealthawareness>)
+#drugaddiction\
+#addictionrecovery\
+#recoveryispossible\
+#addiction\
+#mentalhealthawareness
