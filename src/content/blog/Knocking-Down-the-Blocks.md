@@ -86,7 +86,7 @@ japaneseBody: |
   自分が泡のように消えていくんだ。
 
   （当然アナタがいま見てるこの壊れた記号の焼却炉のような惨めな風景は僕が創造したものではないし、僕はこんなの書いた覚えはない）
-blogmuraBanner: photo
+blogmuraBanner: street
 blogmuraBanner2: mental
 blogmuraBanner3: psychiatry
 ---
