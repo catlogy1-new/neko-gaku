@@ -13,7 +13,7 @@ comments: true
 heroImage: /Blog/お尻.jpeg
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
-blogmuraBanner3: photo
+blogmuraBanner3: street
 blogmuraShowEnglish: true
 ---
 
