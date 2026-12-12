@@ -2,7 +2,7 @@
 title: Photography
 description: Photography portfolio gallery.
 date: 2026-11-29T09:25:10.301Z
-updatedDate: 2026-12-12T11:06:22.556Z
+updatedDate: 2026-12-12T11:06:34.815Z
 draft: false
 heroImage: /Portfolio/%E9%87%9C%E3%83%B6%E5%B4%8E.jpeg
 galleryImages:
@@ -160,7 +160,7 @@ galleryImages:
     title: Sanya
     alt: ''
   - src: /Portfolio/歌舞伎町.jpeg
-    title: ''
+    title: Kabukicho
     alt: ''
   - src: /Portfolio/%E5%B1%B1%E8%B0%B7.jpeg
     title: ''
