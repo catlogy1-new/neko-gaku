@@ -72,8 +72,8 @@ Microsoftのアカウントは、一回そのパソコンにログインした�
 
 みたいなことになってんの。
 
-**#尻フェチ**\
-**#尻フェチ自殺**
+<strong style="color: inherit !important; -webkit-text-fill-color: currentColor !important;">#尻フェチ</strong>\
+<strong style="color: inherit !important; -webkit-text-fill-color: currentColor !important;">#尻フェチ自殺</strong>
 
 ***
 
