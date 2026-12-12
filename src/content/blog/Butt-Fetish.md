@@ -1,6 +1,6 @@
 ---
 title: 世界尻フェチランキング第三位
-headerKicker: butt fetish
+headerKicker: butt fetish/Suicide
 tocVisibility: 'off'
 description: 死のうかなって思いました
 date: '2026-12-12'
