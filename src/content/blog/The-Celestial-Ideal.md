@@ -68,6 +68,7 @@ japaneseBody: |-
   少なくとも今の僕には書けない。
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
+blogmuraBanner3: street
 ---
 
 λ, λ, λ, lambda… Albert Einstein, in his lifetime, named two things as the ⟨greatest blunder⟩ of his life.
