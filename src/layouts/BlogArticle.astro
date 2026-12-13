@@ -343,6 +343,25 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
             </section>
           )}
 
+          {isBlogPost && !japaneseOnly && props.tinaSlug && (
+            <section
+              id="article-start-ja"
+              class:list={['article-content', 'nexus-japanese-body', {
+                'article-content-ui': contentFont === 'ui'
+              }]}
+              lang="ja"
+              aria-label="日本語版プレビュー"
+              hidden
+            >
+              <TinaIsland
+                name="blog-japanese-preview"
+                wrapper={{ tag: 'div' }}
+                params={{ slug: props.tinaSlug }}
+              >
+                <span hidden data-japanese-preview-placeholder></span>
+              </TinaIsland>
+            </section>
+          )}
           <ArticleActions tags={tagLinks} />
           <ArticleActionMenus />
 

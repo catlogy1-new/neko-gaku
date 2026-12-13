@@ -16,6 +16,7 @@ interface Props {
   japaneseTitle?: string;
   japaneseDescription?: string;
   hasJapaneseTranslation?: boolean;
+  isTinaPreview?: boolean;
   sticky?: boolean;
   date?: Date;
   wordCount: number;
@@ -39,6 +40,7 @@ const {
   japaneseTitle = "",
   japaneseDescription = "",
   hasJapaneseTranslation = false,
+  isTinaPreview = false,
   sticky = false,
   date,
   wordCount,
@@ -202,7 +204,7 @@ const tinaEditHref = blogArticleId
   data-ja-description={japaneseDescription}
   data-editor-href={`${basePath}/admin/#/~${pathname}`}
 >
-  {languageHref ? (
+  {languageHref && !isTinaPreview ? (
   <a class="editorial-language" href={languageHref}
      aria-label={isJapaneseArticlePath ? 'Read English version' : '日本語版を読む'}
      style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;">
@@ -2164,7 +2166,7 @@ const tinaEditHref = blogArticleId
           const englishBody = article?.querySelector('#article-start');
           const japaneseBody = article?.querySelector('#article-start-ja');
           if (!heading || !englishBody || !controls) return;
-          if (!japaneseBody) {
+          if (!japaneseBody || !japaneseBody.textContent?.trim()) {
             window.alert('この記事の日本語訳はまだ登録されていません。');
             return;
           }

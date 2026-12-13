@@ -1,0 +1,18 @@
+---
+import { tinaField } from '@tinacms/astro/tina-field';
+import type { BlogQuery } from '../../../tina/__generated__/types';
+
+interface Props {
+  data?: BlogQuery['blog'] | null;
+}
+
+const { data } = Astro.props;
+const body = (data?.japaneseBody ?? '').trim();
+const paragraphs = body.split(/\\n\\s*\\n/).filter(Boolean);
+---
+
+{data && body && (
+  <div data-tina-field={tinaField(data, 'japaneseBody')}>
+    {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+)}

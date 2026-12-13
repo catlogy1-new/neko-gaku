@@ -5,6 +5,7 @@ import type { BlogQuery, ProjectQuery, MediaQuery, PulseQuery } from '../../../t
 import PostBody from '../../components/tina/PostBody.astro';
 import BlogHeader from "../../components/tina/BlogHeader.astro";
 import BlogBody from '../../components/tina/BlogBody.astro';
+import BlogJapaneseBody from '../../components/tina/BlogJapaneseBody.astro';
 import BlogmuraBannerLive from '../../components/tina/BlogmuraBannerLive.astro';
 import PortfolioGallery from '../../components/tina/PortfolioGallery.astro';
 import MediaCard from '../../components/tina/MediaCard.astro';
@@ -60,6 +61,14 @@ export const islands: IslandRegistry = {
   'blogmura-banner': {
     fetch: (_request, params) => getPost(params.get('slug') ?? ''),
     component: BlogmuraBannerLive,
+    wrapper: { tag: 'div' },
+    propsFromData: (data) => ({
+      data: (data as QueryResult<BlogQuery>).data?.blog,
+    }),
+  },
+  'blog-japanese-preview': {
+    fetch: (_request, params) => getPost(params.get('slug') ?? '', false),
+    component: BlogJapaneseBody,
     wrapper: { tag: 'div' },
     propsFromData: (data) => ({
       data: (data as QueryResult<BlogQuery>).data?.blog,
