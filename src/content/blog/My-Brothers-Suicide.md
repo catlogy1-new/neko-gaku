@@ -5,7 +5,8 @@ headerKicker: Suicide/Brothers
 tocVisibility: 'off'
 description: |-
   お前さんが消えて失くならないようにさ、書いておくよ。
-  またいつでも遊びにおいで
+
+  またいつでも遊びに来な。
 date: '2026-12-14'
 draft: false
 tags:
