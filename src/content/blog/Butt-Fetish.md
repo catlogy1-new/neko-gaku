@@ -73,7 +73,7 @@ blogmuraBanner3: street
 blogmuraShowEnglish: true
 ---
 
-If you're from an English-speaking country, please click the button labeled “日本語”.
+If you're from an English-speaking country, please click the button labeled “English.”
 
 ## 尻フェチ地獄
 
