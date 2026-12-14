@@ -4,7 +4,7 @@ title: 弟の自殺/My Brother's Suicide
 headerKicker: Suicide/Brothers
 tocVisibility: 'off'
 description: |-
-  お前さんが消えて失くならないようにさ、書いておくよ
+  お前さんが消えて失くならないようにさ、書いておくよ。
   またいつでも遊びにおいで
 date: '2026-12-14'
 draft: false
