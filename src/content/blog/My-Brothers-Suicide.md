@@ -10,6 +10,8 @@ date: '2026-12-14'
 draft: false
 tags:
   - Suicide
+categories:
+  - Grief Care
 comments: true
 heroImage: /Blog/sumityann.png
 japaneseTitle: My Brother's Suicide
