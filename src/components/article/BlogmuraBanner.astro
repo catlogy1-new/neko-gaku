@@ -143,9 +143,9 @@ const selected = [...new Set([category, category2, category3])]
   }
 
   /* NEXUS_BLOGMURA_ENGLISH_SIZE_20261210 */
-  /* English article banners: match Japanese article sizing. */
+  /* Keep English and Japanese article banners identical. */
 
-  body.blog-detail-page #article-start:not([hidden])
+  body.blog-detail-page :is(#article-start:not([hidden]), #article-start-ja:not([hidden]))
   .nexus-blogmura-link {
     width: min(100%, 230px) !important;
     min-height: 46px !important;
@@ -155,13 +155,13 @@ const selected = [...new Set([category, category2, category3])]
     line-height: 1.5 !important;
   }
 
-  body.blog-detail-page #article-start:not([hidden])
+  body.blog-detail-page :is(#article-start:not([hidden]), #article-start-ja:not([hidden]))
   .nexus-blogmura-content {
     gap: 3px !important;
     line-height: 1.5 !important;
   }
 
-  body.blog-detail-page #article-start:not([hidden])
+  body.blog-detail-page :is(#article-start:not([hidden]), #article-start-ja:not([hidden]))
   .nexus-blogmura-overline {
     font-family: "Maple Mono", monospace !important;
     font-size: 9px !important;
@@ -171,7 +171,7 @@ const selected = [...new Set([category, category2, category3])]
     white-space: nowrap !important;
   }
 
-  body.blog-detail-page #article-start:not([hidden])
+  body.blog-detail-page :is(#article-start:not([hidden]), #article-start-ja:not([hidden]))
   .nexus-blogmura-category {
     font-family: "Host Grotesk Variable", sans-serif !important;
     font-size: 12px !important;
@@ -180,7 +180,7 @@ const selected = [...new Set([category, category2, category3])]
     letter-spacing: .045em !important;
   }
 
-  body.blog-detail-page #article-start:not([hidden])
+  body.blog-detail-page :is(#article-start:not([hidden]), #article-start-ja:not([hidden]))
   .nexus-blogmura-name {
     font-family: "Inter Variable", Arial, sans-serif !important;
     font-size: 11px !important;
