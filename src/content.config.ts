@@ -55,6 +55,7 @@ const articleSchema = ({ image }: Parameters<CollectionSchemaFactory>[0]) =>
 
 const blogArticleSchema = (context: Parameters<CollectionSchemaFactory>[0]) =>
   articleSchema(context).extend({
+    originalLanguage: z.enum(["en", "ja"]).optional(),
     headerKicker: z.string().optional(),
     heroImagePosition: z.enum(["above-kicker", "below-title"]).optional(),
     blogmuraBanner: z.enum(["none", "general", "mental", "drug", "photo", "street", "psychiatry"]).optional(),

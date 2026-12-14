@@ -48,6 +48,7 @@ interface Props {
       japaneseTitle?: string;
       japaneseDescription?: string;
       japaneseBody?: string;
+      originalLanguage?: 'en' | 'ja';
       date: Date;
       heroImage?: ImageMetadata | string;
       showHeroImage?: boolean;
@@ -112,6 +113,12 @@ const japaneseTitle = (post.data.japaneseTitle ?? '').trim();
 const japaneseDescription = (post.data.japaneseDescription ?? '').trim();
 const japaneseBody = (post.data.japaneseBody ?? '').trim();
 const hasJapaneseTranslation = isBlogPost && Boolean(japaneseTitle && japaneseDescription && japaneseBody);
+const originalLanguage =
+  'originalLanguage' in post.data &&
+  post.data.originalLanguage === 'ja'
+    ? 'ja' : 'en';
+const alternateLanguage =
+  originalLanguage === 'ja' ? 'en' : 'ja';
 const englishArticlePath = `/blog/${post.id}/`;
 const japaneseArticlePath = `/blog/${post.id}/ja/`;
 const englishArticleUrl = new URL(englishArticlePath, Astro.site ?? Astro.url).href;
@@ -211,13 +218,13 @@ const hasSidebar = false;
 ---
 
 <!doctype html>
-<html lang={japaneseOnly ? 'ja' : ui.locale} data-palette={palette}>
+<html lang={isBlogPost ? (japaneseOnly ? alternateLanguage : originalLanguage) : ui.locale} data-palette={palette}>
   <head>
     <BaseHead title={japaneseOnly ? japaneseTitle : title} description={japaneseOnly ? japaneseDescription : description} />
 {hasJapaneseTranslation && (
   <>
-    <link rel="alternate" hreflang="en" href={englishArticleUrl} />
-    <link rel="alternate" hreflang="ja" href={japaneseArticleUrl} />
+    <link rel="alternate" hreflang={originalLanguage} href={englishArticleUrl} />
+    <link rel="alternate" hreflang={alternateLanguage} href={japaneseArticleUrl} />
   </>
 )}
     {
@@ -241,6 +248,7 @@ const hasSidebar = false;
             japaneseTitle={japaneseTitle}
             japaneseDescription={japaneseDescription}
             hasJapaneseTranslation={hasJapaneseTranslation}
+             originalLanguage={originalLanguage}
             sticky={'sticky' in post.data ? Boolean(post.data.sticky) : false}
             date={date}
             wordCount={wordCount}
@@ -265,6 +273,7 @@ const hasSidebar = false;
             japaneseTitle={japaneseTitle}
             japaneseDescription={japaneseDescription}
             hasJapaneseTranslation={hasJapaneseTranslation}
+             originalLanguage={originalLanguage}
             sticky={'sticky' in post.data ? Boolean(post.data.sticky) : false}
             date={date}
             wordCount={wordCount}
@@ -311,8 +320,8 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
 <section
               id="article-start-ja"
               class:list={['article-content', 'nexus-japanese-body', { 'article-content-ui': contentFont === 'ui' }]}
-              lang="ja"
-              aria-label="日本語訳"
+              lang={alternateLanguage}
+              aria-label="翻訳本文"
 
             >
 
@@ -349,8 +358,8 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
               class:list={['article-content', 'nexus-japanese-body', {
                 'article-content-ui': contentFont === 'ui'
               }]}
-              lang="ja"
-              aria-label="日本語版プレビュー"
+              lang={alternateLanguage}
+              aria-label="翻訳本文プレビュー"
               hidden
             >
               <TinaIsland

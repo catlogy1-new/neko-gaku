@@ -940,6 +940,7 @@ export default defineConfig({
         format: "md",
         defaultItem: () => ({
           title: "New Article",
+          originalLanguage: "en",
           date: new Date().toISOString().slice(0, 10),
           draft: true,
           comments: false,
@@ -955,6 +956,21 @@ export default defineConfig({
           },
         },
         fields: [
+          {
+            type: "string",
+            name: "originalLanguage",
+            label: "原文の言語 / Original Language",
+            description: "English: 本文が英語。日本語: 本文が日本語。翻訳は別欄に入力します。",
+            options: [
+              { label: "English", value: "en" },
+              { label: "日本語", value: "ja" },
+            ],
+            ui: {
+              component: "radio-group",
+              direction: "horizontal",
+              variant: "button",
+            },
+          },
           {
             type: "string",
             name: "title",

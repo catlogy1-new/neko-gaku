@@ -39,6 +39,7 @@ const position = data?.heroImagePosition === "below-title" ? "below-title" : "ab
     japaneseDescription={japaneseDescription}
     hasJapaneseTranslation={hasJapaneseTranslation}
     isTinaPreview={true}
+    originalLanguage={data.originalLanguage === 'ja' ? 'ja' : 'en'}
     sticky={Boolean(data.sticky)}
     date={data.date ? new Date(data.date) : undefined}
     wordCount={wordCount}
