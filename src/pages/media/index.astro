@@ -979,14 +979,26 @@ main {
       });
 
       /* Floating mobile section switcher and active-section tracking. */
-      const floatingMediaNav = document.querySelector<HTMLElement>('[data-media-floating-nav]');
-      const topMediaNav = document.querySelector<HTMLElement>('.media-mobile-nav');
       let mediaFloatingFrame = 0;
 
+
       const syncFloatingMediaNav = () => {
+        const floatingMediaNav = document.querySelector<HTMLElement>('[data-media-floating-nav]');
+        const topMediaNav = document.querySelector<HTMLElement>('.media-mobile-nav');
         if (!floatingMediaNav || !topMediaNav) return;
         const isMobile = window.matchMedia('(max-width: 760px)').matches;
-        const show = isMobile && topMediaNav.getBoundingClientRect().bottom < 0;
+
+        const doc = document.documentElement;
+        const maxScroll = Math.max(0, doc.scrollHeight - window.innerHeight);
+        const position = Math.max(0, window.scrollY || doc.scrollTop || 0);
+        const atBottom = maxScroll > 0 && position >= maxScroll - 0.25;
+
+        // Clear any stale footer state after returning from a review.
+        doc.classList.toggle('media-at-absolute-bottom', atBottom);
+
+        // Also restore the bottom switcher when returning near the top tabs.
+        const show = isMobile && !atBottom &&
+          (topMediaNav.getBoundingClientRect().bottom < 0 || position > 160);
         floatingMediaNav.classList.toggle('is-visible', show);
         floatingMediaNav.toggleAttribute('inert', !show);
         floatingMediaNav.setAttribute('aria-hidden', show ? 'false' : 'true');
@@ -1011,7 +1023,15 @@ main {
       };
       window.addEventListener('scroll', requestFloatingMediaSync, { passive: true });
       window.addEventListener('resize', requestFloatingMediaSync);
-      window.addEventListener('pageshow', requestFloatingMediaSync);
+
+      const restoreFloatingMediaNav = () => {
+        requestFloatingMediaSync();
+        window.requestAnimationFrame(requestFloatingMediaSync);
+        window.setTimeout(requestFloatingMediaSync, 180);
+      };
+      window.addEventListener('pageshow', restoreFloatingMediaNav);
+      document.addEventListener('astro:after-swap', restoreFloatingMediaNav);
+      document.addEventListener('astro:page-load', restoreFloatingMediaNav);
       requestFloatingMediaSync();
       if (sections.length) {
         const observer = new IntersectionObserver(
