@@ -1,4 +1,5 @@
 ---
+originalLanguage: ja
 title: 世界尻フェチランキング第三位
 headerKicker: butt fetish/Suicide
 tocVisibility: 'off'
