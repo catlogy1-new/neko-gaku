@@ -1769,5 +1769,46 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     border-radius: 7px !important;
   }
 }
+
+/* NEXUS MENU FIXED ROWS V8 */
+@media (max-width: 720px),
+       (max-width: 1024px) and (hover: none) and (pointer: coarse) {
+
+  .blog-top-nav > nav.mobile-menu-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: repeat(6, 44px) !important;
+    grid-auto-rows: 44px !important;
+
+    align-content: start !important;
+    justify-content: stretch !important;
+    align-items: start !important;
+
+    box-sizing: border-box !important;
+    height: max-content !important;
+    min-height: 0 !important;
+    max-height: calc(100dvh - 94px) !important;
+
+    gap: 4px !important;
+    padding: 10px !important;
+    overflow-y: auto !important;
+  }
+
+  .blog-top-nav > nav.mobile-menu-panel > .mobile-menu-link {
+    box-sizing: border-box !important;
+    display: flex !important;
+    align-items: center !important;
+    align-self: start !important;
+
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+
+    margin: 0 !important;
+    padding: 10px 12px !important;
+    transform: none !important;
+  }
+}
+
 /* NEXUS COMPACT BOX MATCH V6 END */
 </style>
