@@ -102,6 +102,10 @@ japaneseBody: |-
   It was a dream we had together.
   I had a great time.
   Thanks
+  ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+
+  ◉Support & Helplines
+  https://nekogaku.com/support/
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: street
@@ -198,18 +202,14 @@ blogmuraShowEnglish: true
 
 ***
 
-⚫︎ まもろうよ　こころ｜厚生労働省
-
+⚫︎ まもろうよ　こころ｜厚生労働省\
 https\://www\.mhlw\.go.jp/mamorouyokokoro/
 
-⚫︎#いのちSOS
-
+⚫︎#いのちSOS\
 https\://www\.lifelink.or.jp/inochisos/
 
-⚫︎緊急連絡先
-
+⚫︎緊急連絡先\
 https\://nekogaku.com/support/
 
-⚫︎僕のLINE ID
-
+⚫︎僕のLINE ID\
 neko\_666
