@@ -195,3 +195,21 @@ blogmuraShowEnglish: true
 2人で見た夢だ。\
 楽しかったよ。\
 ありがと。
+
+***
+
+⚫︎ まもろうよ　こころ｜厚生労働省
+
+https\://www\.mhlw\.go.jp/mamorouyokokoro/
+
+⚫︎#いのちSOS
+
+https\://www\.lifelink.or.jp/inochisos/
+
+⚫︎緊急連絡先
+
+https\://nekogaku.com/support/
+
+⚫︎僕のLINE ID
+
+neko\_666
