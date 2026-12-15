@@ -49,7 +49,7 @@ japaneseBody: |-
 
   People say "like a little brother." I guess that's what it was like. I only had older sisters, so all I can come up with are ordinary words, but I adored him. I couldn't help it.
 
-  After about a year at my side, he was made a leader himself and "graduated" from under my wing. Around the same time, his sharp edges softened, and the whole company came to love him. He was still only about seventeen, after all. Some of the employees treated him like their own child, and the part-timers treated him like a little brother.
+  After about a year at my side, he was made a leader himself and "graduated" from under my wing. Around the same time, his sharp edges softened, and the whole company came to love him. He was still only about eighteen, after all. Some of the employees treated him like their own child, and the part-timers treated him like a little brother.
 
   Before long, I got married. To cut ties with the world of delinquents and yakuza, I suddenly disappeared without giving anyone at the company my contact information.
   I have a habit of vanishing like that.
@@ -142,7 +142,7 @@ blogmuraShowEnglish: true
 「弟みたい」という言葉があるけど、たぶんあんな感じだろうな…僕には姉しかいてなかったので…月並みな言葉しか出てこないが、僕は彼のことが可愛くて仕方なかった。
 
 僕に付いて一年ほどで、彼もリーダーを任されるようになり、僕の元から卒業した。\
-それと同時に尖った性格も丸くなり、会社全体から可愛がられる存在になった。なんせ、まだ17歳くらいだったからね。ある社員にとっては自分の子供のように、そしてアルバイト達にとっては弟のように扱われていた。
+それと同時に尖った性格も丸くなり、会社全体から可愛がられる存在になった。なんせ、まだ18歳くらいだったからね。ある社員にとっては自分の子供のように、そしてアルバイト達にとっては弟のように扱われていた。
 
 そうこうしてるうちに僕は結婚することとなり、不良やヤクザの世界とは縁を切るため、その会社のみんなには連絡先を教えずに突然消えた。\
 僕はそういう風に消える性質なので。
