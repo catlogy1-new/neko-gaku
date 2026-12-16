@@ -3,7 +3,7 @@ title: 'Afterimages of what seems to be memory, in the process of forgetting'
 headerKicker: Uncertain Afterimage
 tocVisibility: 'off'
 description: Drug addiction and self-harm
-date: '2026-11-18'
+date: '2025-12-18'
 draft: false
 tags:
   - drugaddiction
@@ -92,8 +92,8 @@ A relief that nothing could replace. This was the place I had wanted to come bac
 
 Mission complete.
 
-#drugaddiction\
-#addictionrecovery\
-#recoveryispossible\
-#addiction\
-#mentalhealthawareness
+\#drugaddiction\
+\#addictionrecovery\
+\#recoveryispossible\
+\#addiction\
+\#mentalhealthawareness
