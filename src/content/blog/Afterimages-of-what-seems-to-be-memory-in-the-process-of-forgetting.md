@@ -3,7 +3,7 @@ title: 'Afterimages of what seems to be memory, in the process of forgetting'
 headerKicker: Uncertain Afterimage
 tocVisibility: 'off'
 description: Drug addiction and self-harm
-date: '2025-12-18'
+date: '2025-10-18'
 draft: false
 tags:
   - drugaddiction
