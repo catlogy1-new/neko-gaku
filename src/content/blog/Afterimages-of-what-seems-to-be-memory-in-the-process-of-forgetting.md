@@ -62,6 +62,7 @@ japaneseBody: |+
 blogmuraBanner: drug
 blogmuraBanner2: psychiatry
 blogmuraBanner3: mental
+blogmuraShowEnglish: true
 ---
 
 ## Yeah. This is another piece of rubbish, too.
