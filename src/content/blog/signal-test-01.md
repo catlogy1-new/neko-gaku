@@ -1,4 +1,5 @@
 ---
+originalLanguage: en
 title: To My Dear Addicts
 headerKicker: Drug Addiction
 tocVisibility: 'off'
@@ -48,9 +49,9 @@ japaneseBody: |
   もし今、ドラッグをやめようとしているなら、今日はひとまずやめてみよう。
   もしできるなら、明日も同じようにしようと自分に言い聞かせて。
 
-  今、薬物依存に苦しんでいる人へ
-  どうしてもやめられない人へ
-  必死にやめようとしている人へ
+  今、薬物依存に苦しんでいる人へ。
+  どうしてもやめられない人へ。
+  必死にやめようとしている人へ。
 
   どんな状況であれ、明日があなたにとって素晴らしい一日になりますように。
 
@@ -86,8 +87,8 @@ I'll say it again: "You don't have to quit drugs right now."\
 But one thing I can say for sure is that a life without drugs isn't so bad, you know?\
 If you're trying to quit drugs right now, just stop for today. If you can, tell yourself to do the same tomorrow.
 
-To those suffering from drug addiction now\
-To those who just can't quit\
-To those desperately trying to quit
+To those suffering from drug addiction now.\
+To those who just can't quit.\
+To those desperately trying to quit.
 
 Whatever your situation, may tomorrow be a wonderful day for you.
