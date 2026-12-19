@@ -1,3 +1,5 @@
+import { builtinModules } from 'node:module';
+import { esmExternalRequirePlugin } from 'rolldown/plugins';
 ﻿// @ts-check
 
 import fs from 'node:fs';
@@ -86,7 +88,11 @@ export default defineConfig({
 
   vite: {
     build: { cssMinify: 'esbuild' },
-    plugins: [tailwindcss(), tinaAdminDevRedirect()],
+    plugins: [
+      tailwindcss(),
+      tinaAdminDevRedirect(),
+      esmExternalRequirePlugin({ external: [...builtinModules, /^node:/] }),
+    ],
     ssr: {
       noExternal: ['@tinacms/astro', '@tinacms/bridge'],
     },
