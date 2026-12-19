@@ -60,17 +60,41 @@ export default defineConfig({
             min-width: 0 !important;
             table-layout: fixed !important;
           }
-          html.nekogaku-blog-list-width table th,
-          html.nekogaku-blog-list-width table td {
-            min-width: 0 !important;
-            white-space: normal !important;
-            overflow-wrap: anywhere !important;
+
+          html.nekogaku-blog-list-width table :is(th, td):nth-child(1) {
+            width: 42% !important;
           }
-          html.nekogaku-blog-list-width table td :is(a, div, span, p) {
+
+          html.nekogaku-blog-list-width table :is(th, td):nth-child(2) {
+            width: 32% !important;
+          }
+
+          html.nekogaku-blog-list-width table :is(th, td):nth-child(3) {
+            width: 10% !important;
+          }
+
+          html.nekogaku-blog-list-width table :is(th, td):nth-child(4) {
+            width: 11% !important;
+          }
+
+          html.nekogaku-blog-list-width table :is(th, td):nth-child(5) {
+            width: 5% !important;
+          }
+
+          html.nekogaku-blog-list-width table td:nth-child(-n+2),
+          html.nekogaku-blog-list-width table td:nth-child(-n+2) :is(a, div, span, p) {
             min-width: 0 !important;
             max-width: 100% !important;
             white-space: normal !important;
             overflow-wrap: anywhere !important;
+            flex-shrink: 1 !important;
+          }
+
+          html.nekogaku-blog-list-width table :is(th, td):nth-child(n+3),
+          html.nekogaku-blog-list-width table td:nth-child(n+3) * {
+            white-space: nowrap !important;
+            overflow-wrap: normal !important;
+            word-break: normal !important;
           }
         `;
         document.head.appendChild(style);
