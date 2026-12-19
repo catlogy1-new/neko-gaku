@@ -40,6 +40,7 @@ japaneseBody: |-
   クソが。
 blogmuraBanner: mental
 blogmuraBanner2: general
+blogmuraShowEnglish: true
 ---
 
 ## That's right. It's the kind of rubbish you wanted
