@@ -61,6 +61,7 @@ japaneseBody: |-
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
 
 ## Sex worker
