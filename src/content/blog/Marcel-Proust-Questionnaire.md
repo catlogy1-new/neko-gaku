@@ -171,6 +171,7 @@ japaneseBody: |-
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
 
 ## Do you know the Marcel Proust Questionnaire?
