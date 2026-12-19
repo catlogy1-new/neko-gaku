@@ -8,6 +8,11 @@ date: '2026-12-19'
 draft: false
 tags:
   - Sexual Harassment
+categories:
+  - Photographs
+  - Photographers
+series:
+  - Photographs
 comments: true
 heroImage: /images/IMG_1692.JPG
 japaneseTitle: Reading Kotaro Iizawa's "Should Araki Be Killed?"
