@@ -18,6 +18,9 @@ heroImage: /images/IMG_1692.JPG
 japaneseTitle: Reading Kotaro Iizawa's "Should Araki Be Killed?"
 japaneseDescription: Corruption in the Photography World
 japaneseBody: |-
+  I originally wrote this on note, a Japanese blogging service, and this is the English version of that article, which I’ve revised and polished.
+  Since I’ve deleted the note post, I plan to keep this article here.
+  __________________
   ◉Prologue
 
   When photographer Nobuyoshi Araki was accused of sexual harassment and power harassment by a female model, the photography critic Kotaro Iizawa wrote an essay in Araki's defense. I will rebut it from a neutral standpoint.
