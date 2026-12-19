@@ -89,6 +89,7 @@ japaneseBody: |
 blogmuraBanner: street
 blogmuraBanner2: mental
 blogmuraBanner3: psychiatry
+blogmuraShowEnglish: true
 ---
 
 I was fairly well known in Tokyo's street-snap scene.
