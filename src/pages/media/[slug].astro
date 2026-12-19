@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import ScrollToTopButton from '../../components/ScrollToTopButton.astro';
 import TinaIsland from '@tinacms/astro/TinaIsland.astro';
 import {
   BaseHead,
@@ -78,6 +79,7 @@ const htmlLang = getHtmlLang(config);
       </article>
     </main>
     <Footer />
+    <ScrollToTopButton />
 
 <script is:inline>
 (() => {
