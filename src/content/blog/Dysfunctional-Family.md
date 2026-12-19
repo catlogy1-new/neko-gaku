@@ -15,6 +15,7 @@ series:
   - Dysfunctional Family
 comments: true
 heroImage: /イジメ/イジメ.jpeg
+showHeroImage: true
 japaneseTitle: 汚れちまった悲しみに
 japaneseDescription: 機能不全家族、イジメ、ドメスティック・ヴァイオレンス、児童虐待、そして犯罪と…。
 japaneseBody: |-
@@ -80,6 +81,7 @@ japaneseBody: |-
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
 
 ## Huh? Oh, right, this is just another piece of rubbish, too.
