@@ -187,6 +187,9 @@ japaneseBody: |-
   Also, I agree with Iizawa only on one point: that the works of an artist should not be killed. But to the question "Should Araki be killed?", my answer is: "Even if we don't kill him, he will effectively fade away on his own."
   He will barely survive as a classic of an old-fashioned, niche corner of the photography world.
 
+  There is a significant fact: Nobuyoshi Araki has remained silent on this matter.
+  That stance deserves strong criticism, and Kotaro Iizawa, who wrote this “fabrication” based solely on speculation despite Araki not having said a single word, should likewise be criticized.
+
   FIN
 blogmuraBanner: street
 blogmuraBanner2: photo
@@ -354,6 +357,8 @@ KaoRiさんは作品の全面否定を要求していたわけではない。\
 飯沢は最終的に荒木の才能を比類ないものと評価している。\
 芸術的な評価を維持すること自体は問題ではなく、今回の告発によって作品の成立過程や解釈がどう変わるのかを十分に検証せず、従来の評価をそのまま維持しており、その意味で、論証よりも結論が先行していることに無自覚である。
 
+***
+
 ### その他
 
 **①飯沢自身の責任についての総括が欠けている。**
@@ -399,10 +404,14 @@ KaoRiさんは作品の全面否定を要求していたわけではない。\
 
 擁護側は「モデル側も積極的に撮られたがっていた」「共犯関係だった」と指摘することがある（写真評論家の飯沢耕太郎氏らの論など）。確かに当時の一部モデルにはキャリアアップの動機があっただろう。しかし、権力差が圧倒的に大きい状況で「双方合意だった」と一括りにするのは、弱い立場の人の声を消すロジックになりやすい。
 
+***
+
 ＿以上、写真界の腐敗をこれほどまで見事に晒したという意味では価値のあった「作文」なのかもしれない。
 
-また、表現者の作品まで殺すべきではないという部分では唯一飯沢に同意するが、「アラーキーは殺されるべきか？」という問いに対しては、「殺さなくても、実質的に勝手に消えていくだろう」というのが僕の答えだ。
+また、表現者の作品まで殺すべきではないという部分では唯一飯沢に同意するが、「アラーキーは殺されるべきか？」という問いに対しては、「殺さなくても、実質的に勝手に消えていくだろう」というのが僕の答えだ。\
+古臭いニッチな写真界隈の古典として、ギリギリ存続する類のものだろう。
 
-古臭いニッチな写真界隈の古典として、ギリギリ存続する類のものだ。\
+荒木経惟は本件に関して沈黙を貫いたという重大な事実がある。\
+その姿勢は大いに批判されるべきであり、また荒木が一言も発言していないのに、憶測だけでこのような「作文」を書いた飯沢耕太郎も同様に批判されるべきであろう。\
 \
 FIN
