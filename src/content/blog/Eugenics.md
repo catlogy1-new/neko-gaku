@@ -76,13 +76,14 @@ japaneseBody: |
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
 
 ## Prologue
 
 I wrote this when I was 16.
 
-Some adults online were saying things like "Deep down, everyone thinks you shouldn't have a baby with Down syndrome," and "Anyone who denies that is just spouting pretty platitudes." 
+Some adults online were saying things like "Deep down, everyone thinks you shouldn't have a baby with Down syndrome," and "Anyone who denies that is just spouting pretty platitudes."
 
 You know the type, the assholes who can't wait to announce "this is just common sense."
 
@@ -93,9 +94,9 @@ Every one of them went quiet.
 
 As we live our lives, some people wish they had never been born and some don't. That's true whether they're disabled or not, isn't it?
 
-Prenatal testing is optional, so at its core the decision should be left to the individual. But whichever side you take, you should speak with some consideration for the people who are actually living with disabilities right now. 
+Prenatal testing is optional, so at its core the decision should be left to the individual. But whichever side you take, you should speak with some consideration for the people who are actually living with disabilities right now.
 
-There are plenty of comments like "If there's a disability, you shouldn't have the baby" or "If you find out it's Down syndrome, you shouldn't give birth." 
+There are plenty of comments like "If there's a disability, you shouldn't have the baby" or "If you find out it's Down syndrome, you shouldn't give birth."
 
 I don't think anyone needs to get so worked up that they forget this is a public place.
 
@@ -105,23 +106,23 @@ You can at least imagine that much, right?
 
 Under current law, NIPT is optional, not mandatory. So how a person views life, and death, has to be left to their own judgment, and it's not a third party's place to butt in. The same goes for abortion.
 
-Just as a third party can't say "Sure, there's a disability, but you'll manage, so have the baby," a third party obviously can't say "There's a disability, so you shouldn't have the baby" either. 
+Just as a third party can't say "Sure, there's a disability, but you'll manage, so have the baby," a third party obviously can't say "There's a disability, so you shouldn't have the baby" either.
 
 If you keep mixing those two up while spouting nonsense about "pretty platitudes" and "emotional arguments," you're getting nowhere.
 
 You'll end up clinging to the absurd fantasy that a society made up only of non-disabled people would function better.
 
-And if you bring up the budget for disability policy as a negative social cost, you'll just invite the rebuttal that almost all crime is committed by "non-disabled people," and that the cost of dealing with it is enormous. 
+And if you bring up the budget for disability policy as a negative social cost, you'll just invite the rebuttal that almost all crime is committed by "non-disabled people," and that the cost of dealing with it is enormous.
 
 Then it's a stale mudslinging match, and nothing more.
 
 "Non-disabled people, non-disabled people, non-disabled people..." Honestly, I have to wonder: do you really call that being sound?
 
-Of course the burden on mothers and children, and the risks that threaten their lives, should be eliminated in the future. 
+Of course the burden on mothers and children, and the risks that threaten their lives, should be eliminated in the future.
 
 But you should speak knowing that, for now, this is optional and has to be left to the individual's judgment.
 
-No matter how far medical technology advances, children with disabilities will keep being born. 
+No matter how far medical technology advances, children with disabilities will keep being born.
 
 Disabled people will be born into this world, and they will live. A social system that preserves room for that choice is obviously necessary, and that room will never do any harm to your own life.
 
