@@ -20,10 +20,6 @@ japaneseDescription: Corruption in the Photography World
 japaneseBody: |-
   ◉Prologue
 
-  First, to avoid duplication: this article is a polished version of a piece I originally wrote on note, a Japanese blogging service.
-  Note article URL: https://note.com/nekogaku/n/n57f5344d0df4?sub_rt=share_pw
-  The note version is currently set to private, and I plan to delete it in the future.
-
   When photographer Nobuyoshi Araki was accused of sexual harassment and power harassment by a female model, the photography critic Kotaro Iizawa wrote an essay in Araki's defense. I will rebut it from a neutral standpoint.
   Naturally, rebuttal is not my goal. It's simply that there is nothing in it that can be defended.
   ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
@@ -201,12 +197,6 @@ blogmuraShowEnglish: true
 
 ## プロローグ
 
-まず、重複を避けるために、この記事は日本のブログサービスであるnoteに書いたものをブラッシュアップしたものだ。
-
-noteの記事URL：[https://note.com/nekogaku/n/n57f5344d0df4?sub\_rt=share\_pw](https://note.com/nekogaku/n/n57f5344d0df4?sub_rt=share_pw)
-
-noteのほうは現在非公開設定にしており、将来的に削除する。
-
 写真家・荒木経惟が女性モデルにセクハラ・パワハラで告発された際、写真評論家の飯沢耕太郎が荒木を擁護するために書いた論考だが、中立的観点から反論する。
 
 当然、反論が目的ではないが、擁護できる部分がないだけである。
@@ -381,6 +371,8 @@ KaoRiさんは作品の全面否定を要求していたわけではない。\
 魂を殺され続けていたのは被害者女性である。\
 それにもかかわらず、表題では荒木が危機にさらされる側として提示されている。\
 被害者の人生への影響よりも、写真家の名声への影響を中心的な危機として扱っていることに、根本的な不均衡がある。
+
+***
 
 ### 時代性について
 
