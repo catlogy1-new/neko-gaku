@@ -22,6 +22,7 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const tinaMediaPath = entry.filePath?.replace(/\\/g, '/').split('/').pop();
+const hasJapaneseSection = /^#{1,6}\s+Japanese\s*$/im.test(entry.body ?? '');
 
 const config = await getSiteConfig();
 const { site, theme } = config;
@@ -47,8 +48,17 @@ const htmlLang = getHtmlLang(config);
           <p class="media-review-kicker">
             {(entry.data.type?.toUpperCase() ?? 'MEDIA')} / REVIEW
           </p>
-          <h1>{entry.data.title}</h1>
-          <p class="media-review-creator">{entry.data.creator}</p>
+          <div class="media-review-title-row">
+            <h1>{entry.data.title}</h1>
+          </div>
+          <div class="media-review-creator-row">
+            <p class="media-review-creator">{entry.data.creator}</p>
+            {hasJapaneseSection && (
+              <a class="media-review-language-link" href="#japanese">
+                日本語
+              </a>
+            )}
+          </div>
         </header>
 
         <div class="media-review-body">
@@ -332,12 +342,66 @@ const htmlLang = getHtmlLang(config);
     opacity: 1 !important;
   }
 
-  .media-review h1 {
+  .media-review-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+
+  .media-review-title-row h1 {
+    min-width: 0;
+    margin: 0;
     font-size: clamp(2rem, 5vw, 3.8rem);
     line-height: 1.15;
   }
 
+  .media-review-language-link {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 7px 13px;
+    border: 1px solid rgba(183,255,0,.55);
+    border-radius: 5px;
+    background: rgba(183,255,0,.045);
+    color: #b7ff00 !important;
+    font-family: "Inter Variable", Arial, sans-serif;
+    font-size: .78rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s ease, border-color .2s ease;
+  }
+
+  .media-review-language-link:hover,
+  .media-review-language-link:focus-visible {
+    background: rgba(183,255,0,.12);
+    border-color: #b7ff00;
+  }
+
+  .media-review-language-link:focus-visible {
+    outline: 2px solid #b7ff00;
+    outline-offset: 3px;
+  }
+
+  .media-review-creator-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .media-review-creator-row .media-review-language-link {
+    margin-left: auto;
+    margin-right: min(113px, 8vw);
+  }
+
   .media-review-creator {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
     color: #b9b9b9 !important;
     font-family: "Inter Variable", Arial, sans-serif;
     opacity: 1 !important;
