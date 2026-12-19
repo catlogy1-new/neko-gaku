@@ -1004,7 +1004,7 @@ main {
         floatingMediaNav.setAttribute('aria-hidden', show ? 'false' : 'true');
 
         if (manualActiveId !== null || !sections.length) return;
-        const switchLine = Math.min(window.innerHeight * 0.38, 230);
+        const switchLine = window.innerHeight * 0.45;
         let active = sections[0].id;
         for (const section of sections) {
           if (section.getBoundingClientRect().top <= switchLine) {
@@ -1033,25 +1033,6 @@ main {
       document.addEventListener('astro:after-swap', restoreFloatingMediaNav);
       document.addEventListener('astro:page-load', restoreFloatingMediaNav);
       requestFloatingMediaSync();
-      if (sections.length) {
-        const observer = new IntersectionObserver(
-          (entries) => {
-            const visible = entries
-              .filter((entry) => entry.isIntersecting)
-              .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-
-            if (visible && manualActiveId === null) {
-              setActive((visible.target as HTMLElement).id);
-            }
-          },
-          {
-            rootMargin: '-22% 0px -64%',
-            threshold: [0, 0.1, 0.5],
-          }
-        );
-
-        sections.forEach((section) => observer.observe(section));
-      }
     </script>
 <script is:inline>
 /* NEXUS_MEDIA_FOOTER_FLOATING_V2 */
