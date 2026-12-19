@@ -4,7 +4,7 @@ title: 飯沢耕太郎の「アラーキーは殺されるべきか?」を読ん
 headerKicker: セクハラ/パワハラ
 tocVisibility: 'off'
 description: 写真ってなに？
-date: '2026-12-20'
+date: '2026-12-19'
 draft: false
 tags:
   - Sexual Harassment
@@ -205,7 +205,7 @@ blogmuraShowEnglish: true
 
 まず、重複を避けるために、この記事は日本のブログサービスであるnoteに書いたものをブラッシュアップしたものだ。
 
-noteの記事URL：https\://note.com/nekogaku/n/n57f5344d0df4?sub\_rt=share\_pw
+noteの記事URL：[https://note.com/nekogaku/n/n57f5344d0df4?sub\_rt=share\_pw](https://note.com/nekogaku/n/n57f5344d0df4?sub_rt=share_pw)
 
 noteのほうは現在非公開設定にしており、将来的に削除する。
 
