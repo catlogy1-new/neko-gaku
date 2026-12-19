@@ -47,6 +47,7 @@ japaneseBody: |-
   子供と遊んでいた公園、近所の路地、スーパーマーケット、2人でよく行った箕面の山、保育園の周り…今でも、それらの場所をGoogleストリートビューで数時間も巡回して子供の姿を探している自分がいる。
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
+blogmuraShowEnglish: true
 ---
 
 ## Violence on Google Street View
