@@ -59,8 +59,8 @@ japaneseBody: |
 blogmuraBanner: drug
 blogmuraBanner2: psychiatry
 blogmuraBanner3: mental
+blogmuraShowEnglish: true
 ---
-
 
 ## Right? This is just a bunch of nonsense.
 
