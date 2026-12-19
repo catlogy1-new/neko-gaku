@@ -1,9 +1,9 @@
 ---
 originalLanguage: ja
 title: 飯沢耕太郎の「アラーキーは殺されるべきか?」を読んで
-headerKicker: セクハラ/パワハラ
+headerKicker: Sexual Harassment / Workplace Bullying
 tocVisibility: 'off'
-description: 写真ってなに？
+description: What is photography?
 date: '2026-12-19'
 draft: false
 tags:
