@@ -185,12 +185,10 @@ japaneseBody: |-
 
   Defenders sometimes point out that "the models also wanted to be photographed" and that it was "complicity" (arguments such as those of the photography critic Kotaro Iizawa). Certainly some models at the time must have had career-advancement motives. But lumping everything together as "mutual consent" in a situation with an overwhelming power gap easily becomes logic that erases the voices of the weak.
 
-  Perhaps it was a "composition" of value in that it exposed the rot in the photography world so splendidly.
+  ＿Perhaps it was a "composition" of value in that it exposed the rot in the photography world so splendidly.
 
-  In closing
-
-  "Should Araki be killed?"
-  "An outdated old man like that will just fade away on his own."
+  I also agree with Iizawa that we shouldn’t go so far as to destroy an artist’s work, but when it comes to the question, “Should Araki be eliminated?” my answer is, “Even without eliminating him, he’ll effectively fade away on his own.”
+  He’s the kind of figure who barely manages to survive as a relic of the old-fashioned, niche photography world.
 
   FIN
 blogmuraBanner: street
@@ -287,7 +285,7 @@ noteのほうは現在非公開設定にしており、将来的に削除する�
 
 ***
 
-## 全てに反論する
+## 反論する
 
 **① 告発を正当と認めながら、具体的な被害の検証を避けている。**
 
@@ -439,10 +437,8 @@ KaoRiさんは作品の全面否定を要求していたわけではない。
 
 ＿以上、写真界の腐敗をこれほどまで見事に晒したという意味では価値のあった「作文」なのかもしれない。
 
-最後に＿
+また、表現者の作品まで殺すべきではないという部分では飯沢に同意するが、「アラーキーは殺されるべきか？」という問いに対しては、「殺さなくても、実質的に勝手に消えていくだろう」というのが答えだ。
 
-「アラーキーは殺されるべきか？」
-
-「あんな時代遅れの爺さん、勝手に消えていくよ」\
+古臭いニッチな写真界隈の古典として、ギリギリ存続する類のものだ。\
 \
 FIN
