@@ -71,5 +71,63 @@ export function rehypeBlogMark() {
     }
 
     visit(tree);
+
+    // NEKOGAKU_REMOVE_STRAY_CODE_PREFIX
+    // Remove TinaCMS stray quote/backticks immediately before
+    // inline code or a link containing inline code.
+    function cleanCodePrefixes(node) {
+      if (!node || typeof node !== "object") return;
+
+      if (
+        node.tagName === "pre" ||
+        node.tagName === "code"
+      ) return;
+
+      if (
+        node.tagName === "p" &&
+        Array.isArray(node.children)
+      ) {
+        const children = node.children;
+
+        for (let i = 0; i + 1 < children.length; i++) {
+          const before = children[i];
+          const next = children[i + 1];
+
+          const inlineCode =
+            next?.type === "element" &&
+            (
+              next.tagName === "code" ||
+              (
+                next.tagName === "a" &&
+                next.children?.some(
+                  child =>
+                    child.type === "element" &&
+                    child.tagName === "code"
+                )
+              )
+            );
+
+          if (
+            inlineCode &&
+            before?.type === "text" &&
+            /^\s*(?:``|“|”)\s*$/.test(before.value)
+          ) {
+            before.value = "";
+          }
+        }
+
+        node.children = children.filter(
+          child =>
+            child.type !== "text" ||
+            child.value !== ""
+        );
+      }
+
+      for (const child of node.children ?? []) {
+        cleanCodePrefixes(child);
+      }
+    }
+
+    cleanCodePrefixes(tree);
   };
 }
