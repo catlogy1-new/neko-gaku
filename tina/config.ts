@@ -1009,6 +1009,36 @@ export default defineConfig({
           include: "*",
         },
         ui: {
+          // Prevent conflicting formatting from blocking Blog saves.
+          beforeSubmit: async ({ values }) => {
+            const clean = (node: any, inLink = false): any => {
+              if (Array.isArray(node))
+                return node.map((n) => clean(n, inLink));
+              if (!node || typeof node !== "object")
+                return node;
+
+              const linked = inLink ||
+                node.type === "a" || node.type === "link";
+              const result = { ...node };
+
+              if (Array.isArray(result.children))
+                result.children = result.children.map(
+                  (n: any) => clean(n, linked)
+                );
+
+              if (result.code === true &&
+                  typeof result.text === "string" &&
+                  (linked || [
+                    "bold", "italic", "strikethrough",
+                    "underline", "highlight",
+                    "highlightColor", "textColor", "color"
+                  ].some((k) => Boolean(result[k])))) {
+                delete result.code;
+              }
+              return result;
+            };
+            return { ...values, body: clean(values.body) };
+          },
           allowedActions: {
             create: true,
             delete: true,
