@@ -1218,7 +1218,7 @@ export default defineConfig({
             label: "Article Body",
             isBody: true,
             parser: {
-              type: "markdown",
+              type: "mdx",
             },
             ui: {
               component: BlogBodyPasteField,
