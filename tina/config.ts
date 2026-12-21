@@ -46,10 +46,15 @@ export default defineConfig({
     }
 
 
-    // NEKOGAKU_BLOG_LIST_WIDTH_20261208
-    // Restrict layout correction to the Blog collection list.
+    // NEKOGAKU_BLOG_LIST_WIDTH_20261221
+    // Keep the Blog collection list compact across SPA navigation.
     if (typeof document !== "undefined") {
+      const win = window as Window & {
+        __nekogakuBlogListObserver?: MutationObserver;
+      };
+
       const styleId = "nekogaku-blog-list-width";
+
       if (!document.getElementById(styleId)) {
         const style = document.createElement("style");
         style.id = styleId;
@@ -61,51 +66,82 @@ export default defineConfig({
             table-layout: fixed !important;
           }
 
-          html.nekogaku-blog-list-width table :is(th, td):nth-child(1) {
-            width: 42% !important;
+          html.nekogaku-blog-list-width table tr > :is(th, td) {
+            box-sizing: border-box !important;
+            min-width: 0 !important;
           }
 
-          html.nekogaku-blog-list-width table :is(th, td):nth-child(2) {
-            width: 32% !important;
+          html.nekogaku-blog-list-width table tr > :first-child {
+            width: 47% !important;
           }
 
-          html.nekogaku-blog-list-width table :is(th, td):nth-child(3) {
+          html.nekogaku-blog-list-width table tr > :nth-child(2) {
+            width: 27% !important;
+          }
+
+          html.nekogaku-blog-list-width table tr > :nth-child(3) {
+            width: 8% !important;
+          }
+
+          html.nekogaku-blog-list-width table tr > :nth-child(4) {
+            width: 8% !important;
+          }
+
+          html.nekogaku-blog-list-width table tr > :nth-child(5) {
             width: 10% !important;
           }
 
-          html.nekogaku-blog-list-width table :is(th, td):nth-child(4) {
-            width: 11% !important;
-          }
-
-          html.nekogaku-blog-list-width table :is(th, td):nth-child(5) {
-            width: 5% !important;
-          }
-
           html.nekogaku-blog-list-width table td:nth-child(-n+2),
-          html.nekogaku-blog-list-width table td:nth-child(-n+2) :is(a, div, span, p) {
+          html.nekogaku-blog-list-width table td:nth-child(-n+2) * {
             min-width: 0 !important;
             max-width: 100% !important;
             white-space: normal !important;
             overflow-wrap: anywhere !important;
+            word-break: break-word !important;
             flex-shrink: 1 !important;
+            line-height: 1.4 !important;
           }
 
-          html.nekogaku-blog-list-width table :is(th, td):nth-child(n+3),
-          html.nekogaku-blog-list-width table td:nth-child(n+3) * {
-            white-space: nowrap !important;
-            overflow-wrap: normal !important;
-            word-break: normal !important;
+          html.nekogaku-blog-list-width table tr > :last-child:not(:first-child):not(:nth-child(2)) {
+            min-width: 72px !important;
+          }
+
+          html.nekogaku-blog-list-width [role="table"] {
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+          }
+
+          html.nekogaku-blog-list-width [role="row"] > [role="cell"]:nth-child(-n+2),
+          html.nekogaku-blog-list-width [role="row"] > [role="cell"]:nth-child(-n+2) * {
+            min-width: 0 !important;
+            max-width: 100% !important;
+            white-space: normal !important;
+            overflow-wrap: anywhere !important;
+            word-break: break-word !important;
           }
         `;
         document.head.appendChild(style);
+      }
 
+      if (!win.__nekogakuBlogListObserver) {
         const syncBlogListWidth = () => {
           document.documentElement.classList.toggle(
             "nekogaku-blog-list-width",
             window.location.hash.startsWith("#/collections/blog/")
           );
         };
+
         window.addEventListener("hashchange", syncBlogListWidth);
+        window.addEventListener("popstate", syncBlogListWidth);
+
+        const observer = new MutationObserver(syncBlogListWidth);
+        observer.observe(document.body ?? document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+
+        win.__nekogakuBlogListObserver = observer;
         syncBlogListWidth();
       }
     }
