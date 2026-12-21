@@ -4580,3 +4580,44 @@ body.blog-detail-page .article-content h4::before {
   content: none !important;
   display: none !important;
 }
+
+
+/* NEKOGAKU_BLOG_CODE_BRIGHT_20261221
+   Blog code blocks only.
+*/
+
+body.blog-detail-page .article-content .expressive-code {
+  outline: 1px solid rgba(183, 255, 0, 0.78) !important;
+  outline-offset: -1px !important;
+  border-radius: 5px !important;
+}
+
+body.blog-detail-page .article-content
+.expressive-code .frame,
+body.blog-detail-page .article-content
+.expressive-code pre {
+  background-color: #171c18 !important;
+  border-color: rgba(183, 255, 0, 0.72) !important;
+}
+
+body.blog-detail-page .article-content
+.expressive-code pre,
+body.blog-detail-page .article-content
+.expressive-code pre code,
+body.blog-detail-page .article-content
+.expressive-code pre .ec-line .code,
+body.blog-detail-page .article-content
+.expressive-code pre .ec-line .code span {
+  color: #edf3e9 !important;
+  opacity: 1 !important;
+}
+
+body.blog-detail-page .article-content
+.expressive-code pre .ec-line .gutter,
+body.blog-detail-page .article-content
+.expressive-code pre .ec-line .gutter *,
+body.blog-detail-page .article-content
+.expressive-code pre .ln {
+  color: #b7c8ae !important;
+  opacity: 1 !important;
+}
