@@ -4664,3 +4664,40 @@ body.blog-detail-page .article-content
 .expressive-code .copy button:is(:hover, :focus-visible)::after {
   background-color: #b7ff00 !important;
 }
+
+
+/* NEKOGAKU_COPY_ICON_BORDERLESS_PURPLE
+   Blog copy icon only.
+*/
+
+/* Remove the outer square and button background */
+body.blog-detail-page .article-content
+.expressive-code .copy button,
+body.blog-detail-page .article-content
+.expressive-code .copy button:is(:hover, :focus-visible, :active) {
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Remove the decorative square */
+body.blog-detail-page .article-content
+.expressive-code .copy button::before,
+body.blog-detail-page .article-content
+.expressive-code .copy button:is(:hover, :focus-visible, :active)::before {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  opacity: 0 !important;
+}
+
+/* Keep the existing double-square icon, in code purple */
+body.blog-detail-page .article-content
+.expressive-code .copy button::after,
+body.blog-detail-page .article-content
+.expressive-code .copy button:is(:hover, :focus-visible, :active)::after {
+  background-color: #c9afff !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
