@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 originalLanguage: ja
 title: 飯沢耕太郎の「アラーキーは殺されるべきか?」を読んで
 headerKicker: Sexual Harassment / Workplace Bullying
@@ -18,8 +19,10 @@ heroImage: /images/IMG_1692.JPG
 japaneseTitle: Reading Kotaro Iizawa's "Should Araki Be Killed?"
 japaneseDescription: Corruption in the Photography World
 japaneseBody: |-
-  I originally wrote this on note, a Japanese blogging service, and this is the English version of that article, which I’ve revised and polished.
-  Since I’ve deleted the note post, I plan to keep this article here.
+  I originally wrote this on note, a Japanese blogging service.
+  URL: https://note.com/nekogaku/n/n57f5344d0df4?app_launch=false
+  This is a revised English version of that post.
+  Note that I have already deleted the post from note, so I plan to migrate it to this site.
   __________________
   ◉Prologue
 
@@ -193,7 +196,6 @@ japaneseBody: |-
 blogmuraBanner: street
 blogmuraBanner2: photo
 blogmuraBanner3: mental
-blogmuraShowEnglish: true
 ---
 
 **If you are from an English-speaking country, please click the “English” button.**
