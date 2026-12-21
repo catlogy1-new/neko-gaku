@@ -44,10 +44,10 @@ comments: false
 * いにんいににい
 * せせえっせせせせ
 
-1. 人間
-2. 人間
-3. 人間
-4. 人間
+1.
+2.
+3.
+4.
 
 ```
 https://nekogaku.com/blog/araki-nobuyoshi-photographer/
