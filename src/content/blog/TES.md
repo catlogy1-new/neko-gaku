@@ -44,10 +44,10 @@ comments: false
 * いにんいににい
 * せせえっせせせせ
 
-1.
-2.
-3.
-4.
+1. <span style="background-color: #fff2a8; color: #151515;">人間</span>
+2. <span style="background-color: #bff4cc; color: #151515;">人間</span>
+3. <span style="background-color: #bcdfff; color: #151515;">人間</span>
+4. <span style="background-color: #ee7b86; color: #151515;">人間</span>
 
 ```
 https://nekogaku.com/blog/araki-nobuyoshi-photographer/
