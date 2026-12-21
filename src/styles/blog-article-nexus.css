@@ -916,7 +916,7 @@
   display: block !important;
 
   width: 100% !important;
-  height: 0 !important;
+  height: 1px !important;
 
   margin-top: 1cm !important;
   margin-right: 0 !important;
@@ -926,9 +926,15 @@
   padding: 0 !important;
 
   border: 0 !important;
-  border-top: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-top: 0 !important;
 
-  background: none !important;
+  background: linear-gradient(
+    90deg,
+    rgba(132, 157, 124, 0.86) 0%,
+    rgba(133, 140, 133, 0.72) 34%,
+    rgba(139, 137, 133, 0.72) 66%,
+    rgba(160, 118, 107, 0.86) 100%
+  ) !important;
 }
 /* NEXUS DIVIDER EXACT 1CM START */
 
