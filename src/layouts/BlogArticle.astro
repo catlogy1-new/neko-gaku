@@ -306,8 +306,8 @@ const hasSidebar = false;
 class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
           >
             <slot />
-            {/* NEXUS_BLOGMURA_ENGLISH_20261210 */}
-            {isBlogPost && props.post?.data.blogmuraShowEnglish === true && (
+            {/* Shared Blogmura banners for both languages */}
+            {isBlogPost && (
               <BlogmuraBanner
                 category={props.post?.data.blogmuraBanner}
                 category2={props.post?.data.blogmuraBanner2}

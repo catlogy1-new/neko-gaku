@@ -1152,13 +1152,6 @@ export default defineConfig({
               { label: "精神科・心療内科", value: "psychiatry" },
             ],
           },
-          // NEXUS_BLOGMURA_ENGLISH_20261210
-          {
-            type: "boolean",
-            name: "blogmuraShowEnglish",
-            label: "英語版にもブログ村バナーを表示",
-            description: "ONの場合、選択したバナー1〜3を英語版の記事末尾にも表示します。",
-          },
           {
             type: "object",
             name: "sidebar",
