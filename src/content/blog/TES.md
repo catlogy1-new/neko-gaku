@@ -4,7 +4,7 @@ title: TEST２
 headerKicker: えええ
 description: なんでもない
 date: '2026-12-21'
-draft: true
+draft: false
 comments: false
 ---
 
