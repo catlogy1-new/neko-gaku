@@ -2534,6 +2534,74 @@ body.blog-detail-page main.blog-layout .article-column article.article-card sect
   }
 }
 
+
+/* NEKOGAKU_BLOG_HEADING_LIME_20261221 */
+
+/* H1: Lime outlined panel */
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h1 {
+  box-sizing: border-box !important;
+  padding: 18px 20px !important;
+  border: 1px solid rgba(183,255,0,.44) !important;
+  border-left: 4px solid #b7ff00 !important;
+  border-radius: 7px !important;
+  background:
+    linear-gradient(
+      100deg,
+      rgba(183,255,0,.065),
+      rgba(183,255,0,.012) 55%,
+      transparent
+    ),
+    #070807 !important;
+}
+
+/* H2: Preserve panel and emphasize lime line */
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h2 {
+  border-left: 3px solid #b7ff00 !important;
+}
+
+/* H3: Preserve existing vertical marker */
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h3::before {
+  width: 3px !important;
+  background: #b7ff00 !important;
+}
+
+/* H4-H6: Consistent lime vertical lines */
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h4,
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h5,
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h6 {
+  box-sizing: border-box !important;
+  padding-left: 14px !important;
+  border-left: 3px solid #b7ff00 !important;
+}
+
+/* H4 and H5: Matching bold weight */
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h4,
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h5 {
+  font-weight: 700 !important;
+}
+
+body.blog-detail-page main.blog-layout
+.article-column article.article-card
+section.article-content h4 * {
+  font-weight: inherit !important;
+}
+
 </style>
 <!-- NEXUS HEADING SIZE AUTHORITY END -->
 
