@@ -44,10 +44,13 @@ comments: false
 * いにんいににい
 * せせえっせせせせ
 
-1.
-2.
-3.
-4.
+1. <mark style={{ backgroundColor: "#FEF08A" }}>人間</mark>
+2. <mark style={{ backgroundColor: "#BBF7D0" }}>人間</mark>
+3. <mark style={{ backgroundColor: "#BFDBFE" }}>人間</mark>
+4. <mark style={{ backgroundColor: "#CC4141" }}>人間</mark>
+5.
+6.
+7.
 
 ```
 https://nekogaku.com/blog/araki-nobuyoshi-photographer/
@@ -55,7 +58,7 @@ https://nekogaku.com/blog/araki-nobuyoshi-photographer/
 
 ***
 
-``[`https://nekogaku.com/`](https://nekogaku.com/)
+\`\`[`https://nekogaku.com/`](https://nekogaku.com/)
 
 | **現実** | **腐食** | **エビデンスレベル** |
 | ------ | ------ | ------------ |
