@@ -55,7 +55,7 @@ https://nekogaku.com/blog/araki-nobuyoshi-photographer/
 
 ***
 
-**\`\`[`https://nekogaku.com/blog/araki-nobuyoshi-photographer/`](https://nekogaku.com/blog/araki-nobuyoshi-photographer/)**
+``[`https://nekogaku.com/`](https://nekogaku.com/)``
 
 | **現実** | **腐食** | **エビデンスレベル** |
 | ------ | ------ | ------------ |
