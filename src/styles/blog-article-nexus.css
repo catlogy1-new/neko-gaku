@@ -4803,3 +4803,120 @@ body.blog-detail-page .article-content
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+
+
+/* NEKOGAKU_NOTE_CODE_TONE_20261222
+   Code block = archive hover-like frame
+   Inline code = smaller note-like chip
+*/
+.blog-detail-page .article-content pre {
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 1.35rem 1.5rem !important;
+  background:
+    linear-gradient(180deg, rgba(22, 34, 47, 0.96), rgba(6, 12, 20, 0.98)) padding-box,
+    linear-gradient(
+      90deg,
+      rgba(182, 255, 0, 0.62) 0%,
+      rgba(125, 180, 255, 0.22) 50%,
+      rgba(255, 122, 76, 0.52) 100%
+    ) border-box !important;
+  border: 1px solid transparent !important;
+  border-radius: 14px !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 0 0 1px rgba(182, 255, 0, 0.05) !important;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease !important;
+}
+
+.blog-detail-page .article-content pre:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 0 0 1px rgba(182, 255, 0, 0.14),
+    0 0 18px rgba(182, 255, 0, 0.08) !important;
+}
+
+.blog-detail-page .article-content pre code,
+.blog-detail-page .article-content pre code span,
+.blog-detail-page .article-content pre code a {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  color: #a99ae6 !important;
+  -webkit-text-fill-color: #a99ae6 !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+  font-weight: 500 !important;
+}
+
+.blog-detail-page .article-content pre code {
+  display: block !important;
+  font-size: 0.98rem !important;
+  line-height: 1.8 !important;
+}
+
+.blog-detail-page .article-content pre a:hover,
+.blog-detail-page .article-content pre code a:hover,
+.blog-detail-page .article-content pre code span:hover {
+  color: #c3b5ff !important;
+  -webkit-text-fill-color: #c3b5ff !important;
+}
+
+/* inline code only */
+.blog-detail-page .article-content :is(p, li, td, th, blockquote) code {
+  display: inline !important;
+  vertical-align: baseline !important;
+  background:
+    linear-gradient(180deg, rgba(40, 49, 72, 0.96), rgba(24, 27, 39, 0.98)) padding-box,
+    linear-gradient(
+      90deg,
+      rgba(122, 166, 255, 0.52) 0%,
+      rgba(174, 236, 128, 0.20) 100%
+    ) border-box !important;
+  border: 1px solid transparent !important;
+  border-radius: 7px !important;
+  padding: 0.16em 0.42em !important;
+  color: #a99ae6 !important;
+  -webkit-text-fill-color: #a99ae6 !important;
+  text-shadow: none !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03) !important;
+}
+
+/* keep inline code clearly different from fenced blocks */
+.blog-detail-page .article-content :is(p, li, td, th, blockquote) pre code,
+.blog-detail-page .article-content pre :is(p, li, td, th, blockquote) code {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+/* copy button: always visible, icon-only, same purple family */
+.blog-detail-page .article-content pre button,
+.blog-detail-page .article-content pre .copy-button,
+.blog-detail-page .article-content pre .expressive-code-copy-button,
+.blog-detail-page .article-content pre [data-copy-button] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #a99ae6 !important;
+  -webkit-text-fill-color: #a99ae6 !important;
+}
+
+.blog-detail-page .article-content pre button:hover,
+.blog-detail-page .article-content pre .copy-button:hover,
+.blog-detail-page .article-content pre .expressive-code-copy-button:hover,
+.blog-detail-page .article-content pre [data-copy-button]:hover {
+  color: #c3b5ff !important;
+  -webkit-text-fill-color: #c3b5ff !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
