@@ -4580,44 +4580,6 @@ body.blog-detail-page .article-content h4::before {
 }
 
 
-/* NEKOGAKU_BLOG_FLUORESCENT_MARKERS_20261222 */
-body.blog-detail-page .article-content mark {
-  border-radius: 2px !important;
-  padding: 0.04em 0.13em !important;
-  color: #101410 !important;
-  -webkit-text-fill-color: #101410 !important;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-/* Fluorescent yellow */
-body.blog-detail-page .article-content mark[style*="#FEF08A" i],
-body.blog-detail-page .article-content mark[style*="#fff2a8" i] {
-  background-color: #FFE45C !important;
-  box-shadow: 0 0 7px rgba(255,228,92,.18);
-}
-
-/* Fluorescent green */
-body.blog-detail-page .article-content mark[style*="#BBF7D0" i],
-body.blog-detail-page .article-content mark[style*="#bff4cc" i] {
-  background-color: #64FFA8 !important;
-  box-shadow: 0 0 7px rgba(100,255,168,.18);
-}
-
-/* Fluorescent blue */
-body.blog-detail-page .article-content mark[style*="#BFDBFE" i],
-body.blog-detail-page .article-content mark[style*="#bcdfff" i] {
-  background-color: #63CDFF !important;
-  box-shadow: 0 0 7px rgba(99,205,255,.18);
-}
-
-/* Fluorescent red */
-body.blog-detail-page .article-content mark[style*="#CC4141" i],
-body.blog-detail-page .article-content mark[style*="#ee7b86" i] {
-  background-color: #FF6482 !important;
-  box-shadow: 0 0 7px rgba(255,100,130,.18);
-}
-
 /* NEKOGAKU_CODE_ORANGE_FRAME_FINAL
    Blog only. Orange frame matching archive hover.
 */
@@ -4997,4 +4959,17 @@ body.blog-detail-page .article-content p:has(> code:only-child) > code {
   background-clip: text !important;
   color: transparent !important;
   -webkit-text-fill-color: transparent !important;
+}
+
+
+/* NEKOGAKU_SAGE_CODE_STANDARD_MARKERS_20261222 */
+body.blog-detail-page .article-content
+.expressive-code .frame pre .ec-line .code,
+body.blog-detail-page .article-content
+.expressive-code .frame pre .ec-line .code *,
+body.blog-detail-page .article-content
+.expressive-code .frame pre .ec-line .code :is([class], [style]) {
+  color: #B8CAC0 !important;
+  -webkit-text-fill-color: #B8CAC0 !important;
+  opacity: 1 !important;
 }
