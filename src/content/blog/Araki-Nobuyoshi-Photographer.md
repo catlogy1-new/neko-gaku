@@ -23,6 +23,7 @@ japaneseBody: |-
   URL: https://note.com/nekogaku/n/n57f5344d0df4?app_launch=false
   This is a revised English version of that post.
   Note that I have already deleted the post from note, so I plan to migrate it to this site.
+  This is the primary page.
   __________________
   ◉Prologue
 
