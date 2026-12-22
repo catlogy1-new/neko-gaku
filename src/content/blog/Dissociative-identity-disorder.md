@@ -3,9 +3,8 @@ originalLanguage: en
 title: Dissociative identity disorder(解離性同一性障害)
 headerKicker: Loss of Identity
 tocVisibility: 'off'
-description: |-
+description: |
   Mental Illness and Crime
-  日本語で読みたい方は、「日本語」ボタンを押してください。
 date: '2026-12-22'
 draft: false
 series:
@@ -65,11 +64,21 @@ japaneseBody: |-
   だから、アイデンティティが不安定になり、どの人格が自分なのかわからなくなったら、真っ先に「暴力的な人格」に縋るんだろう。
   前科17犯。
 
+  今でも、記憶が全く飛んでる時間がある。
+
+  なんでこの場所にいるんだろう。
+  なんでこんなことをしてるのだろう。
+  なんで洋服がこんなに汚れているんだろう。
+
+  別の人格が勝手やってることなので記憶にない。
+
   これが、解離性同一性障害だ。
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
 ---
+
+日本語で読みたい方は、「日本語」ボタンを押してください。
 
 Let me list, once again, the mental disorders I live with:
 
@@ -122,5 +131,13 @@ I switched between several personalities, but the one that worked fastest and mo
 My experiences of success have made me believe that.\
 So when my identity becomes unstable and I no longer know which personality is me, I suppose the first thing I cling to is the "violent personality."\
 I have 17 criminal convictions.
+
+Even now, there are times when my memory goes completely blank.
+
+Why am I here?\
+Why am I doing this?\
+Why are my clothes so dirty?
+
+It’s because another personality is acting on its own, so I have no memory of it.
 
 This is dissociative identity disorder.
