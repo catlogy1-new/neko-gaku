@@ -813,14 +813,14 @@ const vibes = await Promise.all(
 
   .pulse-page-label {
     color: #9bb300;
-    font-size: .65rem;
+    font-size: .77rem;
     letter-spacing: .2em;
     text-align: center;
   }
 
   .pulse-page-rule {
     position: relative;
-    width: min(100%, 320px);
+    width: min(100%, 400px);
     height: 20px;
     display: flex;
     align-items: center;
@@ -856,7 +856,7 @@ const vibes = await Promise.all(
   }
 
   .pulse-page-links {
-    width: min(100%, 320px);
+    width: min(100%, 400px);
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
@@ -895,6 +895,52 @@ const vibes = await Promise.all(
   .pulse-page-links span:not(.pulse-page-count) {
     color: #555;
     font-size: .85rem;
+  }
+
+
+  /* NEKOGAKU_PULSE_NAV_STATIC_20261222 */
+  .pulse-page-links > .pulse-page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(.5rem, 1.5vw, 1rem);
+    min-width: 0;
+    max-width: min(44vw, 220px);
+    overflow-x: auto;
+    scrollbar-width: thin;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pulse-page-links .pulse-page-numbers > a,
+  .pulse-page-links .pulse-page-numbers > .pulse-page-current {
+    display: inline-block;
+    flex: 0 0 auto;
+    min-width: 1.7em;
+    padding: .25rem .1rem .32rem;
+    border-bottom: 2px solid transparent;
+    font-size: .82rem;
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .pulse-page-links .pulse-page-numbers > a {
+    color: #d3d0d8;
+  }
+
+  .pulse-page-links .pulse-page-numbers > a:hover,
+  .pulse-page-links .pulse-page-numbers > a:focus-visible {
+    color: #b7ff00;
+    border-bottom-color: #b7ff00;
+  }
+
+  .pulse-page-links .pulse-page-numbers > .pulse-page-current {
+    color: #b7ff00;
+    border-bottom-color: #b7ff00;
+    font-weight: 700;
   }
 
   @media (max-width: 720px) {
@@ -1019,7 +1065,28 @@ const vibes = await Promise.all(
               {pulsePageNumber > 1 ? (
                 <a href={pulsePageUrl(pulsePageNumber - 1)} rel="prev">← PREV</a>
               ) : <span aria-hidden="true">← PREV</span>}
-              <span class="pulse-page-count">{String(pulsePageNumber).padStart(2, '0')} / {String(pulseTotalPages).padStart(2, '0')}</span>
+              <span class="pulse-page-numbers" role="group" aria-label="PULSE ページ選択">
+                {Array.from(
+                  { length: pulseTotalPages },
+                  (_, index) => index + 1
+                ).map((number) => (
+                  number === pulsePageNumber ? (
+                    <span
+                      class="pulse-page-current"
+                      aria-current="page"
+                    >
+                      {String(number).padStart(2, '0')}
+                    </span>
+                  ) : (
+                    <a
+                      href={pulsePageUrl(number)}
+                      aria-label={`PULSE ${number}ページ目へ`}
+                    >
+                      {String(number).padStart(2, '0')}
+                    </a>
+                  )
+                ))}
+              </span>
               {pulsePageNumber < pulseTotalPages ? (
                 <a href={pulsePageUrl(pulsePageNumber + 1)} rel="next">NEXT →</a>
               ) : <span aria-hidden="true">NEXT →</span>}
@@ -1236,216 +1303,4 @@ const vibes = await Promise.all(
   [data-tina-island^="/tina-island/pulse-body?"] {
     display: contents;
   }
-</style>
-
-<!-- NEKOGAKU_PULSE_NUMBERED_NAV_20261222 -->
-<script is:inline>
-(() => {
-  const enhance = () => {
-    if (!/^\/vibe(?:\/|$)/.test(location.pathname)) return;
-    if (document.querySelector('.neko-pulse-page-numbers')) return;
-
-    const pattern = /^\s*(\d{1,3})\s*\/\s*(\d{1,3})\s*$/;
-
-    const nodes = [
-      ...document.querySelectorAll(
-        'body span, body div, body p, body small'
-      )
-    ];
-
-    const entries = nodes.filter(el => {
-      if (!pattern.test(el.textContent || '')) return false;
-      return ![...el.children].some(child =>
-        pattern.test(child.textContent || '')
-      );
-    });
-
-    for (const counter of entries) {
-      let nav = counter.parentElement;
-      let depth = 0;
-
-      while (
-        nav &&
-        nav !== document.body &&
-        depth++ < 7
-      ) {
-        const text = (nav.textContent || '').toUpperCase();
-        if (
-          /\bPREV\b/.test(text) &&
-          /\bNEXT\b/.test(text)
-        ) break;
-
-        nav = nav.parentElement;
-      }
-
-      if (!nav || nav === document.body || depth > 7) {
-        continue;
-      }
-
-      const match = (counter.textContent || '').match(pattern);
-      if (!match) continue;
-
-      const current = Number(match[1]);
-      const total = Number(match[2]);
-
-      if (
-        current < 1 ||
-        current > total ||
-        total > 80
-      ) continue;
-
-      const pages = document.createElement('span');
-      pages.className = 'neko-pulse-page-numbers';
-      pages.setAttribute('role', 'group');
-      pages.setAttribute(
-        'aria-label', 'PULSE のページを選択'
-      );
-
-      for (let n = 1; n <= total; n++) {
-        const item = document.createElement(
-          n === current ? 'span' : 'a'
-        );
-
-        item.textContent = String(n).padStart(2, '0');
-
-        if (n === current) {
-          item.className = 'neko-pulse-current';
-          item.setAttribute('aria-current', 'page');
-        } else {
-          item.href = n === 1
-            ? '/vibe/'
-            : `/vibe/page/${n}/`;
-
-          item.setAttribute(
-            'aria-label', `PULSE ${n} ページへ`
-          );
-        }
-
-        pages.appendChild(item);
-      }
-
-      counter.replaceWith(pages);
-
-      // Find the existing navigation heading.
-      let group = nav;
-      for (let i = 0; i < 3; i++) {
-        if (
-          /PULSE\s*\/\s*NAVIGATION/i.test(
-            group.textContent || ''
-          )
-        ) break;
-
-        if (
-          !group.parentElement ||
-          group.parentElement === document.body
-        ) break;
-
-        group = group.parentElement;
-      }
-
-      const heading = [
-        ...group.querySelectorAll('div, span, p, small')
-      ].find(el => {
-        const text = (el.textContent || '')
-          .replace(/\s+/g, ' ').trim();
-
-        return /^PULSE\s*\/\s*NAVIGATION$/i.test(text) &&
-          ![...el.children].some(child =>
-            /^PULSE\s*\/\s*NAVIGATION$/i.test(
-              (child.textContent || '').trim()
-            )
-          );
-      });
-
-      if (heading) {
-        heading.style.fontSize = '0.96rem';
-      }
-
-      // Slightly extend the existing decorative rule,
-      // only when it can be identified safely.
-      const navTop = nav.getBoundingClientRect().top;
-
-      const rule = [
-        ...group.querySelectorAll('hr, div, span')
-      ].find(el => {
-        const cls = typeof el.className === 'string'
-          ? el.className : '';
-
-        if (!/(line|rule|divider|track|rail)/i.test(cls)) {
-          return false;
-        }
-
-        const rect = el.getBoundingClientRect();
-
-        return (
-          rect.width >= 230 &&
-          rect.width <= 460 &&
-          rect.height <= 12 &&
-          rect.top < navTop
-        );
-      });
-
-      if (rule) {
-        rule.style.width =
-          'min(470px, calc(100vw - 48px))';
-        rule.style.maxWidth = 'none';
-        rule.style.marginInline = 'auto';
-      }
-
-      break;
-    }
-  };
-
-  if (document.readyState === 'loading') {
-    document.addEventListener(
-      'DOMContentLoaded', enhance, { once: true }
-    );
-  } else {
-    enhance();
-  }
-})();
-</script>
-
-<style is:global>
-.neko-pulse-page-numbers {
-  display: inline-flex !important;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(9px, 1.6vw, 17px);
-  white-space: nowrap;
-  font: inherit;
-  letter-spacing: .12em;
-  font-variant-numeric: tabular-nums;
-}
-
-.neko-pulse-page-numbers > a,
-.neko-pulse-page-numbers > span {
-  display: inline-block;
-  padding: 4px 2px;
-  text-decoration: none !important;
-  border-bottom: 2px solid transparent;
-}
-
-.neko-pulse-page-numbers > a {
-  color: #d3d0d8 !important;
-}
-
-.neko-pulse-page-numbers > a:hover,
-.neko-pulse-page-numbers > a:focus-visible {
-  color: #c8ff38 !important;
-}
-
-.neko-pulse-page-numbers > .neko-pulse-current {
-  color: #c8ff38 !important;
-  border-bottom-color: #c8ff38;
-  font-weight: 700;
-}
-
-@media (max-width: 600px) {
-  .neko-pulse-page-numbers {
-    gap: 7px;
-    max-width: 42vw;
-    overflow-x: auto;
-  }
-}
 </style>
