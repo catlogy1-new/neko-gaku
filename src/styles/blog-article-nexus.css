@@ -1,5 +1,3 @@
-
-
 /* =========================================================
    2. ARTICLE BODY
    ========================================================= */
@@ -4738,4 +4736,49 @@ body.blog-detail-page .article-content mark[style*="#CC4141" i],
 body.blog-detail-page .article-content mark[style*="#ee7b86" i] {
   background-color: #472F2C !important;
   color: #F0CBC3 !important;
+}
+
+
+/* NEKOGAKU_COPY_ALWAYS_VISIBLE_20261222 */
+
+/* Slightly darker purple code text */
+body.blog-detail-page .article-content
+.expressive-code pre .ec-line .code,
+body.blog-detail-page .article-content
+.expressive-code pre .ec-line .code span {
+  color: #b59bdc !important;
+  -webkit-text-fill-color: #b59bdc !important;
+  opacity: 1 !important;
+}
+
+/* Always show the copy control */
+body.blog-detail-page .article-content
+.expressive-code .frame .copy,
+body.blog-detail-page .article-content
+.expressive-code .frame .copy button {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+/* Purple icon with no outer frame */
+body.blog-detail-page .article-content
+.expressive-code .frame .copy button {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body.blog-detail-page .article-content
+.expressive-code .frame .copy button::after {
+  background-color: #b59bdc !important;
+  opacity: 1 !important;
+  transition: background-color 160ms ease !important;
+}
+
+/* Brighter purple on hover or focus */
+body.blog-detail-page .article-content
+.expressive-code .frame .copy button:is(:hover, :focus-visible)::after {
+  background-color: #e1cfff !important;
+  opacity: 1 !important;
 }
