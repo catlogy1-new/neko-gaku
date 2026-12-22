@@ -1019,6 +1019,16 @@ export default defineConfig({
 
               const linked = inLink ||
                 node.type === "a" || node.type === "link";
+              // Code wins over a conflicting link.
+              // Keep the code text; remove only the link wrapper.
+              if ((node.type === "a" || node.type === "link") &&
+                  Array.isArray(node.children) &&
+                  node.children.length === 1 &&
+                  node.children[0]?.code === true &&
+                  typeof node.children[0]?.text === "string") {
+                return clean(node.children[0], false);
+              }
+
               const result = { ...node };
 
               if (Array.isArray(result.children))
