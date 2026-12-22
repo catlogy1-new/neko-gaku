@@ -3,7 +3,9 @@ originalLanguage: en
 title: Dissociative identity disorder(解離性同一性障害)
 headerKicker: Loss of Identity
 tocVisibility: 'off'
-description: Mental Illness and Crime
+description: |-
+  Mental Illness and Crime
+  日本語で読みたい方は、「日本語」ボタンを押してください。
 date: '2026-12-22'
 draft: false
 series:
