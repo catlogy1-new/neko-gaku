@@ -4827,7 +4827,6 @@ body.blog-detail-page .article-content .expressive-code .ec-line .gutter {
   transform: none !important;
   color: #7eb2ff !important;
   opacity: 0.95 !important;
-  border-right: 1px solid rgba(126, 178, 255, 0.18) !important;
 }
 
 body.blog-detail-page .article-content .expressive-code .ec-line .code {
@@ -4972,4 +4971,95 @@ body.blog-detail-page .article-content
   color: #B8CAC0 !important;
   -webkit-text-fill-color: #B8CAC0 !important;
   opacity: 1 !important;
+}
+
+/* NEKOGAKU_ARCHIVE_TABLE_STYLE_20261222
+   NEXUS Archive Style / Blog tables only
+*/
+
+/* Outer frame for scrollable Markdown tables */
+body.blog-detail-page .article-content .markdown-table-scroll {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 1.8rem 0 !important;
+  border: 1px solid rgba(255, 112, 55, .75) !important;
+  border-left: 3px solid #b8ff3b !important;
+  border-radius: 7px !important;
+  background: #0b0f0d !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+/* Tables without a scroll wrapper also get a frame */
+body.blog-detail-page .article-content table {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid rgba(255, 112, 55, .75) !important;
+  border-left: 3px solid #b8ff3b !important;
+  border-radius: 7px !important;
+  background: #0b0f0d !important;
+  overflow: hidden !important;
+}
+
+/* No double frame when inside the wrapper */
+body.blog-detail-page .article-content
+.markdown-table-scroll > table {
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Remove vertical grid lines */
+body.blog-detail-page .article-content
+table th,
+body.blog-detail-page .article-content
+table td {
+  border: 0 !important;
+  border-bottom: 1px solid #303a32 !important;
+  padding: .85em 1em !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* Dark-green header */
+body.blog-detail-page .article-content table thead th {
+  background: #1b201b !important;
+  color: #d8e1d2 !important;
+  font-weight: 650 !important;
+}
+
+/* Alternating restrained rows */
+body.blog-detail-page .article-content table tbody td {
+  background: #0d110e !important;
+  color: #dedfdb !important;
+}
+
+body.blog-detail-page .article-content
+table tbody tr:nth-child(even) td {
+  background: #151915 !important;
+}
+
+/* Archive-like hover */
+body.blog-detail-page .article-content
+table tbody tr:hover td {
+  background: #1b241b !important;
+}
+
+/* No line underneath the last row */
+body.blog-detail-page .article-content
+table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+@media (max-width: 700px) {
+  body.blog-detail-page .article-content
+  table th,
+  body.blog-detail-page .article-content
+  table td {
+    padding: .65em .75em !important;
+  }
 }
