@@ -34,6 +34,15 @@ const vibeEntries = (await getCollection('vibe'))
 const pulsePageSize = tagFilter ? Math.max(6, vibeEntries.length) : 6;
 const pulsePageNumber = Math.max(1, Math.floor(Number(Astro.props.pageNumber ?? 1)) || 1);
 const pulseTotalPages = Math.max(1, Math.ceil(vibeEntries.length / pulsePageSize));
+const pulseVisibleCount = Math.min(5, pulseTotalPages);
+const pulseFirstVisible = Math.min(
+  Math.max(1, pulsePageNumber - 2),
+  pulseTotalPages - pulseVisibleCount + 1,
+);
+const pulseVisiblePages = Array.from(
+  { length: pulseVisibleCount },
+  (_, index) => pulseFirstVisible + index,
+);
 const pulsePageEntries = vibeEntries.slice(
   (pulsePageNumber - 1) * pulsePageSize,
   pulsePageNumber * pulsePageSize,
@@ -1066,10 +1075,7 @@ const vibes = await Promise.all(
                 <a href={pulsePageUrl(pulsePageNumber - 1)} rel="prev">← PREV</a>
               ) : <span aria-hidden="true">← PREV</span>}
               <span class="pulse-page-numbers" role="group" aria-label="PULSE ページ選択">
-                {Array.from(
-                  { length: pulseTotalPages },
-                  (_, index) => index + 1
-                ).map((number) => (
+                {pulseVisiblePages.map((number) => (
                   number === pulsePageNumber ? (
                     <span
                       class="pulse-page-current"
