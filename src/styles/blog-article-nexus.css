@@ -4579,42 +4579,43 @@ body.blog-detail-page .article-content h4::before {
   display: none !important;
 }
 
-/* NEKOGAKU_BLOG_MUTED_MARKERS_20261221 */
 
+/* NEKOGAKU_BLOG_FLUORESCENT_MARKERS_20261222 */
 body.blog-detail-page .article-content mark {
-  border-radius: 2px;
-  padding: 0.05em 0.14em;
+  border-radius: 2px !important;
+  padding: 0.04em 0.13em !important;
+  color: #101410 !important;
+  -webkit-text-fill-color: #101410 !important;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
-  -webkit-text-fill-color: currentColor !important;
 }
 
-/* Yellow -> muted gold */
+/* Fluorescent yellow */
 body.blog-detail-page .article-content mark[style*="#FEF08A" i],
 body.blog-detail-page .article-content mark[style*="#fff2a8" i] {
-  background-color: #403825 !important;
-  color: #F1E3B6 !important;
+  background-color: #FFE45C !important;
+  box-shadow: 0 0 7px rgba(255,228,92,.18);
 }
 
-/* Green -> dark olive */
+/* Fluorescent green */
 body.blog-detail-page .article-content mark[style*="#BBF7D0" i],
 body.blog-detail-page .article-content mark[style*="#bff4cc" i] {
-  background-color: #2D402D !important;
-  color: #D4E8C9 !important;
+  background-color: #64FFA8 !important;
+  box-shadow: 0 0 7px rgba(100,255,168,.18);
 }
 
-/* Blue -> slate blue */
+/* Fluorescent blue */
 body.blog-detail-page .article-content mark[style*="#BFDBFE" i],
 body.blog-detail-page .article-content mark[style*="#bcdfff" i] {
-  background-color: #2C3947 !important;
-  color: #D4E2EF !important;
+  background-color: #63CDFF !important;
+  box-shadow: 0 0 7px rgba(99,205,255,.18);
 }
 
-/* Red -> burnt rust */
+/* Fluorescent red */
 body.blog-detail-page .article-content mark[style*="#CC4141" i],
 body.blog-detail-page .article-content mark[style*="#ee7b86" i] {
-  background-color: #472F2C !important;
-  color: #F0CBC3 !important;
+  background-color: #FF6482 !important;
+  box-shadow: 0 0 7px rgba(255,100,130,.18);
 }
 
 /* NEKOGAKU_CODE_ORANGE_FRAME_FINAL
@@ -4979,7 +4980,10 @@ body.blog-detail-page .article-content p:has(> code:only-child) > code {
   line-height: 1.85 !important;
   color: #c8ff4d !important;
   -webkit-text-fill-color: #c8ff4d !important;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important;
+  font-family: ui-monospace, Consolas, Menlo, monospace !important;
+  font-size: .94rem !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
 }
 
 /* URL-like inline code coloring closer to note */
