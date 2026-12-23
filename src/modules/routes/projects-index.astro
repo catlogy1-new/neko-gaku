@@ -2318,6 +2318,15 @@ body:has(.portfolio-section) .article-header-archive .archive-note {
     blur(5px);
 }
 
+/* PORTFOLIO_MOBILE_SAFARI_LIGHTBOX_BLUR_TEST */
+@media (max-width: 760px) {
+  .remains-lightbox {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+
 
 .remains-lightbox.is-open {
   display: flex;
