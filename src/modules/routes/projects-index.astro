@@ -477,6 +477,9 @@ const photographyData = photographyProject?.data as
 
 
       const full =
+        (window.matchMedia('(max-width: 760px)').matches
+          ? trigger.dataset.mobileFull
+          : null) ||
         trigger.dataset.full ||
         trigger.getAttribute('href');
 

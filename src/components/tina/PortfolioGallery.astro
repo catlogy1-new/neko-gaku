@@ -1,5 +1,6 @@
 ---
 import portfolioBlocksData from '../../data/portfolio-blocks.json';
+import portfolioIphoneAssets from '../../data/portfolio-iphone-assets.json';
 import { tinaField } from '@tinacms/astro/tina-field';
 import { portfolioNoteBlocks, portfolioNoteInline } from '../../lib/portfolio-note-formatting';
 
@@ -13,6 +14,8 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 type PortfolioVisual = {
   src: string;
   full: string;
+  mobileThumb?: string;
+  mobileViewer?: string;
   title: string;
   type: string;
   year: string;
@@ -85,10 +88,13 @@ function makePortfolioVisual(
   index: number,
 ): PortfolioVisual {
   const full = resolvePortfolioImage(src);
+  const optimized = portfolioIphoneAssets[src as keyof typeof portfolioIphoneAssets];
 
   return {
     src: full,
     full,
+    mobileThumb: optimized ? resolvePortfolioImage(optimized.thumb) : undefined,
+    mobileViewer: optimized ? resolvePortfolioImage(optimized.viewer) : undefined,
     title,
     type,
     year,
@@ -266,16 +272,22 @@ function getPortfolioBlockVisuals(block: PortfolioGalleryBlock): PortfolioVisual
                   data-astro-reload
                   href={visual.full}
                   data-full={visual.full}
+                  data-mobile-full={visual.mobileViewer}
                   data-title={visual.title}
                   aria-label={'Open ' + visual.title}
                 >
                   <figure class="visual-image">
-                    <img
+                    <picture style="display:block;width:100%;height:100%;">
+                      {visual.mobileThumb && (
+                        <source media="(max-width: 760px)" srcset={visual.mobileThumb} type="image/webp" />
+                      )}
+                      <img
                       src={visual.src}
                       alt={visual.alt}
                       data-tina-field={visual.tinaImageField}
                       loading={index === 0 && blockIndex === 0 ? 'eager' : 'lazy'}
                     />
+                    </picture>
                     <span class="visual-overlay">VIEW / {visual.sequence}</span>
                   </figure>
                   <footer class="visual-meta">
