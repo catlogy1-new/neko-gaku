@@ -602,6 +602,16 @@ const photographyData = photographyProject?.data as
           event.preventDefault();
           event.stopPropagation();
 
+          // Use native image viewing on smartphones.
+          // This avoids pinch-zoom inside the fixed lightbox.
+          if (
+            window.matchMedia('(max-width: 760px)').matches &&
+            trigger.dataset.mobileFull
+          ) {
+            window.location.assign(trigger.dataset.mobileFull);
+            return;
+          }
+
           openLightbox(trigger);
 
           return;
