@@ -284,6 +284,71 @@ const dotLinks = [
       }
     })();
   </script>
+
+  <!-- NEKOGAKU_CATCHME_TOUCH_V3 -->
+  <script is:inline>
+
+(() => {
+  const media = window.matchMedia(
+    '(max-width: 820px) and (hover: none) and (pointer: coarse)'
+  );
+  const selector =
+    'a.catch-me-text[data-mobile-hidden-page-title="true"]';
+  const active = 'catch-me-touch-active';
+
+  const reset = () => {
+    const link = document.querySelector(selector);
+    if (!link) return;
+    link.classList.remove(active);
+    link.blur();
+  };
+
+  document.addEventListener('click', (event) => {
+    if (!media.matches) return;
+    if (!(event.target instanceof Element)) return;
+
+    const link = event.target.closest(selector);
+
+    if (!link) {
+      reset();
+      return;
+    }
+
+    if (
+      event.detail === 0 ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) return;
+
+    // Second tap: normal navigation.
+    if (link.classList.contains(active)) {
+      return;
+    }
+
+    // First tap: prevent navigation.
+    event.preventDefault();
+    event.stopImmediatePropagation();
+
+    // Ensure the underline starts from zero width.
+    link.classList.remove(active);
+    void link.offsetWidth;
+
+    requestAnimationFrame(() => {
+      link.classList.add(active);
+    });
+  }, true);
+
+  // Safari history / back-forward cache.
+  window.addEventListener('pagehide', reset);
+  window.addEventListener('pageshow', reset);
+
+  document.addEventListener('astro:page-load', reset);
+})();
+
+  </script>
 </BaseLayout>
 
 
@@ -3768,9 +3833,30 @@ a.catch-me-text {
 </style>
 
 
-<!-- NEKOGAKU_CATCHME_TOUCH_PREVIEW -->
+
+
 <style is:global>
+/* NEKOGAKU_CATCHME_TOUCH_V3 */
 @media (max-width: 820px) and (hover: none) and (pointer: coarse) {
+
+  a.catch-me-text[data-mobile-hidden-page-title="true"] {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Safari's sticky :hover must not trigger the underline. */
+  a.catch-me-text[data-mobile-hidden-page-title="true"]:not(.catch-me-touch-active),
+  a.catch-me-text[data-mobile-hidden-page-title="true"]:not(.catch-me-touch-active):hover,
+  a.catch-me-text[data-mobile-hidden-page-title="true"]:not(.catch-me-touch-active):focus-visible {
+    color: rgba(255,255,255,0.08) !important;
+    -webkit-text-fill-color: currentColor !important;
+  }
+
+  a.catch-me-text[data-mobile-hidden-page-title="true"]:not(.catch-me-touch-active)::after,
+  a.catch-me-text[data-mobile-hidden-page-title="true"]:not(.catch-me-touch-active):hover::after,
+  a.catch-me-text[data-mobile-hidden-page-title="true"]:not(.catch-me-touch-active):focus-visible::after {
+    width: 0 !important;
+  }
+
   a.catch-me-text[data-mobile-hidden-page-title="true"].catch-me-touch-active {
     color: #b7ff00 !important;
     -webkit-text-fill-color: currentColor !important;
@@ -3778,52 +3864,7 @@ a.catch-me-text {
 
   a.catch-me-text[data-mobile-hidden-page-title="true"].catch-me-touch-active::after {
     width: 72% !important;
+    transition: width 360ms cubic-bezier(0.22, 1, 0.36, 1) !important;
   }
 }
 </style>
-
-<script is:inline>
-(() => {
-  const touchQuery =
-    '(max-width: 820px) and (hover: none) and (pointer: coarse)';
-
-  document.addEventListener('click', (event) => {
-    if (!window.matchMedia(touchQuery).matches) return;
-
-    if (!(event.target instanceof Element)) return;
-
-    const link = event.target.closest(
-      'a.catch-me-text[data-mobile-hidden-page-title="true"]'
-    );
-
-    if (!link) return;
-
-    // Keep keyboard and modified-link navigation unchanged.
-    if (
-      event.defaultPrevented ||
-      event.detail === 0 ||
-      event.button !== 0 ||
-      event.metaKey ||
-      event.ctrlKey ||
-      event.shiftKey ||
-      event.altKey
-    ) return;
-
-    event.preventDefault();
-
-    // Prevent repeated taps from starting multiple navigations.
-    if (link.dataset.catchMeTapPending === '1') return;
-    link.dataset.catchMeTapPending = '1';
-
-    link.classList.add('catch-me-touch-active');
-
-    const delay = window.matchMedia(
-      '(prefers-reduced-motion: reduce)'
-    ).matches ? 0 : 900;
-
-    window.setTimeout(() => {
-      window.location.assign(link.href);
-    }, delay);
-  });
-})();
-</script>
