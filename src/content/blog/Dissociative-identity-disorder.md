@@ -15,6 +15,10 @@ showHeroImage: true
 japaneseTitle: 解離性同一性障害
 japaneseDescription: 精神疾患と犯罪
 japaneseBody: |-
+  This is the Japanese version of an article originally written in English.
+
+  ＿＿＿＿＿＿＿＿＿＿＿＿＿
+
   あらためて、僕が患ってる精神疾患を並べると＿
 
   ・双極性感情障害
