@@ -3766,3 +3766,64 @@ a.catch-me-text {
 
 }
 </style>
+
+
+<!-- NEKOGAKU_CATCHME_TOUCH_PREVIEW -->
+<style is:global>
+@media (max-width: 820px) and (hover: none) and (pointer: coarse) {
+  a.catch-me-text[data-mobile-hidden-page-title="true"].catch-me-touch-active {
+    color: #b7ff00 !important;
+    -webkit-text-fill-color: currentColor !important;
+  }
+
+  a.catch-me-text[data-mobile-hidden-page-title="true"].catch-me-touch-active::after {
+    width: 72% !important;
+  }
+}
+</style>
+
+<script is:inline>
+(() => {
+  const touchQuery =
+    '(max-width: 820px) and (hover: none) and (pointer: coarse)';
+
+  document.addEventListener('click', (event) => {
+    if (!window.matchMedia(touchQuery).matches) return;
+
+    if (!(event.target instanceof Element)) return;
+
+    const link = event.target.closest(
+      'a.catch-me-text[data-mobile-hidden-page-title="true"]'
+    );
+
+    if (!link) return;
+
+    // Keep keyboard and modified-link navigation unchanged.
+    if (
+      event.defaultPrevented ||
+      event.detail === 0 ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) return;
+
+    event.preventDefault();
+
+    // Prevent repeated taps from starting multiple navigations.
+    if (link.dataset.catchMeTapPending === '1') return;
+    link.dataset.catchMeTapPending = '1';
+
+    link.classList.add('catch-me-touch-active');
+
+    const delay = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches ? 0 : 900;
+
+    window.setTimeout(() => {
+      window.location.assign(link.href);
+    }, delay);
+  });
+})();
+</script>
