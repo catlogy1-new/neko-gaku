@@ -180,7 +180,7 @@ const aboutEntry = (await getCollection('about'))[0];
 
           <div class="statement-copy">
             {aboutEntry?.data.statementEnglish
-              ?.split(/\r?\n/)
+              ?.split(/\r?\n[ \t]*\r?\n/)
               .filter((paragraph) => paragraph.trim() !== '')
               .map((paragraph) => (
                 <p>{paragraph}</p>
@@ -189,7 +189,7 @@ const aboutEntry = (await getCollection('about'))[0];
             <div class="statement-divider"></div>
 
             {aboutEntry?.data.statementJapanese
-              ?.split(/\r?\n/)
+              ?.split(/\r?\n[ \t]*\r?\n/)
               .filter((paragraph) => paragraph.trim() !== '')
               .map((paragraph) => (
                 <p lang="ja">{paragraph}</p>
@@ -844,6 +844,7 @@ const aboutEntry = (await getCollection('about'))[0];
 
   .statement-copy p {
     margin: 0 0 14px;
+    white-space: pre-line;
 
     color: #9da49e;
 
