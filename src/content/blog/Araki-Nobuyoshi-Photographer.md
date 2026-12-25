@@ -20,175 +20,72 @@ japaneseTitle: Reading Kotaro Iizawa's "Should Araki Be Killed?"
 japaneseDescription: Corruption in the Photography World
 japaneseBody: |-
 
-  ◉Prologue
+  ◉ Prologue
 
-  When photographer Nobuyoshi Araki was accused of sexual harassment and power harassment by a female model, the photography critic Kotaro Iizawa wrote an essay in Araki's defense. I will rebut it from a neutral standpoint.
-  Naturally, rebuttal is not my goal. It's simply that there is nothing in it that can be defended.
-  ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+  The photography critic Kotaro Iizawa wrote an essay defending the photographer Nobuyoshi Araki after a female model accused Araki of sexual and power harassment. I want to answer it from a neutral standpoint. I did not set out to tear it down. I simply couldn't find anything in it that can be defended.
 
-  ◉How This Essay Came to Be Written
 
-  In April 2018, KaoRi, a former model of Nobuyoshi Araki, published a personal account on note.
-  Having worked as his model for about 16 years starting in 2001, she calmly described how she was treated "like an object" without a contract or adequate pay, how her image was altered without her permission, and how she received no follow-up care despite suffering mental and physical harm.
+  ◉ Background
 
-  Spreading in the context of #MeToo, her account triggered a rapid wave of criticism against Araki.
-  In response, on April 25, 2018, the photography critic Kotaro Iizawa contributed an essay titled "Should Araki Be Killed?" to the web magazine REAL KYOTO.
+  In April 2018, KaoRi, who had modeled for Araki, published an account on the platform note. She had worked with him for about sixteen years from 2001. She wrote calmly that there had been no contract and no adequate pay, that she had continually been treated like an object, that her image had been altered without her permission, and that no one looked after her when she suffered mentally and physically.
 
-  While acknowledging the content of the accusation, Iizawa points out that Araki's "I-photography" (shi-shashin) and nude expression had become harder to sustain as times changed.
+  Her account spread in the context of #MeToo, and criticism of Araki grew quickly. On April 25, 2018, Iizawa published an essay in the web magazine REAL KYOTO titled "Should Araki Be Killed?" While acknowledging what KaoRi had described, he argued that Araki's "I-photography" and nudes had become harder to accept as times changed. He also drew on Yasumasa Morimura's 1996 piece in the journal Eureka, "The Truth About the Plot to Kill Araki." His analysis was that women who had once used Araki as a tool for their own self-portraits had picked up cameras themselves, that the complicity between them had collapsed, and that this led to the accusation. He concluded that rejecting and erasing Araki's entire body of work would be a waste, and came down in his defense.
 
-  He also refers to "The Truth Behind the Plan to Murder Araki," published by Yasumasa Morimura in Eureka in 1996, and analyzes that women who had once used Araki as a "tool for self-portraiture" came to hold cameras themselves, which dissolved the relationship of complicity and led to the accusation. On that basis, he states that wholly rejecting and erasing Araki's body of work would be a "waste," taking a defensive stance.
+  As far as I know, the essay can now be read only in English, so I summarize his argument below as objectively as I can.
 
-  Thus, through the surge of criticism sparked by KaoRi's accusation and a photography critic's response to it, the essay with that title came to be written and published.
-  Currently, this essay can only be read in English, so below I summarize Iizawa's arguments from an objective, neutral perspective.
-  ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
 
-  ◉Summary of Iizawa's Arguments
+  ◉ What Iizawa argues
 
-  ① He evaluates KaoRi's accusation itself as sincere and legitimate.
-  He acknowledges her claims that she had no contract or adequate pay, could not decide how her photographs were handled, and bore a serious mental and physical burden. He also hopes the accusation will improve the situation.
+  He regards KaoRi's account as sincere and legitimate. He recognizes what she reported (no contract, inadequate pay, no say over how the photographs were used, a heavy toll on body and mind) and hopes her speaking out will improve things.
 
-  ② The relationship between Araki and his female models changed greatly over time.
-  He argues that in the 1990s many women actively wanted to be photographed by Araki, and sought to become models themselves, including for nude and bondage shoots.
+  He says the relationship between Araki and his female models changed greatly over time. In the 1990s many women actively wanted to be photographed by him, and sought to model for him, including for nudes and bondage pictures.
 
-  ③ The female models were using Araki as a means of self-expression.
-  Citing Morimura's 1996 essay, he explains that the women used Araki's photographic ability to express themselves, while Araki in turn used the models, a codependent relationship.
+  Those women, he says, were using Araki as a means of self-expression. Citing Morimura, he describes a codependent relationship: women borrowed Araki's skill to express themselves, and Araki used them in turn.
 
-  ④ Behind the support Araki's photographs received from women were his outstanding photographic ability and his public persona.
-  He had a talent for drawing out women's hidden sexual allure, and his works about the death of his wife, Yoko, also created an image of him as a gentle person, contrary to his rough impression.
+  He attributes Araki's popularity among women to his exceptional skill and his persona. Araki had a talent for drawing out a woman's hidden sexual appeal, and his work about the death of his wife Yoko created the image of a gentle man behind the rough manner.
 
-  ⑤ The female models had an aspect of performing the "prostitute" image that Araki sought.
-  Araki projected his own sexual fantasies onto women, and Iizawa analyzes that the models had the physical and cultural predisposition to accept that role.
+  He says the models partly performed the image of the "prostitute" that Araki was looking for. Araki projected his sexual fantasies onto women, and the models had a physical and cultural readiness to accept the role.
 
-  ⑥ With the spread of digital cameras and social media, women no longer needed Araki.
-  Women became able to photograph and share themselves, and could now obtain on their own the opportunities for self-expression they had once sought from Araki. At the same time, he also points to the risk of nude photos spreading online.
+  With digital cameras and social media, women no longer needed Araki. They could now photograph and publish themselves, and find on their own the self-expression they had once sought from him. Iizawa also notes the risk of nude images spreading online.
 
-  ⑦ The fact that KaoRi's relationship with Araki lasted 16 years made the problem more serious.
-  With fewer changes among the models and Araki's advancing age, he speculates that KaoRi served as his "muse" for a long period. He thinks both sides were fixated on photographing and being photographed and failed to end the relationship properly.
+  He believes the sixteen-year length of KaoRi's relationship with Araki made the problem worse. Fewer new models were coming in and Araki was aging, so he guesses that KaoRi remained his "muse" for an unusually long time. Both became attached to photographing and being photographed, and could not end the relationship properly.
 
-  ⑧ Araki's "I-photography" was a kind of theater troupe that blended reality and fiction.
-  He explains that Araki himself and his subjects were all characters within the work, and that Araki was like the head of a troupe staging them. He assesses that in the 2000s Araki's ability to create new characters declined, and his work became stale.
+  He describes Araki's I-photography as a kind of theater company that mixed reality and fiction. Araki and his subjects were all characters, and Araki directed them like the head of the troupe. In the 2000s his ability to invent new characters declined and the work grew repetitive.
 
-  ⑨ Araki's misogynistic words and behavior are problematic, but they are also the flip side of reverence and fear toward women.
-  While admitting that Araki's view of women is outdated, he says that photographic expression containing such contradictions has an irresistible charm.
+  He admits that Araki's male-chauvinist words and behavior are a problem, but says they are also the flip side of awe and fear toward women. Araki's view of women is outdated, yet Iizawa finds the photography, contradictions and all, hard to resist.
 
-  ⑩ He fears that the accusation will lead to the negation of Araki's entire body of work.
-  He argues that Araki's art is not only nudes and bondage but a vast world encompassing life and death, and that it should not be wholly rejected.
+  He worries that the accusation will lead to the rejection of everything Araki has made. Araki's art is not only nudes and bondage but a vast world embracing life and death.
 
-  ⑪ He wants to avoid a situation in which even the problematic nude photographs can no longer be exhibited or published.
-  Because there are excellent works born from the clash of the self-expression of both photographer and model, he argues that the possibility of exhibition and publication should be preserved, including KaoRi's photographs.
+  He does not want the disputed nudes to become impossible to exhibit or publish. Some excellent works were born from the collision between the self-expression of photographer and model, so the possibility of showing them, including the pictures of KaoRi, should be left open.
 
-  ⑫ Araki's artistic talent remains unmatched.
-  He believes that, prompted by this criticism, Araki could return to working as a photographer apart from authority, and ultimately maintains a high regard for his talent.
-  ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+  Finally, he maintains that Araki's talent remains unrivaled, and suggests the criticism could be a chance for him to return to working as a photographer far from authority.
 
-  ◉Rebuttal
 
-  ① He acknowledges the accusation as legitimate while avoiding any examination of the specific harm.
-  Iizawa praises KaoRi's writing as sincere, but declares that he will not step into the matter between the parties, and then proceeds to speculate on his own about why the relationship broke down.
-  Discussing only the reasons for the breakdown without examining the facts of the harm is inconsistent as criticism.
+  ◉ My response
 
-  ② That many women shot voluntarily does not refute the harassment.
-  Consent to being photographed is a separate matter from consent to how one is treated during the shoot, to publication of the photographs, and to their commercial use.
-  Even if every model in the 1990s had participated voluntarily, that fact would not negate KaoRi's accusation.
-  Moreover, Iizawa's claim that many women were photographed voluntarily is not sufficiently backed by materials within the essay, and can only be read as Iizawa's own personal poetry.
+  Iizawa accepts the accusation as legitimate but avoids examining the actual harm. He says he will not step into the matter between the two parties, then goes on to speculate about why their relationship broke down. Discussing the reasons for a breakdown without examining the facts of the harm is simply inconsistent.
 
-  ③ The explanation of "codependence" and "complicity" with the models lacks an examination of power relations.
-  Araki was a famous photographer with great decision-making power over the shooting, selection, and publication of photographs. Even if the models used Araki for their own self-expression, that cannot make the two parties equals.
-  He cites Morimura's 1996 essay, but that is a literary and critical interpretation and does not prove the models' actual consent or authority.
-  Mutual use and the absence of exploitation can coexist, but this distinction is insufficiently drawn.
+  That many women volunteered to be photographed does not disprove harassment. Consenting to be photographed is one thing. Consenting to how you are treated during the shoot, or to publication and commercial use, is another. Even if every model in the 1990s had come willingly, that would not refute KaoRi. Nor does the essay offer enough material to show that so many women did volunteer. It reads as Iizawa's own private poetry.
 
-  ④ Iizawa himself explains the psychology of the female models one-sidedly.
-  He lists the desire for self-realization, the discovery of one's sexual allure, and the wish to be enveloped by the gentle Araki as reasons many women wanted to be photographed by him, but there is no testimony showing that each of these women actually thought so.
-  While arguing in a way that respects women's agency, he falls into the contradiction of a male critic speaking for the women's inner lives.
+  Talk of codependency and complicity skips over power. Araki was a famous photographer with great control over what was shot, selected and published. Even if models did use him for their own expression, that would not make them his equals. Morimura's 1996 piece is a literary and critical reading. It proves nothing about what the models actually agreed to or had the power to decide. Mutual use and exploitation can exist side by side, and Iizawa fails to separate the two.
 
-  ⑤ Explaining the "prostitute" role by cultural and historical background alone is insufficient.
-  Explaining the image Araki demanded of women is in itself possible as photographic criticism.
-  However, he does not examine power relations or the freedom to refuse in relation to why the women accepted that role.
-  The distinction between the "prostitute" as expression and the personality and rights of the women actually photographed is blurred.
+  He also explains the models' minds for them. He offers self-realization, the discovery of their sexual appeal and a wish to be embraced by a gentle Araki, but presents no testimony that any particular woman felt this way. In an argument that claims to respect women's agency, a male critic ends up speaking for their inner lives.
 
-  ⑥ He attributes the cause of the problem too much to digitization and the changing times.
-  It is true that the spread of social media enabled women to publish photographs themselves, but sexual harassment and power harassment at shoots are a separate problem from whether women hold cameras.
-  What changed was not only women's values but also the social environment in which objections to the existing power relations became possible.
-  In Iizawa's argument, the focus shifts from the mechanisms that produced the harm to the changes in the era in which the accusation arose, and he is not even aware of it.
+  Explaining the "prostitute" role through culture and history is not enough. Discussing the image Araki wanted from women is legitimate photo criticism. But Iizawa never asks why women accepted the role, what power was at work, or whether they were free to refuse. The line between the "prostitute" as a representation and the rights of the real woman in front of the camera stays blurred.
 
-  ⑦ He explains the relationship with KaoRi as "mutual fixation."
-  The explanation that Araki's shortage of models and aging were the cause of the long relationship is mere speculation, and Iizawa is merely reciting poetry throughout.
-  KaoRi's 16 years as a model also cannot be explained by fixation on photography alone.
-  One must consider the contract, the pay, the continuation of work, and the power relationship with a famous photographer.
-  In fact, KaoRi testifies that even after she asked for improvements to the shooting environment, there was no sincere response.
-  The explanation that neither side could end the relationship leaves the locus of responsibility unclear.
+  He leans too heavily on digitalization and changing times. It is true that women can now publish their own pictures. But harassment on a shoot has nothing to do with whether a woman owns a camera. What changed was not only women's values. Society also became a place where people could object to old power relations. Iizawa's attention drifts from the structure that produced the harm to the era in which the accusation appeared, and he does not seem to notice.
 
-  ⑧ The "Araki troupe" metaphor obscures the problem of the power to manipulate subjects.
-  Iizawa grasped that Araki turned real people into characters in his work and directed them.
-  However, while praising Araki's directorial ability, he does not discuss the subjects' right to object to that direction or to refuse publication.
-  If manipulating subjects was a condition for the work to exist, the limits of that manipulation should also be examined.
+  He explains the relationship with KaoRi as mutual obsession. The idea that a shortage of models and Araki's age prolonged it is guesswork, more poetry. Her sixteen years cannot be explained by attachment to photography alone. Contracts, pay, continued work and the imbalance with a famous photographer all have to be considered. KaoRi has also said that after she asked for better shooting conditions, she received no sincere response. To say that neither side could end it is to leave responsibility unclear.
 
-  ⑨ Interpreting misogynistic words and behavior as "reverence and fear toward women" has no basis.
-  This is Iizawa's speculation about Araki's psychology, but even if there had been reverence toward women, that would never reduce responsibility for harassment.
-  It touches on the danger that discriminatory words and conduct toward women get recast as an artist's complex inner life and charm.
-  This passage cannot escape the criticism that it is a secondary-harm (secondary rape) type of expression.
+  The metaphor of "Araki's theater company" hides the power to manipulate a subject. Iizawa understood that Araki turned real people into characters and directed them. He praises that skill but says nothing about a subject's right to object or to refuse publication. If manipulating the subject was what made the work possible, the limits of that manipulation need examining too.
 
-  ⑩ By fearing the negation of Araki's entire body of work, the discussion strays from the central problem of the accusation.
-  KaoRi never demanded the total rejection of his work.
-  That the work has value and that the subject's rights may have been violated can be examined separately.
-  Nevertheless, by placing the danger of the work being negated at the center, the essay induces a picture in which the accuser appears to threaten the survival of the work.
+  There is no basis for reading chauvinist behavior as "awe and fear toward women." It is Iizawa's guess about Araki's psychology, and even if such awe existed, it would not lighten responsibility for harassment at all. It risks recasting discrimination against women as an artist's complexity and charm. I don't think this passage can escape the charge of secondary victimization.
 
-  ⑪ He wants exhibition and publication to continue but offers no concrete measures regarding the subjects' rights.
-  Issues such as whether the subject's own consent has been obtained and what disadvantages publication would cause her are not sufficiently examined. Even if a publication or work has historical value, it cannot unconditionally restrict the subject's personality rights and privacy.
-  If one argues for continued exhibition, it inevitably becomes necessary to address consultation with the subjects, confirmation of the scope of use, and appropriate compensation.
+  By worrying about the rejection of Araki's whole oeuvre, he moves away from the heart of the matter. KaoRi did not demand that the work be erased. Whether the work has value and whether a subject's rights were violated can be examined separately. Putting the threat to the work at the center invites the picture of an accuser endangering it.
 
-  ⑫ The evaluation of Araki's talent is fixed before any critical re-examination.
-  Iizawa ultimately judges Araki's talent to be unmatched.
-  Maintaining an artistic evaluation is not in itself a problem, but he maintains the conventional evaluation as it is without adequately examining how this accusation changes the process by which the works were made or how they are interpreted, and in that sense he is unaware that his conclusion precedes his argument.
-  ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+  He wants the pictures to stay on view but proposes nothing concrete for the people in them. Whether the subject consents, and how she might be harmed by publication, are barely considered. A work's historical value does not give anyone an unlimited right to override a subject's personal rights or privacy. Anyone arguing for continued exhibition has to face consultation with the subject, the scope of use and fair payment.
 
-  ◉Other Points
-
-  ① There is no reckoning of Iizawa's own responsibility.
-  Iizawa published "Araki!" in 1994, has actively promoted Araki's work for many years, and in 2017 also published an essay praising Araki's talent.
-  He is therefore not a mere third-party bystander but should be in a position to reflect on himself as one of the critics who contributed to building Araki's authority.
-  Yet in this "essay," he does not ask how his own criticism influenced Araki's reputation and the formation of his power, or whether his past evaluations overlooked anything, and instead offloads the cause of this sexual and power harassment problem onto the models' complicity and the changing times. This is extremely insincere.
-
-  ② It contains logic that can amount to secondary harm against the accuser.
-  Passages emphasizing that the model herself had sought to be photographed, or that she could not end the relationship, carry a great risk of being read as though the victim also bore responsibility.
-  By portraying the criticism of Araki as an emotional reaction, the legitimacy of the accusation is indirectly weakened.
-  Explaining Araki's view of women as "reverence and fear" can also be received, from the perspective of those harmed, as glorification of abusive words and conduct.
-  If these were unconscious, one could dismiss them as a childish fantasy, but this "essay" deliberately and cleverly builds in logic that relativizes the accuser's suffering, and Iizawa will be seen as the proponent of sloppy logic who couldn't even conceal that strategic secondary harassment, and he will be an object of derision.
-
-  ③ The framing of the question "Should Araki be killed?" is itself unbalanced.
-  By "kill," Iizawa means that Araki's artistic reputation and works would be socially negated.
-  Meanwhile, the women who made accusations describe long-term mental suffering and effects on their livelihoods.
-  It is the victim women whose souls were being killed.
-  Nevertheless, the title presents Araki as the one placed in danger.
-  There is a fundamental imbalance in treating the effect on the photographer's fame, rather than the effect on the victims' lives, as the central crisis.
-  ＿＿＿＿＿＿＿＿＿＿＿＿＿＿
-
-  ◉On "The Spirit of the Times"
-
-  On the internet, quite a few people invoke "the spirit of the times" to defend Araki's sexual and power harassment.
-  It is the childish logic that "times were different, so it can't be helped."
-  I don't completely deny the role of the era, but I will sum up how fragile that logic is.
-
-  ① It is untenable to relativize basic human rights and dignity by appealing to "the times."
-  Treatment without consent, non-payment, treating people as objects, and psychological coercion were not considered "fine" even in the 1980s and 90s. It's just that power disparities in the industry were large and speaking up carried a high risk of losing work, so such things were easily ignored. Even before #MeToo, there were multiple testimonies saying "we knew, but couldn't say it."
-
-  ② Privileging "because it's art" and "because it's Araki."
-  As industry insiders have pointed out, there was indeed an atmosphere in which things were "allowed in the name of art." But the logic that consent, compensation, and dignity can be put off because of artistry is, from the viewpoint of those harmed, nothing but abuse of power. The evaluation of a work and the human relationships, contracts, and consent on set are separate matters.
-
-  ③ It's not only the "distant past."
-  Ms. Yuzawa's case dates to around 1990, but KaoRi's case continued from the 2000s to the mid-2010s. Ms. Mizuhara's experience was also in the 2010s. These periods are far too recent to be dismissed with "everyone was like that back then."
-
-  ④ It ignores the asymmetry of harm.
-  Defenders sometimes point out that "the models also actively wanted to be photographed" and that "it was complicity" (as in the arguments of the photography critic Kotaro Iizawa and others). Certainly some models at the time probably had career-advancement motives. But in a situation with an overwhelming power gap, lumping everything together as "mutual consent" easily becomes logic that erases the voices of the weak.
-
-  _To conclude, in the sense that it exposed the rot of the photography world so well, this "composition" may have been of some value.
-  Also, I agree with Iizawa only on one point: that the works of an artist should not be killed. But to the question "Should Araki be killed?", my answer is: "Even if we don't kill him, he will effectively fade away on his own."
-  He will barely survive as a classic of an old-fashioned, niche corner of the photography world.
-
-  There is a significant fact: Nobuyoshi Araki has remained silent on this matter.
-  That stance deserves strong criticism, and Kotaro Iizawa, who wrote this “fabrication” based solely on speculation despite Araki not having said a single word, should likewise be criticized.
-
-  FIN
+  His verdict on Araki's talent is settled before any reexamination. There is nothing wrong with continuing to admire the art. But he does not ask how this accusation changes our understanding of how the work was made or how it should be read. The conclusion runs
 blogmuraBanner: street
 blogmuraBanner2: photo
 blogmuraBanner3: mental
