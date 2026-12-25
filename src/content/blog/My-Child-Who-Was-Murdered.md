@@ -95,6 +95,7 @@ blogmuraBanner3: psychiatry
 
 ## A case of fatal child abuse
 
+\
 There is hardly a single photograph of mine that satisfies me, but if I were told to choose just one, it would probably be this. I use the word "photograph" purely for convenience. This is not the kind of thing that ought to be shown to people. It is not a "work," nor "expression," and still less a "photograph."
 
 This is a scene at Yamaki, an offal grill that stood in Kamagasaki, Osaka, the largest slum in Japan. The woman giving the finger is a Korean woman I met for the first time that day, and the baby laughing at her finger is my child, three months old at the time.
