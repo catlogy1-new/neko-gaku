@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 originalLanguage: en
 title: To My Dear Addicts
 headerKicker: Drug Addiction
@@ -59,8 +60,9 @@ japaneseBody: |
 blogmuraBanner: drug
 blogmuraBanner2: psychiatry
 blogmuraBanner3: mental
-blogmuraShowEnglish: true
 ---
+
+日本語で読みたい方は「日本語」のボタンを押してください。
 
 ## Right? This is just a bunch of nonsense.
 
