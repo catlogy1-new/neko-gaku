@@ -20,6 +20,10 @@ blogmuraBanner2: mental
 blogmuraBanner3: psychiatry
 ---
 
+日本語で読みたい方は「日本語」のボタンを押してください。
+
+***
+
 Tokyo, Omotesando.
 
 So, after taking this photo, I shit myself.
