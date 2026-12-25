@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 title: 'Afterimages of what seems to be memory, in the process of forgetting'
 headerKicker: Uncertain Afterimage
 tocVisibility: 'off'
@@ -62,8 +63,9 @@ japaneseBody: |+
 blogmuraBanner: drug
 blogmuraBanner2: psychiatry
 blogmuraBanner3: mental
-blogmuraShowEnglish: true
 ---
+
+日本語で読みたい方は「日本語」のボタンを押してください。
 
 ## Yeah. This is another piece of rubbish, too.
 
