@@ -23,7 +23,7 @@ japaneseBody: |-
   ◉ Prologue
 
   The photography critic Kotaro Iizawa wrote an essay defending the photographer Nobuyoshi Araki after a female model accused Araki of sexual and power harassment. I want to answer it from a neutral standpoint. I did not set out to tear it down. I simply couldn't find anything in it that can be defended.
-
+  ＿＿＿＿＿＿＿＿＿＿＿
 
   ◉ Background
 
@@ -32,7 +32,7 @@ japaneseBody: |-
   Her account spread in the context of #MeToo, and criticism of Araki grew quickly. On April 25, 2018, Iizawa published an essay in the web magazine REAL KYOTO titled "Should Araki Be Killed?" While acknowledging what KaoRi had described, he argued that Araki's "I-photography" and nudes had become harder to accept as times changed. He also drew on Yasumasa Morimura's 1996 piece in the journal Eureka, "The Truth About the Plot to Kill Araki." His analysis was that women who had once used Araki as a tool for their own self-portraits had picked up cameras themselves, that the complicity between them had collapsed, and that this led to the accusation. He concluded that rejecting and erasing Araki's entire body of work would be a waste, and came down in his defense.
 
   As far as I know, the essay can now be read only in English, so I summarize his argument below as objectively as I can.
-
+  ＿＿＿＿＿＿＿＿＿＿＿
 
   ◉ What Iizawa argues
 
@@ -59,7 +59,7 @@ japaneseBody: |-
   He does not want the disputed nudes to become impossible to exhibit or publish. Some excellent works were born from the collision between the self-expression of photographer and model, so the possibility of showing them, including the pictures of KaoRi, should be left open.
 
   Finally, he maintains that Araki's talent remains unrivaled, and suggests the criticism could be a chance for him to return to working as a photographer far from authority.
-
+  ＿＿＿＿＿＿＿＿＿＿＿
 
   ◉ My response
 
@@ -86,6 +86,8 @@ japaneseBody: |-
   He wants the pictures to stay on view but proposes nothing concrete for the people in them. Whether the subject consents, and how she might be harmed by publication, are barely considered. A work's historical value does not give anyone an unlimited right to override a subject's personal rights or privacy. Anyone arguing for continued exhibition has to face consultation with the subject, the scope of use and fair payment.
 
   His verdict on Araki's talent is settled before any reexamination. There is nothing wrong with continuing to admire the art. But he does not ask how this accusation changes our understanding of how the work was made or how it should be read. The conclusion runs
+
+  FIN
 blogmuraBanner: street
 blogmuraBanner2: photo
 blogmuraBanner3: mental
@@ -217,7 +219,7 @@ KaoRiさんが16年間モデルを続けた理由を、写真への執着だけ�
 実際にKaoRiさんは、撮影環境の改善を申し出た後も誠意ある対応がなかったと証言している。\
 双方が関係を解消できなかったという説明では、責任の所在が不明瞭になる。
 
-◉**「荒木劇団」という比喩が、被写体を操作する権力の問題を覆い隠している。**
+◉\*\*「荒木劇団」という比喩が、被写体を操作する権力の問題を覆い隠している。\*\*
 
 飯沢は、荒木が現実の人物を作品のキャラクターに変え、演出していたことを把握していた。\
 しかし、荒木の演出能力を評価する一方、被写体がその演出に異議を唱えたり、公開を拒否したりする権利については論じていない。\
