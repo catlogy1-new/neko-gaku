@@ -857,6 +857,18 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
     data-placeholder="What are your thoughts?"
   ></div>
 
+  <!-- NEXUS_OPTIONAL_GUEST_NAME_V1 -->
+  <div class="nexus-comment-name-row">
+    <label for="nexus-comment-guest-name">Name (optional)</label>
+    <input
+      id="nexus-comment-guest-name"
+      data-comment-guest-name
+      type="text"
+      maxlength="40"
+      autocomplete="nickname"
+      placeholder="Guest"
+    />
+  </div>
   <div class="nexus-comments-toolbar">
 
     <div class="nexus-comments-format">
@@ -986,7 +998,7 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
     return data;
   };
 
-  const saveComment = async (text, parentId = null) => {
+  const saveComment = async (text, parentId = null, submittedName = 'Guest') => {
     // NEXUS COMMENT AUTH RECOVERY V1
     const getOwnerToken = window.__nexusCommentOwnerToken;
     let ownerToken = null;
@@ -1032,7 +1044,11 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
         articlePath: window.location.pathname,
         articleTitle: document.title,
         comment: text,
-        parentId
+        parentId,
+        ...(!ownerToken && !isLocalCommentsDev ? {
+          name: submittedName,
+          authorName: submittedName
+        } : {})
       })
     });
 
@@ -1060,6 +1076,8 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
 
         const editor =
           box.querySelector('.nexus-comments-editor');
+        const guestNameInput =
+          box.querySelector('[data-comment-guest-name]');
 
         const cancel =
           box.querySelector('[data-comment-cancel]');
@@ -1773,7 +1791,13 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
           name.textContent =
             type === 'owner'
               ? OWNER_NAME
-              : 'Guest';
+              : (
+                  typeof savedComment?.authorName === 'string' &&
+                  savedComment.authorName.trim() &&
+                  savedComment.authorName.trim().normalize('NFKC') !== OWNER_NAME
+                    ? savedComment.authorName.trim().slice(0, 40)
+                    : 'Guest'
+                );
 
 
           meta.appendChild(name);
@@ -2109,7 +2133,7 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
           (event) => {
 
             if (
-              event.target.closest('button')
+              event.target.closest('button, input, label')
             ) {
               return;
             }
@@ -2221,7 +2245,14 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
           respond.disabled = true;
 
           try {
-            const saved = await saveComment(text);
+            const requestedName =
+              guestNameInput?.value.trim().replace(/\s+/g, ' ').slice(0, 40) || 'Guest';
+
+            if (requestedName.normalize('NFKC') === OWNER_NAME) {
+              throw new Error('管理者名は使用できません。');
+            }
+
+            const saved = await saveComment(text, null, requestedName);
 
             appendComment(
               safeCommentHTML(saved.bodyText),
@@ -3798,3 +3829,40 @@ body.blog-detail-page:has(.portfolio-section)
   document.addEventListener("astro:page-load", initYouTubeEmbeds);
   initYouTubeEmbeds();
 </script>
+
+
+<style is:global>
+/* NEXUS_OPTIONAL_GUEST_NAME_V1 */
+.blog-detail-page .nexus-comment-name-row {
+  display: none;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 4px 4px;
+  color: #a8ada6;
+  font-size: 0.78rem;
+}
+
+.blog-detail-page .nexus-comments-mockbox.is-expanded
+.nexus-comment-name-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.blog-detail-page [data-comment-guest-name] {
+  box-sizing: border-box;
+  width: min(100%, 220px);
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid rgba(215,215,215,0.16);
+  border-radius: 2px;
+  background: #080808;
+  color: #dedfdb;
+  font: inherit;
+  font-size: 0.84rem;
+}
+
+.blog-detail-page [data-comment-guest-name]:focus {
+  outline: none;
+  border-color: #b7ff00;
+}
+</style>
