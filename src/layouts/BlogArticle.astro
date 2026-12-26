@@ -854,7 +854,7 @@ class:list={['article-content', { 'article-content-ui': contentFont === 'ui' }]}
     contenteditable="true"
     role="textbox"
     aria-multiline="true"
-    data-placeholder="What are your thoughts?"
+    data-placeholder="What&#39;s your name? (optional)&#10;&#10;Write your comment..."
   ></div>
 
   <div class="nexus-comments-toolbar">
@@ -3798,3 +3798,12 @@ body.blog-detail-page:has(.portfolio-section)
   document.addEventListener("astro:page-load", initYouTubeEmbeds);
   initYouTubeEmbeds();
 </script>
+
+
+<style is:global>
+/* NEXUS_COMMENT_NAME_IN_BODY_V1 */
+body.blog-detail-page:not(:has(.portfolio-section))
+.nexus-comments-editor:empty::before {
+  white-space: pre-line !important;
+}
+</style>
