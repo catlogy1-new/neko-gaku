@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 title: Dysfunctional Family
 headerKicker: ' Child Abuse/Bullying'
 tocVisibility: 'off'
@@ -81,8 +82,9 @@ japaneseBody: |-
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
-blogmuraShowEnglish: true
 ---
+
+日本語で読みたい方は「日本語」ボタンを押してください。
 
 ## Huh? Oh, right, this is just another piece of rubbish, too.
 
