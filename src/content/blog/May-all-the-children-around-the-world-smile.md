@@ -67,6 +67,8 @@ blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 ---
 
+日本語で読みたい方は「日本語」ボタンを押してください。
+
 ## That's right. It's just a bunch of nonsense.
 
 My child.\
