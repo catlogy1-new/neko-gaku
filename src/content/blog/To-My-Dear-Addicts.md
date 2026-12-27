@@ -1,11 +1,10 @@
 ---
-blogmuraShowEnglish: true
 originalLanguage: en
 title: To My Dear Addicts
 headerKicker: Drug Addiction
 tocVisibility: 'off'
 description: Don't rush. Let's take it slow.
-date: '2025-11-19'
+date: '2025-12-28'
 draft: false
 tags:
   - drugaddiction
@@ -60,6 +59,7 @@ japaneseBody: |
 blogmuraBanner: drug
 blogmuraBanner2: psychiatry
 blogmuraBanner3: mental
+blogmuraShowEnglish: true
 ---
 
 日本語で読みたい方は「日本語」のボタンを押してください。
