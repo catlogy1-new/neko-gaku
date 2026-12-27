@@ -15,7 +15,7 @@ series:
   - Dysfunctional Family
   - Bullying
 comments: true
-sticky: false
+sticky: true
 heroImage: /イジメ/イジメ.jpeg
 showHeroImage: true
 japaneseTitle: 汚れちまった悲しみに
