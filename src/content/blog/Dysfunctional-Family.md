@@ -4,7 +4,7 @@ title: Dysfunctional Family
 headerKicker: ' Child Abuse/Bullying'
 tocVisibility: 'off'
 description: 'Domestic Violence, Bullying, Child Abuse, and Crime'
-date: '2026-11-20'
+date: '2026-12-27'
 draft: false
 tags:
   - Child Abuse
@@ -76,7 +76,6 @@ japaneseBody: |-
   ここにたどり着いたイジメられっ子たちさ、一人で悩まないの。
   それ何の解決にもならないからさ。
   なにか吐き出したい時は俺に連絡しな。
-  わかってるよね。
   一人じゃないんだよ？
 
   LINE ID　neko_666
