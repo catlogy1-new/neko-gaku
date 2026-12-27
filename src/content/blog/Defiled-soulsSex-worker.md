@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 title: Defiled souls/Sex worker
 headerKicker: Minority
 tocVisibility: 'off'
@@ -61,8 +62,9 @@ japaneseBody: |-
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
-blogmuraShowEnglish: true
 ---
+
+日本語で読みたい方は「日本語」ボタンを押してください。
 
 ## Sex worker
 
