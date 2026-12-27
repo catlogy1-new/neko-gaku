@@ -3,7 +3,7 @@ title: Dysfunctional Family
 headerKicker: ' Child Abuse/Bullying'
 tocVisibility: 'off'
 description: 'Domestic Violence, Bullying, Child Abuse, and Crime'
-date: '2026-12-27'
+date: '2026-12-26'
 draft: false
 tags:
   - Child Abuse
