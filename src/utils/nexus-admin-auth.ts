@@ -141,11 +141,12 @@ import { TinaCloudAuthProvider } from 'tinacms';
     activeMutations.add(relativePath);
     try {
       const token = await provider.getToken();
-      if (!token?.id_token) throw new Error("Please sign in to TinaCMS");
+      const bearer = token?.id_token || token?.access_token;
+      if (!bearer) throw new Error("Please sign in to TinaCMS");
       async function request(query: string, variables: Record<string, unknown>) {
         const response = await fetch("https://content.tinajs.io/3.0/content/70ea1304-199c-438b-92e0-c2a44d871575/github/v1", {
           method: "POST",
-          headers: { "Content-Type": "application/json", Authorization: "Bearer " + token!.id_token },
+          headers: { "Content-Type": "application/json", Authorization: "Bearer " + bearer },
           cache: "no-store",
           body: JSON.stringify({ query, variables }),
         });
