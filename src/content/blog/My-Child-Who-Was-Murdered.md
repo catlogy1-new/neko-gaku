@@ -4,7 +4,7 @@ title: My Child Who Was Murdered（殺された子供）
 headerKicker: the loss of a child
 tocVisibility: 'off'
 description: May all the children around the world smile.
-date: '2026-12-25'
+date: '2026-12-27'
 draft: false
 tags:
   - Grief Care
