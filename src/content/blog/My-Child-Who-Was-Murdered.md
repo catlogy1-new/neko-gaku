@@ -13,6 +13,7 @@ series:
   - Photograph
   - the loss of a child
 comments: true
+sticky: true
 heroImage: /images/portfolio/raia.jpg
 showHeroImage: true
 japaneseTitle: 殺された子供
