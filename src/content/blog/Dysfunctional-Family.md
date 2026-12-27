@@ -1,5 +1,4 @@
 ---
-blogmuraShowEnglish: true
 title: Dysfunctional Family
 headerKicker: ' Child Abuse/Bullying'
 tocVisibility: 'off'
@@ -16,6 +15,7 @@ series:
   - Dysfunctional Family
   - Bullying
 comments: true
+sticky: true
 heroImage: /イジメ/イジメ.jpeg
 showHeroImage: true
 japaneseTitle: 汚れちまった悲しみに
@@ -82,6 +82,7 @@ japaneseBody: |-
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
 
 日本語で読みたい方は「日本語」ボタンを押してください。
