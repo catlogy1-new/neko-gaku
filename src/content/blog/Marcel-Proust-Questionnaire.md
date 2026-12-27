@@ -1,5 +1,4 @@
 ---
-blogmuraShowEnglish: true
 title: Marcel Proust Questionnaire
 headerKicker: Self-Talk
 tocVisibility: 'off'
@@ -175,7 +174,10 @@ japaneseBody: |-
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
+blogmuraShowEnglish: true
 ---
+
+日本語で読みたい方は「日本語」ボタンを押してください。
 
 ## Do you know the Marcel Proust Questionnaire?
 
