@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 title: Fucking fragments of memory
 headerKicker: the loss of a child
 description: An illusion flickering before my eyes
@@ -40,8 +41,10 @@ japaneseBody: |-
   クソが。
 blogmuraBanner: mental
 blogmuraBanner2: general
-blogmuraShowEnglish: true
+blogmuraBanner3: psychiatry
 ---
+
+日本語で読みたい方は「日本語」のボタンを押してください。
 
 ## That's right. It's the kind of rubbish you wanted
 
