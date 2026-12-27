@@ -18,7 +18,7 @@ comments: true
 sticky: true
 heroImage: /イジメ/イジメ.jpeg
 showHeroImage: true
-japaneseTitle: 汚れちまった悲しみに
+japaneseTitle: 機能不全家族
 japaneseDescription: 機能不全家族、イジメ、ドメスティック・ヴァイオレンス、児童虐待、そして犯罪と…。
 japaneseBody: |-
   僕は7歳の時に初めて人を刃物で刺した。
