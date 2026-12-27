@@ -11,6 +11,7 @@ tags:
   - Child Abuse
 series:
   - Photograph
+  - the loss of a child
 comments: true
 heroImage: /images/portfolio/raia.jpg
 showHeroImage: true
