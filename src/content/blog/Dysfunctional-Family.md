@@ -14,6 +14,7 @@ categories:
   - Dysfunctional Family
 series:
   - Dysfunctional Family
+  - Bullying
 comments: true
 heroImage: /イジメ/イジメ.jpeg
 showHeroImage: true
