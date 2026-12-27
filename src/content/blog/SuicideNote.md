@@ -21,6 +21,8 @@ blogmuraBanner2: mental
 blogmuraBanner3: general
 ---
 
+日本語で読みたい方は「日本語」のボタンを押してください。
+
 ## Thought Experiment
 
 Just as a thought experiment, okay?
