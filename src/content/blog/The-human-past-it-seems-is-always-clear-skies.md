@@ -11,6 +11,7 @@ tags:
   - Adult Children
 series:
   - Dysfunctional Families
+  - Minority
 comments: true
 heroImage: /機能不全家族/安吾.jpeg
 showHeroImage: true
@@ -58,6 +59,8 @@ japaneseBody: |
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 ---
+
+日本語で読みたい方は「日本語」のボタンを押してください。
 
 ## The human past, it seems, is always clear skies
 
