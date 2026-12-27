@@ -62,6 +62,9 @@ japaneseBody: |
   現実など解釈の蓄積による虚構でしかないが、子供の死は解釈の余地など微塵もなく、暴力的な純粋さであたりまえのように、眼前に「死」という即物的な事実（らしきもの）を叩きつける。
   どれだけ時間が経とうが、あとから解釈を付加しようが、僕の子供は間違いなく死んだことになる。
 
+  たぶんね。
+  たぶんだ。
+
   急性硬膜下血腫で腫れ上がった頭で、99％助かることはないと医師に宣告され、ICUで植物状態のまま排泄だけは機械的にし、最後の力を振り絞って5日間生きたが、5日後に静かに、ゆっくりと心肺機能を停止させ安楽の眠りについた。
   その死に際にも捜査一課の刑事が三人、無関係な他人のクセに立ち会う。
   子供の死を前に、僕も含む容疑者候補たちがどのような反応を示すのかを確認するためにだ。
@@ -116,11 +119,12 @@ Even so, the First Investigation Division and the prosecutors came all the way f
 
 I still just wanted to forget, so I kept ignoring the court's notices. Then one day, when a police officer stopped me for questioning in Tokyo, he told me, "Hey, pal, there's a nationwide warrant out for you." If you refuse to appear as a prosecution witness, you face criminal penalties such as a fine, or you can be taken in by force under what is called a court-ordered bring-in. That is how binding this "duty" is. I had no choice but to go back to Osaka and appear in court.
 
-Before the hearing, I went through detailed preparations with the prosecutors, who wanted testimony that would lead to the conclusion that the defendant was unquestionably "the culprit." I finished the rehearsal. Then came the real thing. In Courtroom 101, the largest in the Osaka District Court, packed with media and spectators, I betrayed what I had rehearsed with the prosecutors and testified: "The defendant never intentionally killed the child."
-
-I did so because, putting together what the First Investigation Division and the prosecutors had told me, I judged that the evidence was, by any measure, insufficient.
+Before the hearing, I went through detailed preparations with the prosecutors, who wanted testimony that would lead to the conclusion that the defendant was unquestionably "the culprit." I finished the rehearsal. Then came the real thing. In Courtroom 101, the largest in the Osaka District Court, packed with media and spectators, I betrayed what I had rehearsed with the prosecutors and testified: "The defendant never intentionally killI did so because, putting together what the First Investigation Division and the pred the child."osecutors had told me, I judged that the evidence was, by any measure, insufficient.
 
 Still, however one interprets it, the fact that my child died is beyond dispute. Reality is nothing but a fiction built from accumulated interpretations, yet a child's death leaves not the slightest room for interpretation. With a violent purity, as if it were the most natural thing in the world, it slams before your eyes the blunt fact (or something like a fact) of "death." No matter how much time passes, no matter what interpretations are added afterward, my child is, without any doubt, dead.
+
+I guess so.\
+Yeah... I guess it is.
 
 With a head swollen from an acute subdural hematoma, my child was declared by the doctors to have a 99 percent chance of not surviving. In the ICU, in a vegetative state, with only excretion continuing mechanically, my child used the last of their strength to live for five days. Five days later, quietly and slowly, heart and lungs came to a stop, and my child fell into a peaceful sleep.
 
