@@ -8,7 +8,7 @@ description: |+
 
 date: '2026-12-05'
 draft: false
-tags:
+series:
   - Bullying
 comments: true
 heroImage: /Blog/いじめ.jpeg
