@@ -120,21 +120,22 @@ import { TinaCloudAuthProvider } from 'tinacms';
   }
 
   const state = window as Window & { __nexusTinaAdmin?: boolean };
-  const adminWindow = window as Window & { __nexusBlogMutation?: (kind: string, pathname: string, sticky: boolean) => Promise<void> };
-  const BLOG_FIELDS = `headerKicker heroImagePosition tocVisibility title description date draft tags categories series comments sticky heroImage showHeroImage japaneseUrl japaneseTitle japaneseDescription japaneseBody sidebar { enable toc relatedPosts } body`;
-  const BLOG_KEYS = ["headerKicker", "heroImagePosition", "tocVisibility", "title", "description", "date", "draft", "tags", "categories", "series", "comments", "sticky", "heroImage", "showHeroImage", "japaneseUrl", "japaneseTitle", "japaneseDescription", "japaneseBody", "sidebar", "body"];
+  const adminWindow = window as Window & { __nexusBlogMutation?: (kind: string, pathname: string, sticky: boolean, articleFile?: string) => Promise<void> };
+  const BLOG_FIELDS = `originalLanguage headerKicker heroImagePosition tocVisibility title description date draft tags categories series comments sticky heroImage showHeroImage japaneseUrl japaneseTitle japaneseDescription japaneseBody blogmuraBanner blogmuraBanner2 blogmuraBanner3 blogmuraShowEnglish sidebar { enable toc relatedPosts } body`;
+  const BLOG_KEYS = ["originalLanguage", "headerKicker", "heroImagePosition", "tocVisibility", "title", "description", "date", "draft", "tags", "categories", "series", "comments", "sticky", "heroImage", "showHeroImage", "japaneseUrl", "japaneseTitle", "japaneseDescription", "japaneseBody", "blogmuraBanner", "blogmuraBanner2", "blogmuraBanner3", "blogmuraShowEnglish", "sidebar", "body"];
   const activeMutations = new Set<string>();
   function canonicalBlogValue(value: unknown): string {
     return JSON.stringify(value, (_key, item) => item && typeof item === "object" && !Array.isArray(item) ? Object.fromEntries(Object.keys(item).sort().map(key => [key, item[key]])) : item);
   }
-  adminWindow.__nexusBlogMutation = async (kind, pathname, sticky) => {
+  adminWindow.__nexusBlogMutation = async (kind, pathname, sticky, articleFile) => {
     const user = await provider.getUser();
     if (!user || !(await isNexusOwner(user))) throw new Error("Administrator login required");
-    const slug = new RegExp("^/blog/([^/]+)/?$").exec(pathname)?.[1];
+    const slug = /^\/blog\/([^/]+)(?:\/ja)?\/?$/.exec(pathname)?.[1];
     if (!slug) throw new Error("Invalid article path");
     const decodedSlug = decodeURIComponent(slug);
     if (!/^[a-zA-Z0-9_-]+$/.test(decodedSlug)) throw new Error("Invalid article slug");
-    const relativePath = decodedSlug + ".md";
+    const relativePath = articleFile ?? decodedSlug + ".md";
+    if (!/^[a-zA-Z0-9_-]+\.md$/.test(relativePath)) throw new Error("Invalid article filename");
     if (!["delete", "pin", "draft"].includes(kind)) throw new Error("Unsupported action");
     if (activeMutations.has(relativePath)) throw new Error("An update is already in progress");
     activeMutations.add(relativePath);

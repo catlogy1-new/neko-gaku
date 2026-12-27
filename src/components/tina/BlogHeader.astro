@@ -51,6 +51,7 @@ const position = data?.heroImagePosition === "below-title" ? "below-title" : "ab
     showHeroImage={data.showHeroImage ?? true}
     heroImagePosition={position}
     kicker={data.headerKicker?.trim() || undefined}
+    blogAdminFile={`${slug}.md`}
     pathname={`/blog/${slug}/`}
     showPageView={true}
   />

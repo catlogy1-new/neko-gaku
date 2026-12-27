@@ -19,6 +19,7 @@ interface Props {
   isTinaPreview?: boolean;
   originalLanguage?: 'en' | 'ja';
   sticky?: boolean;
+  blogAdminFile?: string;
   date?: Date;
   wordCount: number;
   readingTime: string;
@@ -44,6 +45,7 @@ const {
   isTinaPreview = false,
   originalLanguage = 'en',
   sticky = false,
+  blogAdminFile,
   date,
   wordCount,
   readingTime,
@@ -84,9 +86,11 @@ const languageHref = hasJapaneseTranslation && languageMatch
     ? `${basePath}/blog/${languageMatch[1]}/`
     : `${basePath}/blog/${languageMatch[1]}/ja/`
   : undefined;
-const blogArticleId = /^\/blog\/([^/]+)\/?$/.exec(pathname)?.[1];
-const tinaEditHref = blogArticleId
-  ? `${basePath}/admin/index.html#/collections/edit/blog/${encodeURIComponent(blogArticleId)}`
+const adminBlogFile = blogAdminFile &&
+  /^[a-zA-Z0-9_-]+\.md$/.test(blogAdminFile)
+  ? blogAdminFile : undefined;
+const tinaEditHref = adminBlogFile
+  ? `${basePath}/admin/index.html#/collections/edit/blog/~/${encodeURIComponent(adminBlogFile.slice(0, -3))}`
   : `${basePath}/admin/index.html#/collections/blog`;
 ---
 
@@ -207,6 +211,7 @@ const tinaEditHref = blogArticleId
             <div
   class="editorial-controls"
   data-editorial-controls
+  data-nexus-blog-file={adminBlogFile}
   data-ja-title={japaneseTitle}
   data-ja-description={japaneseDescription}
   data-editor-href={`${basePath}/admin/#/~${pathname}`}
@@ -2656,7 +2661,15 @@ const tinaEditHref = blogArticleId
         event.preventDefault();
         event.stopPropagation();
 
-        if (!['localhost', '127.0.0.1'].includes(window.location.hostname) && window.__nexusTinaAdmin !== true) return;
+        if (!['localhost', '127.0.0.1'].includes(window.location.hostname) && window.__nexusTinaAdmin !== true) {
+          showToast("Administrator login required", true);
+          return;
+        }
+        const relativePath = adminAction.closest('[data-editorial-controls]')?.dataset.nexusBlogFile;
+        if (!relativePath) {
+          showToast("Article file unavailable", true);
+          return;
+        }
 
         const kind = adminAction.dataset.nexusAdminAction;
         if (kind === "edit") {
@@ -2667,7 +2680,7 @@ const tinaEditHref = blogArticleId
         if (kind === "draft" && !window.confirm("Revert this article to draft?")) return;
         try {
           if (typeof window.__nexusBlogMutation !== "function") throw new Error("Admin connection unavailable");
-          await window.__nexusBlogMutation(kind, window.location.pathname, adminAction.dataset.nexusSticky !== "true");
+          await window.__nexusBlogMutation(kind, window.location.pathname, adminAction.dataset.nexusSticky !== "true", relativePath);
           showToast("Saved successfully. Changes will appear after deployment.");
           if (kind === "pin") {
             const pinned = adminAction.dataset.nexusSticky !== "true";

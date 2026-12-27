@@ -159,6 +159,9 @@ const hasToc = shouldRenderToc && tocItemCount >= 2;
 
 const allBlogPosts = await getCollection('blog', ({ data }) => !data.draft);
 const currentBlogPost = isBlogPost ? (post as CollectionEntry<'blog'>) : undefined;
+const blogAdminFile = currentBlogPost?.filePath
+  ?.replace(/\\/g, '/')
+  .match(/(?:^|\/)src\/content\/blog\/([a-zA-Z0-9_-]+\.md)$/)?.[1];
 const seriesContext = isBlogPost
   ? getSeriesContext(currentBlogPost!, allBlogPosts, rawSeries[0])
   : undefined;
@@ -262,6 +265,7 @@ const hasSidebar = false;
             variant={props.headerVariant}
             kicker={props.headerKicker ?? (post.data.headerKicker?.trim() || undefined)}
             note={props.headerNote}
+            blogAdminFile={blogAdminFile}
             pathname={Astro.url.pathname}
             showPageView={isBlogPost}
           />
@@ -287,6 +291,7 @@ const hasSidebar = false;
             variant={props.headerVariant}
             kicker={props.headerKicker ?? (post.data.headerKicker?.trim() || undefined)}
             note={props.headerNote}
+            blogAdminFile={blogAdminFile}
             pathname={Astro.url.pathname}
             showPageView={isBlogPost}
           />

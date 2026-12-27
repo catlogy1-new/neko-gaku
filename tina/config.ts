@@ -1229,6 +1229,12 @@ export default defineConfig({
             ],
           },
           {
+            type: "boolean",
+            name: "blogmuraShowEnglish",
+            label: "Legacy Blogmura English setting",
+            ui: { component: "hidden" },
+          },
+          {
             type: "object",
             name: "sidebar",
             label: "Sidebar",
