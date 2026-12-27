@@ -7,6 +7,9 @@ description: |
   Mental Illness and Crime
 date: '2026-12-22'
 draft: false
+tags:
+  - Bullying
+  - Mental Health
 series:
   - Mental Health
   - Bullying
