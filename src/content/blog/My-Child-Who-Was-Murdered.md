@@ -13,7 +13,7 @@ comments: true
 heroImage: /images/portfolio/raia.jpg
 showHeroImage: true
 japaneseTitle: 殺された子供
-japaneseDescription: 世界中の誰も同じ経験をしないことを祈ります
+japaneseDescription: 世界中の誰もが同じ経験をしないことを祈ります
 japaneseBody: |
   僕は自分で納得できる写真はほぼないが、もし一枚選べと言われたらこれだろうな。
   便宜上「写真」という言葉を使うが、これは人に見せるべき種類のものでもなければ、「作品」でも「表現」でもない、ましてや「写真」でもない。
