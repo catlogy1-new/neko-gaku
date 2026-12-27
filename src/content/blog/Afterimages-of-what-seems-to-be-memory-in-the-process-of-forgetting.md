@@ -1,5 +1,4 @@
 ---
-blogmuraShowEnglish: true
 title: 'Afterimages of what seems to be memory, in the process of forgetting'
 headerKicker: Uncertain Afterimage
 tocVisibility: 'off'
@@ -15,7 +14,7 @@ categories:
 series:
   - drugaddiction
 comments: true
-sticky: true
+sticky: false
 heroImage: /Drag/あゝ、荒野.jpg
 heroImagePosition: above-kicker
 japaneseTitle: 忘却の過程における記憶らしきものの残像
@@ -63,6 +62,7 @@ japaneseBody: |+
 blogmuraBanner: drug
 blogmuraBanner2: psychiatry
 blogmuraBanner3: mental
+blogmuraShowEnglish: true
 ---
 
 日本語で読みたい方は「日本語」のボタンを押してください。
