@@ -1,4 +1,5 @@
 ---
+blogmuraShowEnglish: true
 title: Bullying（いじめ）
 headerKicker: Revenge
 tocVisibility: 'on'
@@ -104,8 +105,11 @@ japaneseBody: |-
 blogmuraBanner: mental
 blogmuraBanner2: psychiatry
 blogmuraBanner3: general
-blogmuraShowEnglish: true
 ---
+
+日本語で読みたい方は「日本語」ボタンを押してください。
+
+***
 
 I was a severely bullied kid. When I was seven, I stabbed two of my bullies with a knife to get revenge.
 
