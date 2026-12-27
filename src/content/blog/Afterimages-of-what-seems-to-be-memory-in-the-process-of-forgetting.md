@@ -14,7 +14,7 @@ categories:
 series:
   - drugaddiction
 comments: true
-sticky: false
+sticky: true
 heroImage: /Drag/あゝ、荒野.jpg
 heroImagePosition: above-kicker
 japaneseTitle: 忘却の過程における記憶らしきものの残像
