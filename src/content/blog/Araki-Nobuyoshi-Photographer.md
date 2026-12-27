@@ -13,7 +13,7 @@ categories:
   - Photographs
   - Photographers
 series:
-  - Photographs
+  - Photograph
 comments: true
 heroImage: /images/IMG_1692.JPG
 japaneseTitle: Reading Kotaro Iizawa's "Should Araki Be Killed?"
