@@ -8,6 +8,8 @@ description: |+
 
 date: '2026-12-05'
 draft: false
+tags:
+  - Bullying
 series:
   - Bullying
 comments: true
