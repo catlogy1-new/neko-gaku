@@ -9,6 +9,8 @@ draft: false
 tags:
   - Grief Care
   - Child Abuse
+series:
+  - Photograph
 comments: true
 heroImage: /images/portfolio/raia.jpg
 showHeroImage: true
