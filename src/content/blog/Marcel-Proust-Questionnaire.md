@@ -1,13 +1,17 @@
 ---
+blogmuraShowEnglish: true
 title: Marcel Proust Questionnaire
 headerKicker: Self-Talk
 tocVisibility: 'off'
 description: Why not give it a try to pass the time?
-date: '2026-12-08'
+date: '2026-12-20'
 draft: false
 tags:
   - Literature
+series:
+  - Literature
 comments: true
+sticky: false
 heroImage: /Blog/ダウンロード.png
 showHeroImage: true
 japaneseTitle: マルセル・プルーストの質問表
@@ -171,7 +175,6 @@ japaneseBody: |-
 blogmuraBanner: psychiatry
 blogmuraBanner2: mental
 blogmuraBanner3: general
-blogmuraShowEnglish: true
 ---
 
 ## Do you know the Marcel Proust Questionnaire?
@@ -189,132 +192,133 @@ I do it regularly, and this time was the first in about ten years. Not much has 
 
 ### Answering the Marcel Proust Questionnaire
 
-＜1. The principal features of my character＞
+**＜1. The principal features of my character＞**
 
 Immoral and devoid of ethics.
 
-＜2. The qualities I most like in a man＞
+**＜2. The qualities I most like in a man＞**
 
 None.
 
-＜3. The qualities I most like in a woman＞
+**＜3. The qualities I most like in a woman＞**
 
 None.
 
-＜4. What I most appreciate in my friends＞
+**＜4. What I most appreciate in my friends＞**
 
 That they can't quite fall all the way into depravity.
 
-＜5. My main fault＞
+**＜5. My main fault＞**
 
 Every so often, I get tossed around by common sense, morality, and social norms.
 
-＜6. My favorite occupation＞
+**＜6. My favorite occupation＞**
 
 Arranging "Iro ha ni ho he to" at random across a blank space, building a warped, hollow cathedral.
 
-＜7. My idea of happiness＞
+**＜7. My idea of happiness＞**
 
 To go to prison at least one more time.
 
-＜8. My idea of perfect happiness＞
+**＜8. My idea of perfect happiness＞**
 
 Children all over the world smiling.
 
-＜9. What is my greatest misfortune?＞
+**＜9. What is my greatest misfortune?＞**
 
 Seeing the anxious faces of children.
 
-＜10. What I would like to be＞
+**＜10. What I would like to be＞**
 
 I don't want to be anything.
 
-＜11. If you died and could be reborn as a person or a thing, what would you like to be?＞
+**＜11. If you died and could be reborn as a person or a thing, what would you like to be?＞**
 
 Myself, once more.
 
-＜12. My favorite color＞
+**＜12. My favorite color＞**
 
 None.
 
-＜13. My favorite flower＞
+**＜13. My favorite flower＞**
 
 The nameless wildflowers by the roadside that catch my eye now and then.
 
-＜14. My favorite bird＞
+**＜14. My favorite bird＞**
 
 The kingfisher.
 
-＜15. My favorite prose writers＞
+**＜15. My favorite prose writers＞**
 
 Ango Sakaguchi.
 
-＜16. My favorite poet＞
+**＜16. My favorite poet＞**
 
 Lautréamont.
 
-＜17. My hero in fiction＞
+**＜17. My hero in fiction＞**
 
 Icarus.\
-(Raymond Queneau, The Flight of Icarus)
+(Raymond Queneau, "The Flight of Icarus”)
 
-＜18. My favorite heroine in fiction＞
+**＜18. My favorite heroine in fiction＞**
 
-Sofya Semyonovna Marmeladova (Sonya), "Crime and Punishment.”
+Sofya Semyonovna Marmeladova (Sonya)\
+（Fyodor Dostoevsky "Crime and Punishment.”）
 
-＜19. My favorite composer＞
+**＜19. My favorite composer＞**
 
 Aphex Twin.
 
-＜20. My favorite painter＞
+**＜20. My favorite painter＞**
 
 Takato Yamamoto.
 
-＜21. My heroine in real life＞
+**＜21. My heroine in real life＞**
 
 None.
 
-＜22. My heroine in history＞
+**＜22. My heroine in history＞**
 
 Malka Zimetbaum (commonly known as Mala Zimetbaum).
 
-＜23. What is your most distinguishing characteristic?＞
+**＜23. What is your most distinguishing characteristic?＞**
 
 At the very least, I'm not the kind of person who would write an answer to this question.
 
-＜24. What I hate most＞
+**＜24. What I hate most＞**
 
 Identity.
 
-＜25. The historical figure I despise most＞
+**＜25. The historical figure I despise most＞**
 
 Francis Galton.
 
-＜26. The military feat I admire most＞
+**＜26. The military feat I admire most＞**
 
 The Siege of Padua.
 
-＜27. The reform I admire most＞
+**＜27. The reform I admire most＞**
 
 Feminism.
 
-＜28. The natural gift I'd most like to have＞
+**＜28. The natural gift I'd most like to have＞**
 
 None.
 
-＜29. How I would like to die＞
+**＜29. How I would like to die＞**
 
 Vanishing like a fallen leaf blown away by the wind.
 
-＜30. My present state of mind＞
+**＜30. My present state of mind＞**
 
 Just the right amount of mad.
 
-＜31. The faults for which I have most tolerance＞
+**＜31. The faults for which I have most tolerance＞**
 
 Every conceivable failure that might arise along the way in taking on a new challenge.
 
-＜32. My motto＞
+**＜32. My motto＞**
 
 As if I'd have one.
 
