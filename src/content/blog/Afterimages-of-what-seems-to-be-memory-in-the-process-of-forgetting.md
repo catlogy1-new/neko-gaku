@@ -1,6 +1,6 @@
 ---
 title: PTSD and Addiction as Self-Harm
-headerKicker: Drug Addiction / Self-Harm / Trauma
+headerKicker: Drug Addiction / Self-Harm / PTSD
 tocVisibility: 'off'
 description: Drug addiction and self-harm
 date: '2025-10-18'
@@ -67,7 +67,7 @@ blogmuraShowEnglish: true
 
 日本語で読みたい方は「日本語」のボタンを押してください。
 
-## Yeah. This is another piece of rubbish, too.
+## Fucking Fragments of Memory
 
 I did meth for 18 years, but not the way most people do. I only used it once every six months, or even less often. A gap of a year was normal.
 
