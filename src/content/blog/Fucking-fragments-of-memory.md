@@ -1,6 +1,5 @@
 ---
-blogmuraShowEnglish: true
-title: Fucking fragments of memory
+title: The Death of a Child
 headerKicker: the loss of a child
 description: An illusion flickering before my eyes
 date: '2026-11-23'
@@ -12,7 +11,7 @@ series:
   - the loss of a child
 comments: true
 heroImage: /images/らいあ.jpeg
-japaneseTitle: クソったれた記憶の断片
+japaneseTitle: 子どもの死
 japaneseDescription: 眼前で揺れ続ける幻影と
 japaneseBody: |-
   産まれたての赤ん坊は、形容する言葉が見当たらない特別な存在だ。
@@ -42,6 +41,7 @@ japaneseBody: |-
 blogmuraBanner: mental
 blogmuraBanner2: general
 blogmuraBanner3: psychiatry
+blogmuraShowEnglish: true
 ---
 
 日本語で読みたい方は「日本語」のボタンを押してください。
