@@ -1,6 +1,6 @@
 ---
-title: 'Afterimages of what seems to be memory, in the process of forgetting'
-headerKicker: Uncertain Afterimage
+title: PTSD and Addiction as Self-Harm
+headerKicker: Drug Addiction / Self-Harm / Trauma
 tocVisibility: 'off'
 description: Drug addiction and self-harm
 date: '2025-10-18'
@@ -17,8 +17,8 @@ comments: true
 sticky: true
 heroImage: /Drag/あゝ、荒野.jpg
 heroImagePosition: above-kicker
-japaneseTitle: 忘却の過程における記憶らしきものの残像
-japaneseDescription: PTSDと自傷とドラッグ
+japaneseTitle: PTSDと自傷としての薬物依存症
+japaneseDescription: 自傷と薬物依存症
 japaneseBody: |+
   僕は18年間覚醒剤依存症だったが、普通とは違う使い方で、半年からそれ以上の頻度でしか覚醒剤を使用しなかった。
   一年くらい使用しないのも普通だ。
