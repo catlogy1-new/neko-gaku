@@ -20,6 +20,9 @@ heroImagePosition: above-kicker
 japaneseTitle: PTSDと自傷としての薬物依存症
 japaneseDescription: 自傷と薬物依存症
 japaneseBody: |+
+  タイトル、URL、KICKR等を変更。
+  ＿＿＿＿＿＿＿＿＿＿＿＿＿
+
   僕は18年間覚醒剤依存症だったが、普通とは違う使い方で、半年からそれ以上の頻度でしか覚醒剤を使用しなかった。
   一年くらい使用しないのも普通だ。
 
@@ -65,6 +68,7 @@ blogmuraBanner3: mental
 blogmuraShowEnglish: true
 ---
 
+⚠️Changed the title, URL, KICKR, etc.
 
 日本語で読みたい方は「日本語」のボタンを押してください。
 
