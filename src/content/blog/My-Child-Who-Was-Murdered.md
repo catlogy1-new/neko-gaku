@@ -102,46 +102,77 @@ blogmuraBanner3: psychiatry
 
 ## A case of fatal child abuse
 
-\
-There is hardly a single photograph of mine that satisfies me, but if I were told to choose just one, it would probably be this. I use the word "photograph" purely for convenience. This is not the kind of thing that ought to be shown to people. It is not a "work," nor "expression," and still less a "photograph."
+There is hardly a single photograph of mine that satisfies me, but if I were told to choose just one, it would probably be this.\
+I use the word “photograph” purely for convenience. This is not the kind of thing that ought to be shown to people. It is not a “work,” nor “expression,” and still less a “photograph.”
 
-This is a scene at Yamaki, an offal grill that stood in Kamagasaki, Osaka, the largest slum in Japan. The woman giving the finger is a Korean woman I met for the first time that day, and the baby laughing at her finger is my child, three months old at the time.
+This is a scene at Yamaki, an offal grill that stood in Kamagasaki, Osaka, the largest slum in Japan.\
+The middle-aged woman giving the finger is a Korean I met for the first time that day, and the baby laughing at her finger is my child.
 
-For a three-month-old, my child had strikingly well-defined features. The Korean woman said, "I've never seen such a cute baby!" and asked, "Let me hold the baby." When I let her, the other customers at Yamaki started fighting over my child: "Let me hold the kid too!" "I'm next!" This is that scene.
+My child was three months old at the time.\
+For a three-month-old, my child had strikingly well-defined features, so this Korean woman said, “I’ve never seen such a cute baby!” and asked to hold my child. When I let her, the other customers at Yamaki started fighting over my child: “Let me hold the kid too!” “I’m next!”
 
-I will say it again: this is nothing so vulgar as a "photograph." I don't even remember pressing the shutter. It is nothing more than a residue of memory that somehow remained in the course of my encounters with Others, with minorities.
+This is that scene.\
+I will say it again: this is nothing so vulgar as a “photograph.”\
+I don’t even remember pressing the shutter.\
+It is nothing more than a residue of memory that somehow remained in the course of my encounters with Others, with minorities.
 
-Three months old, looking at someone giving the finger and cackling with delight: that is so like my child. My child laughed a lot. Never once cried at night. Would wake up around six in the morning without any help and lie there alone, laughing out loud. It was that laughter that used to wake me, the parent.
+Three months old, looking at someone giving the finger and cackling with delight: that is so like my child.\
+My child laughed a lot.\
+Never once cried at night. Would wake up around six in the morning without any help and lie there alone, laughing out loud.\
+It was that laughter that used to wake me, the parent.
 
 One month after this, my child was killed. (A case of fatal child abuse.)
 
-The media reported it day after day, turning it into entertainment, and at first I too was treated as a potential suspect and repeatedly grilled by the First Investigation Division of the Osaka Prefectural Police. To be questioned as a "murder suspect" while in the depths of despair over my own child's death was nothing but cruel agony. If I had to describe it, it was "a hell like being burned alive at the stake, endlessly." More than once I lost my temper in the middle of an interrogation and walked out.
+The media reported it day after day, turning it into entertainment, and at first I too was treated as a potential suspect and repeatedly grilled by the First Investigation Division of the Osaka Prefectural Police Headquarters.\
+To be questioned as a “murder suspect” while in the depths of despair over my own child’s death was nothing but cruel agony. If I had to describe it, it was “a hell of being burned alive at the stake, endlessly.”\
+More than once I lost my temper in the middle of an interrogation and walked out.
 
-Eventually I was removed from the list of suspects and became a bereaved family member, and then a new round of interviews began, this time as next of kin. When all of that was finally over, I wanted to forget everything, so I moved to Tokyo and threw myself into work like a madman in a new place.
+Eventually I was removed from the list of suspects and became a bereaved family member, and then a new round of interviews began, this time as next of kin.\
+When all of that was finally over, I wanted to forget everything, so I moved to Tokyo and threw myself into work like a madman in a new place.\
+Even so, the First Investigation Division of the Prefectural Police and the prosecutors came all the way from Osaka to Tokyo.
 
-Even so, the First Investigation Division and the prosecutors came all the way from Osaka to Tokyo. I was interviewed as a witness for the prosecution, and as a witness for the prosecution I had to appear at the defendant's first trial hearing. This was not voluntary. It was a duty as a citizen, and it could not be refused.
+I was interviewed as a witness for the prosecution, and as a witness for the prosecution I had to appear at the defendant’s first trial hearing.\
+This was not voluntary. It was a duty as a citizen, and it could not be refused.\
+Even so, I still just wanted to forget, so I kept ignoring the court’s notices.
 
-I still just wanted to forget, so I kept ignoring the court's notices. Then one day, when a police officer stopped me for questioning in Tokyo, he told me, "Hey, pal, there's a nationwide warrant out for you." If you refuse to appear as a prosecution witness, you face criminal penalties such as a fine, or you can be taken in by force under what is called a court-ordered bring-in. That is how binding this "duty" is. I had no choice but to go back to Osaka and appear in court.
+Then one day, when a police officer stopped me for questioning in Tokyo, he told me, “Hey, pal, there’s a nationwide warrant out for you.”\
+If you refuse to appear as a prosecution witness, you face criminal penalties such as a fine, or you can be taken in by force under what is called a court-ordered bring-in.\
+That is how binding this “duty” is.
 
-Before the hearing, I went through detailed preparations with the prosecutors, who wanted testimony that would lead to the conclusion that the defendant was unquestionably "the culprit." I finished the rehearsal. Then came the real thing. In Courtroom 101, the largest in the Osaka District Court, packed with media and spectators, I betrayed what I had rehearsed with the prosecutors and testified: "The defendant never intentionally killI did so because, putting together what the First Investigation Division and the pred the child."osecutors had told me, I judged that the evidence was, by any measure, insufficient.
+I had no choice but to go back to Osaka and appear in court.\
+Before the hearing, I went through detailed preparations with the prosecutors, where I was asked to give testimony that would steer things toward the conclusion that the defendant was unquestionably “the culprit.”
 
-Still, however one interprets it, the fact that my child died is beyond dispute. Reality is nothing but a fiction built from accumulated interpretations, yet a child's death leaves not the slightest room for interpretation. With a violent purity, as if it were the most natural thing in the world, it slams before your eyes the blunt fact (or something like a fact) of "death." No matter how much time passes, no matter what interpretations are added afterward, my child is, without any doubt, dead.
+I finished the rehearsal. Then came the real thing. In Courtroom 101, the largest in the Osaka District Court, packed with media and spectators, I betrayed what I had rehearsed with the prosecutors and testified: “The defendant by no means intentionally killed the child.”\
+I did so because, putting together what the First Investigation Division and the prosecutors had told me, I judged that the evidence was, by any measure, insufficient.
 
-I guess so.\
-Yeah... I guess it is.
+Still, however one interprets it, the fact that my child died is beyond dispute.\
+Reality is nothing but a fiction built from accumulated interpretations, yet a child’s death leaves not the slightest room for interpretation. With a violent purity, as if it were the most natural thing in the world, it slams before your eyes the blunt fact (or something like a fact) of “death.”\
+No matter how much time passes, no matter what interpretations are added afterward, my child is, without any doubt, dead.
 
-With a head swollen from an acute subdural hematoma, my child was declared by the doctors to have a 99 percent chance of not surviving. In the ICU, in a vegetative state, with only excretion continuing mechanically, my child used the last of their strength to live for five days. Five days later, quietly and slowly, heart and lungs came to a stop, and my child fell into a peaceful sleep.
+Probably, anyway.\
+Probably.
 
-Even at that deathbed, three detectives from the First Investigation Division, total strangers with no business being there, were present. They were there to see how the potential suspects, myself included, would react to a child's death.
+With a head swollen from an acute subdural hematoma, my child was declared by the doctors to have a 99 percent chance of not surviving. In the ICU, in a vegetative state, with only excretion continuing mechanically, my child used the last of their strength to live for five days. Five days later, quietly and slowly, heart and lungs came to a stop, and my child fell into a peaceful sleep.\
+Even at that deathbed, three detectives from the First Investigation Division were present, even though they were strangers with no business being there.\
+They were there to see how the potential suspects, myself included, would react to a child’s death.
 
-The moment my child died, the woman who would later become "the culprit" was sobbing. I did not cry. I had already used up all my tears before my child died, because I was the only one who had visited again and again while my child lay in a vegetative state.
+The moment my child died, the woman who would later become “the culprit” was sobbing, but I did not cry.\
+I had already used up all my tears before my child died.\
+That is because I was the only one who had visited again and again while my child lay in a vegetative state.
 
-The only words I said in front of the detectives at the moment of death were, "That's good." I didn't want detectives to hear the rest, so without voicing it, I spoke in my heart to my child, already asleep in another world: "You can finally rest. You didn't have to try so hard."
+The only words I said in front of the detectives at the moment my child died were, “I’m glad.”\
+I didn’t want the detectives to hear, so without saying it aloud, I spoke in my heart to my child, already asleep in another world: “You can finally rest. You didn’t have to try so hard.”
 
-I have experienced all sorts of things: bullying, abuse, domestic violence, mental illness, developmental disorders, crime, juvenile detention, prison, founding a company... But none of that amounts to much. You can feel free to make use of prison as casually as you would a business hotel. I think it's fine to experience anything and everything, but the one thing you should absolutely never experience is facing the death of your own child.
+I have experienced all sorts of things: bullying, abuse, domestic violence, mental illness, developmental disorders, crime, juvenile detention, prison, founding a company… But none of that amounts to much. You can feel free to make use of prison as casually as you would a business hotel.\
+I think it’s fine to experience anything and everything, but the one thing you should absolutely never experience is facing the death of your own child.
 
-I will say it as many times as it takes: confronting the death of your own child is the greatest violence that can be done to a human being. The thing called "emotion" evaporated. I seem to be laughing, but I am not laughing. I seem to be angry, but I am not angry... It will probably never come back.
+I will say it as many times as it takes: confronting the death of your own child is the greatest violence that can be done to a human being.
 
-Even now, young lives are being taken by war every day around the world. I will say it without any shame, and without any grown-up restraint:
+The thing called “emotion” evaporated.\
+I seem to be laughing, but I am not laughing. I seem to be angry, but I am not angry… It will probably never come back.
 
-"No to war."
+Even now, young lives are being taken by war every day around the world.\
+I will say it without any shame.\
+And I will say it without any grown-up restraint.
+
+“No to war.”
