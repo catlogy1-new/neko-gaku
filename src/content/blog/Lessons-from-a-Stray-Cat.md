@@ -112,3 +112,97 @@ blogmuraBanner2: psychiatry
 blogmuraBanner3: photo
 ---
 
+日本語で読みたい方は「日本語」ボタンを押してください。
+
+***
+
+\
+This is a rare photo.\
+My sister sent it to me.
+
+It shows cats my family had taken in, all sleeping together.
+
+These are cats we picked up from around my early elementary school years to about junior high.\
+We had dogs too.
+
+In total, we took in and raised 16 abandoned cats.
+
+We were a typical poor single-mother household, but whenever my mother, my sister, or I, the three of us, found an abandoned dog or cat, we would bring it home. So ever since I was a little kid, living alongside animals was just normal to me.\
+There's a rule that the poorer people are, the more likely they are to take in abandoned cats.
+
+When I was little, especially, I was bullied and had no friends, so the cats were my only friends.\
+So it never felt like we were "keeping" them. They were simply our family.
+
+As for what makes this photo so rare: the black-and-white striped cat sleeping in the middle of it. Her name was "Mimi."
+
+I think I was in about the first grade... My mother, my sister, and I had fled from my biological father, a yakuza and a violent drunk, and were living in hiding in a small apartment. That's when Mimi showed up.\
+She was a tiny thing, only about two or three weeks old, but incredibly smart and friendly, and she naturally became part of our family.
+
+From then on, we were always together.
+
+Later, my yakuza father found us, and we fled in the night again and again, but Mimi always fled with us and came along.\
+There's a saying that "cats grow attached to the house, not to people," but that's a complete lie.
+
+Because we were always fleeing in the night, I kept changing schools and hardly ever went to elementary school, so naturally I couldn't do schoolwork or anything else at all.
+
+At night, my yakuza father would get drunk and smash in the front doors of my classmates' homes, so of course I didn't have a single friend, and at school I was thoroughly bullied by everyone, to the point that I soiled myself.
+
+Every day, after being bullied by everyone, I would walk out of the school gate thinking, "I've really had enough of this," and there would be Mimi, waiting in front of the gate, every single day.
+
+Rainy days and snowy days alike, she sat neatly in front of the school gate, waiting.
+
+Due to family circumstances, I was attending a school outside our district, so it was about 2 km from home.\
+Every day she waited for me to come out of school, and the moment she saw me, she would spring up, and the two of us would walk home together.
+
+The story of Hachiko, the faithful dog, is famous, but cats do that too.
+
+When we got home, Mimi, my sis, and I, the three of us, would play until my mother got back from work.\
+We played for real, sometimes we fought, we ate together... To this day, I don't understand what "pet" means.\
+We were just ordinary siblings.
+
+Whenever I thought, "Huh? Mimi's not here," I would go outside and call, "Mimi!" She would come running from somewhere far off, jump all the way up to my chest, and lick my face like crazy.
+
+When I was keeping a praying mantis, she caught one somewhere, carried it gently in her mouth so it wouldn't die, and quickly handed it to me.
+
+She was an extraordinarily smart cat, smart enough to understand a little human language, but she had a jealous streak... Or rather than jealousy, maybe it was pride: "I've been in this house the longest."\
+After all, she absolutely would not accept any animal that came to our home after her, whether cats, dogs, or birds.\
+She would threaten the newcomers and never tried to get along with them.
+
+This photo is a rare one because it shows her when she had grown old, had let go of that kind of pride, and was sleeping together with everyone.
+
+Around that time, I was being held in a juvenile prison. When I got out, went back to my family home, and saw this photo, I was surprised... or rather, it left me with mixed feelings.
+
+I wondered if Mimi was going to die soon... She was a cat who lived more than 20 years, after all.
+
+The house was still full of cats, but I didn't see Mimi. When I called, "Mimi!" a now elderly Mimi came slowly walking up, said "Meow," and settled herself on my lap.
+
+My mother and sister saw this and were surprised: "Huh? Mimi won't even let us touch her lately."\
+It was true: whenever my mother or sister tried to touch her, Mimi had taken to hissing at them.\
+Seeing that, I said, "I bet you two, Mom and Sis, have just been doting on the new cats, haven't you?"
+
+A few weeks later, my sister called me in tears: "Mimi's gone. We've looked, but we can't find her."\
+To anyone who has lived with cats, the words "the cat is gone" carry a special meaning.
+
+I took time off work, went straight back to my family home, and wandered the neighborhood day and night for several days, shouting "Mimi!!" at the top of my voice. But Mimi never again came running from far away to jump up to my chest.
+
+Of course, I already knew the "answer" without searching.\
+Of course, I already knew the "answer" without calling her name.
+
+I just couldn't help calling it.\
+Nothing could ever make me feel I had done enough, but until I had... If I kept shouting until my voice gave out, then maybe, by a one-in-ten-thousand chance, Mimi would come running. Unable to let go of that impossible fantasy, I kept on shouting.
+
+I took several days off work and kept searching for a cat.\
+Seems foolish, doesn't it?\
+My sister was so shocked that she took several days off work.\
+Seems foolish, doesn't it?
+
+To us, Mimi was not just a pet.\
+We did not "keep" Mimi.
+
+She fled violent homes in the night with us many times. For more than 20 years, starting when I was in first grade, we played and laughed together, sometimes fought, and then laughed again. She was a wonderful member of the family who taught me about life.
+
+Nothing more and nothing less than that.
+
+By the way, my online handle is "Nekogaku." It is written with the Japanese characters for "cat" (neko) and "to learn" (gaku), meaning something like "learning from cats," and it is a name I took from Mimi.
+
+FIN
