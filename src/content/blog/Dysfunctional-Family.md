@@ -15,7 +15,7 @@ series:
   - Dysfunctional Family
   - Bullying
 comments: true
-sticky: true
+sticky: false
 heroImage: /イジメ/イジメ.jpeg
 showHeroImage: true
 japaneseTitle: 機能不全家族
