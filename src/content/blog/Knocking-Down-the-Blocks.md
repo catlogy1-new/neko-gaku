@@ -119,25 +119,27 @@ Quoting below.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-When my mother and I felt lonely, we played at "mouth exercises."\
-We'd cut up the "Iroha" with scissors, shuffle the order however we liked, and read it aloud.
+When my mother and I felt lonely, we played at “mouth exercises.”\
+We would cut up the “Iroha” with scissors, shuffle the pieces any way we liked, and read them aloud.
 
-いしかねぬゐに\
-くちみほそ\
-のせもたむるは\
-をゑらよら
+Ishikane nuwi ni\
+kuchi mi hoso\
+nose mo tamuru ha\
+wo we re yo ra
 
-We chanted it over and over. And it... became poetry.\
+We chanted it over and over. And it… became poetry.\
 It sank into my heart more deeply than any famous line.\
-Just chanting it, somehow we started to feel cheerful.\
-There was nothing painful anymore.
+just by chanting it, we somehow began to feel cheerful.\
+Nothing hurt anymore.
 
-いしかねぬゐに\
-くちみほそ\
-のせもたむるは\
-をゑれよら
+Ishikane nuwi ni\
+kuchi mi hoso\
+nose mo tamuru ha\
+wo we re yo ra
 
 That was the whole life of Debuko Oyama.
+
+> Note: The “Iroha” is a classical Japanese poem that uses each kana character once and begins “i ro ha ni ho he to.” The lines above are its characters rearranged into words that have no meaning.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
