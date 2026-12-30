@@ -103,6 +103,16 @@ japaneseBody: |
   何度も一緒に暴力家庭から夜逃げをして、小学一年生から、20年以上、一緒に遊んで笑ったり、時には喧嘩をしたり、そしてまた笑ったり、人生を教えてくれた立派な家族だ。
 
   それ以上でも以下でもない。
+  ＿＿＿＿＿＿＿＿＿＿＿＿
+
+  子供が生まれたら犬を飼いなさい。
+  子供が赤ん坊の時、子供の良き守り手となるでしょう。
+  子供が幼年期の時、子供の良き遊び相手となるでしょう。
+  子供が少年期の時、子供の良き理解者となるでしょう。
+  そして子供が青年になった時、自らの死をもって子供に命の尊さを教えるでしょう
+  ＿＿＿＿＿＿＿＿＿＿＿＿
+
+  ↑という有名な格言があるけど、別に犬じゃなくても、動物はみんな同じだ。
 
   ちなみに、僕のハンドルネームは「猫」に「学ぶ」と書いて「猫学」だけど、このミミからとった名前だ。
 
@@ -202,6 +212,17 @@ We did not "keep" Mimi.
 She fled violent homes in the night with us many times. For more than 20 years, starting when I was in first grade, we played and laughed together, sometimes fought, and then laughed again. She was a wonderful member of the family who taught me about life.
 
 Nothing more and nothing less than that.
+
+＿＿＿＿＿＿＿＿＿＿＿＿＿
+
+When a child is born, get a dog.\
+While the child is a baby, the dog will be a good guardian.\
+During the child's early childhood, the dog will be a good playmate.\
+When the child is a boy or girl, the dog will be a good friend who understands them.\
+And when the child has become a young adult, the dog will teach them, through its own death, how precious life is.\
+＿＿＿＿＿＿＿＿＿＿＿＿＿
+
+That's a famous saying, but it doesn't have to be a dog. All animals are the same.
 
 By the way, my online handle is "Nekogaku." It is written with the Japanese characters for "cat" (neko) and "to learn" (gaku), meaning something like "learning from cats," and it is a name I took from Mimi.
 
