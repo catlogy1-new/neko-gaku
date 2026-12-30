@@ -139,7 +139,7 @@ wo we re yo ra
 
 That was the whole life of Debuko Oyama.
 
-> Note: The “Iroha” is a classical Japanese poem that uses each kana character once and begins “i ro ha ni ho he to.” The lines above are its characters rearranged into words that have no meaning.
+> Note: The “Iroha” is an old Japanese poem that uses every character of the syllabary exactly once, and it was long used to learn the alphabet. Imagine cutting the ABCs apart and rearranging them into nonsense words. That is what the mother and child are doing here.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
