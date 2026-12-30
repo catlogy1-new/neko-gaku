@@ -5,7 +5,7 @@ headerKicker: Memories
 tocVisibility: 'off'
 description: 'A Very Small, Beautiful World'
 date: '2026-12-30'
-draft: true
+draft: false
 series:
   - the loss of a child
 comments: true
@@ -73,74 +73,62 @@ blogmuraBanner2: psychiatry
 blogmuraBanner3: street
 ---
 
+日本語で読みたい方は「日本語」ボタンを押してください。
+
+***
+
 Five years before my child was killed, I had two children.\
-One was a four-year-old boy, and the other was a one-year-old girl.
+One was a four-year-old boy, and the other was a one-year-old girl.\
+I got divorced when my eldest son was around four, so the one-year-old girl doesn't remember me at all.
 
-I got divorced when my eldest son was around four, so the one-year-old girl doesn't remember me at all.\
-My eldest son was what you'd call a daddy's boy, and he was deeply attached to me.
-
-I'm rather childlike myself, so the two of us often went off to play in the mountains and rivers together.
-
+My eldest son was what you'd call a daddy's boy, and he was deeply attached to me.\
+I'm rather childlike myself, so the two of us often went off to play in the mountains and rivers together.\
 He was a child who absolutely loved nature.
 
-…But I don't mean just any nature.
-
-With nothing but plain nature, a child will only get bored, just as they would at a temple or shrine.
-
+…But I don't mean just any nature.\
+With nothing but plain nature, a child will only get bored, just as they would at a temple or shrine.\
 Let me write about how, with a little ingenuity, a new world can instantly appear out of plain nature.
 
-If you take your child out into nature but don't know how to play there, try looking at the world from even lower than your child's height, lower than their eye level.
-
+If you take your child out into nature but don't know how to play there, try looking at the world from even lower than your child's height, lower than their eye level.\
 ＿＿＿＿＿＿＿＿＿
 
 Going back 20 years…
 
 Going back 20 years…
 
-Going back 20 years…
-
+Going back 20 years…\
 ＿＿＿＿＿＿＿＿＿
 
-If you take a child to Nara Park and show them nothing but the Great Buddha and temples, they'll soon get bored.
-
-Of course they will.
-
+If you take a child to Nara Park and show them nothing but the Great Buddha and temples, they'll soon get bored.\
+Of course they will.\
 It's generally agreed that temples and shrines only become interesting one stop before life's final station.
 
 Children get bored because, just as adults and children differ in height, their line of sight differs from ours, and they see different things. At your feet as you walk right now, a great many possibilities are spread out.
 
-However, these are by no means "infinite" possibilities.
-
+However, these are by no means "infinite" possibilities.\
 The only "infinite" thing in this world is human foolishness. Even this vast universe will surely be found to have an edge someday.
 
-You must not recklessly try to prove "infinite possibilities" to children.
-
+You must not recklessly try to prove "infinite possibilities" to children.\
 They will only end up lost.
 
-Spread both arms wide, and there are still more possibilities than you can hold… about that much.
+Spread both arms wide, and there are still more possibilities than you can hold… about that much.\
+For children, that is an ＜infinity＞ of just the right size.
 
-For children, that is an \<infinity> of just the right size.
-
-When your child gets bored of Nara Park, gently clear away the fallen leaves at your feet… or turn over a large stone in a stream.
-
-There you'll find a small \<infinity>, about the width of a child's arms stretched as wide as they can go.
+When your child gets bored of Nara Park, gently clear away the fallen leaves at your feet… or turn over a large stone in a stream.\
+There you'll find a small ＜infinity＞, about the width of a child's arms stretched as wide as they can go.
 
 You'll discover that insects you've never seen, crayfish, and freshwater crabs are quietly living there.
 
 The photo shows an "Ōsenchi-kogane," a kind of dung beetle, in the very act of rolling deer droppings.
 
-In ancient Egypt, the dung beetle was revered by humans as the sacred "scarab."
-
+In ancient Egypt, the dung beetle was revered by humans as the sacred "scarab."\
 It is so beautiful that you can easily understand why.
 
 The body color of the Ōsenchi-kogane varies depending on where it lives. For example, those on Mount Minoh are purple, so beautiful that they call to mind a jewel beetle, while those in Nara Park are a lapis lazuli blue, every bit as beautiful as their Mount Minoh cousins.
 
-It is a small, dreamlike \<infinity> that appears when you simply clear away the fallen leaves at your feet.
-
-There it is, a small \<infinity> about the width of a child's arms stretched as wide as they can go.
-
+It is a small, dreamlike ＜infinity＞ that appears when you simply clear away the fallen leaves at your feet.\
+There it is, a small ＜infinity＞about the width of a child's arms stretched as wide as they can go.\
 You will never find it if you just walk on by.
 
-But if you take an Ōsenchi-kogane home just because it's so beautiful, you'll regret it.
-
+But if you take an Ōsenchi-kogane home just because it's so beautiful, you'll regret it.\
 These guys really do eat nothing but droppings lol
