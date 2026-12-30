@@ -114,6 +114,11 @@ japaneseBody: |
 
   ↑という有名な格言があるけど、別に犬じゃなくても、動物はみんな同じだ。
 
+  時々、町中でみかける「猫を探しています」という手作りのポスターを見たら胸が痛くなる。
+  飼い主さんは心配で夜もロクに眠れないだろう。
+  僕は猫を16匹育ててきたので「答え」は薄々知っているが、一応は僕もそのポスターの猫を探しながら歩く。
+  どうしても他人事とは思えない。
+
   ちなみに、僕のハンドルネームは「猫」に「学ぶ」と書いて「猫学」だけど、このミミからとった名前だ。
 
   FIN
@@ -223,6 +228,11 @@ And when the child has become a young adult, the dog will teach them, through it
 ＿＿＿＿＿＿＿＿＿＿＿＿＿
 
 That's a famous saying, but it doesn't have to be a dog. All animals are the same.
+
+Sometimes I come across a handmade "Missing Cat" poster around town, and it breaks my heart.\
+The owner is probably so worried that they can hardly sleep at night.\
+Having raised sixteen cats, I have a pretty good idea of what the "answer" is, but I still keep an eye out for the cat on the poster as I walk.\
+I just can't see it as someone else's problem.
 
 By the way, my online handle is "Nekogaku." It is written with the Japanese characters for "cat" (neko) and "to learn" (gaku), meaning something like "learning from cats," and it is a name I took from Mimi.
 
