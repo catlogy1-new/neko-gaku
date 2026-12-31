@@ -71,6 +71,10 @@ blogmuraBanner2: mental
 blogmuraBanner3: street
 ---
 
+日本語で読みたい方は「日本語」ボタンを押してください。
+
+***
+
 λ, λ, λ, lambda… Albert Einstein, in his lifetime, named two things as the ⟨greatest blunder⟩ of his life.
 
 One was signing the letter urging President Roosevelt to build the atomic bomb, in order to resist Nazi Germany.\
