@@ -92,6 +92,10 @@ blogmuraBanner3: psychiatry
 blogmuraShowEnglish: true
 ---
 
+日本語で読みたい方は「日本語」ボタンを押してください。
+
+***
+
 I was fairly well known in Tokyo's street-snap scene.
 
 Specifically, photographers Haruto Hoshi, Yang Seung-woo, and Michio Yamauchi took me under their wing.
