@@ -13,6 +13,8 @@ tags:
   - Suicide
 categories:
   - Grief Care
+series:
+  - Grief Care
 comments: true
 heroImage: /Blog/sumityann.png
 japaneseTitle: My Brother's Suicide
