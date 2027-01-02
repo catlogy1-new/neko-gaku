@@ -7,6 +7,8 @@ date: '2026-11-21'
 draft: false
 tags:
   - Grief Care
+categories:
+  - Grief Care
 series:
   - the loss of a child
 comments: true
@@ -68,6 +70,8 @@ blogmuraBanner2: psychiatry
 ---
 
 日本語で読みたい方は「日本語」ボタンを押してください。
+
+***
 
 ## That's right. It's just a bunch of nonsense.
 
