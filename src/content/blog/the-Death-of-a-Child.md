@@ -14,8 +14,6 @@ heroImage: /images/らいあ.jpeg
 japaneseTitle: 子どもの死
 japaneseDescription: 眼前で揺れ続ける幻影と
 japaneseBody: |-
-  タイトルとファイル名を変更
-  ＿＿＿＿＿＿＿＿＿＿＿＿
 
   産まれたての赤ん坊は、形容する言葉が見当たらない特別な存在だ。
   赤ん坊の瞳は一点の濁りもなく、まるでメデューサのように、己の雑念や醜さを全て見透かされているようで、狼狽させられ、思考をもぎ取られる。
@@ -47,7 +45,6 @@ blogmuraBanner3: psychiatry
 blogmuraShowEnglish: true
 ---
 
-Change the title and file name.\
 日本語で読みたい方は「日本語」のボタンを押してください。
 
 ***
