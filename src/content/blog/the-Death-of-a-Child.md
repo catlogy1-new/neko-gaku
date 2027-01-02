@@ -9,6 +9,7 @@ tags:
   - the loss of a child
 series:
   - the loss of a child
+  - Grief Care
 comments: true
 heroImage: /images/らいあ.jpeg
 japaneseTitle: 子どもの死
