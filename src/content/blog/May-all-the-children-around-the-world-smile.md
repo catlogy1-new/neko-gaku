@@ -11,6 +11,7 @@ categories:
   - Grief Care
 series:
   - the loss of a child
+  - Grief Care
 comments: true
 heroImage: /Blog/らいあ.jpg
 japaneseTitle: 世界中の子供たちが笑顔でありますように
