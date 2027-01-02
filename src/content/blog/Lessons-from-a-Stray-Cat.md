@@ -9,6 +9,7 @@ draft: false
 tags:
   - Stray Cat
   - Kitten
+  - Grief Care
 series:
   - Stray Cat
   - Kitten
@@ -132,7 +133,6 @@ blogmuraBanner3: photo
 
 ***
 
-\
 This is a rare photo.\
 My sister sent it to me.
 
